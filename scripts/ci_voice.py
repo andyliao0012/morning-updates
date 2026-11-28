@@ -38,6 +38,8 @@ for meta_path in sorted(glob.glob(os.path.join(ROOT, "*", "pending", "*.json")))
     show = os.path.basename(os.path.dirname(os.path.dirname(meta_path)))
     base = meta_path[:-5]
     date = os.path.basename(base)
+    file_suffix = date[10:]  # "2026-11-28-2" -> date "2026-11-28", suffix "-2"
+    date = date[:10]
     script = base + ".txt"
     err_path = base + ".error.txt"
     try:
@@ -50,8 +52,9 @@ for meta_path in sorted(glob.glob(os.path.join(ROOT, "*", "pending", "*.json")))
             cmd += ["--link", meta["link"]]
         if meta.get("type"):
             cmd += ["--type", meta["type"]]
-        if meta.get("suffix"):
-            cmd += [f"--suffix={meta['suffix']}"]
+        suffix = meta.get("suffix") or file_suffix
+        if suffix:
+            cmd += [f"--suffix={suffix}"]
         run(cmd)
         for p in (meta_path, script, err_path):
             if os.path.exists(p):
