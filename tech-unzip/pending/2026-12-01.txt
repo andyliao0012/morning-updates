@@ -1,0 +1,155 @@
+RYAN: Good morning Andy, and everyone listening. This is Tech Unzip for Tuesday, December first. I'm Ryan.
+HEART: And I'm Heart. Happy first of December, everyone. The year is in its final lap, and the tech world is not slowing down for the holidays.
+RYAN: Not even a little. Here are today's top three. Anthropic pushes back training its next big model by at least six weeks, and its boss asks lawmakers to put speed limits on the whole industry.
+HEART: A forthcoming paper, reportedly found with help from Claude, suggests the new encryption built to survive quantum computers may be weaker than people thought.
+RYAN: And Nvidia, under heavy pressure in Washington, tells overseas chip-rental customers to run software that could help show where its chips end up, one day before its chief executive faces Congress.
+HEART: Plus a rough October for cyber defenders, Amazon's agent push at its big cloud conference, and Cursor gets a new name.
+RYAN: Let's get into it.
+RYAN: Story one. Anthropic hits the brakes.
+HEART: Okay, what happened?
+RYAN: On Monday, Anthropic's chief executive, Dario Amodei, published a new essay. It's the second part of a series he calls pacing the frontier. The headline news inside it is that Anthropic has delayed the pre-training of its next model by at least six weeks. It was meant to start in November. Now it's January.
+HEART: Pre-training. Remind us what that is.
+RYAN: It's the giant first stage of building a model. You feed it a huge amount of text and other data on an enormous cluster of chips for weeks or months. It's the most expensive step, and it's where most of the raw ability comes from.
+HEART: So why wait?
+RYAN: According to the essay, two reasons. Better security for the model's weights, which are basically the trained brain of the model, the file you would most want to protect from thieves. And better alignment, meaning making sure the model reliably does what it's supposed to do. Amodei says the delay was not triggered by any specific safety or security incident.
+HEART: That's an important detail. It's not a reaction to something going wrong.
+RYAN: That's what he says. And there's a concrete staffing piece. More than one hundred technical staff from teams that normally push capability forward, things like reinforcement learning, pre-training and inference, are moving over to alignment, security, monitoring and safeguards work.
+HEART: That's a real shift of people, not just a blog post.
+RYAN: Right. Smaller internal research isn't paused, and he admits that will make up some, but not all, of the lost time. Then comes the policy part. Amodei is calling for laws that would stop companies from training or releasing models above certain capability levels unless matching safety measures are in place, with mandatory testing by government or independent evaluators.
+HEART: And I saw something about a waiting period.
+RYAN: Yes. He proposes a speed limit on what he calls full recursive self-improvement, which is AI building better AI with less and less human involvement. Specifically, a waiting period of sixty to ninety days before a new frontier model can be used to help build the next one. Anthropic's own voluntary step is shorter, a fourteen-day trial period before a newly trained frontier model is used on research into future capabilities.
+HEART: Let me be the skeptic for a second. A company asking for rules it already sort of follows can also be a way to slow down rivals.
+RYAN: That criticism is out there. TechCrunch quoted Charlie Bullock from the Institute for Law and AI, who argued on X that Anthropic's lobbying doesn't line up with what its chief executive writes. And TechCrunch also pointed out that the independent evaluator M E T R found Anthropic's capability progress nearly doubled over the past year, mostly because Anthropic uses its own AI to speed up its work. Anthropic redacted much of the evidence behind that, citing commercial sensitivity.
+HEART: So the speed is real, which is partly why they're arguing for limits.
+RYAN: Exactly. And it wasn't just Anthropic on Monday. OpenAI published its own post, titled people must remain in control of the future, proposing limits on superintelligence that tighten as systems get more capable, with safety demonstrations required before crossing each new level. That builds on the proposal from OpenAI's chief scientist that we covered last week.
+HEART: What's still unknown?
+RYAN: Whether January actually holds. What the next model will be called. And the big one, whether any lawmakers pick this up. For now, these are proposals from the companies themselves.
+RYAN: Story two. A crack in tomorrow's encryption?
+HEART: This one sounds scary, so let's be careful with it.
+RYAN: Very careful, because most of it is still reported, not published. Here's what we know. Over the weekend and on Monday, several well-known cryptographers said a paper is coming that was produced with help from Anthropic's Claude. Nadim Kobeissi, who runs a firm called Symbolic Software, said he has an advance copy and called the findings deeply remarkable. He said Anthropic plans to publish it this week, and that the result apparently came from prompting Claude.
+HEART: And what does the paper claim?
+RYAN: It's about lattice-based cryptography. That's the family of new encryption methods that governments and tech companies have been rolling out to protect data against future quantum computers. Names you may see are M L K E M, M L D S A and Falcon. According to the computer scientist Scott Aaronson, who wrote about it on his blog, the reported algorithm could undermine some of the math assumptions behind these schemes and solve the underlying problems much faster than expected.
+HEART: Wait. The quantum-proof locks might not be quantum-proof?
+RYAN: That's the worry, but there are big caveats. Aaronson said there is no immediate threat to encryption in use today. The attack would need a quantum computer that doesn't exist yet in practical form, and even then it's described as wildly impractical. Still, he wrote that if the result is correct, the structured versions of lattice math used in these standards can no longer be considered hard for quantum computers, and he expects experts to fall back on a plainer, less efficient version. Another cryptographer, Dev Ojha, told CoinDesk that the higher security settings give more margin. So expect a debate about whether to strengthen the settings or change the design.
+HEART: What about crypto? Bitcoin people must be nervous.
+RYAN: CoinDesk asked. A Bitcoin Core contributor, Rob Hamilton, said it has zero impact on Bitcoin, because Bitcoin doesn't use lattice math at all. Dev Ojha, who works on Zcash, made a similar point about Bitcoin and Ethereum as they work today.
+HEART: And the AI angle is that a model helped find it.
+RYAN: That's what makes it news beyond cryptography. It isn't the first time. Back in July, Anthropic published a Claude-assisted attack on a lattice scheme called HAWK, a candidate in a U S standards competition that isn't in use yet. It showed HAWK's keys would need to be about twice as big. But if this new result is confirmed, it would be the biggest such result yet. Still, the paper isn't public. We don't know the authors, it hasn't been peer reviewed, and Anthropic itself hadn't commented in the reports we read.
+HEART: So file it under, watch this week, don't panic.
+RYAN: Perfect summary.
+RYAN: Story three. Nvidia's new chip-location rule.
+HEART: Nvidia has had a wild month.
+RYAN: It has. Quick refresher. Jensen Huang stepped down as chief executive in mid November, then was reinstated by the board. The background is a set of reports linking him to a former executive at a Singapore-based company called Megaspeed, and reports that banned Nvidia chips turned up in data centers in China. Some of those claims remain reports, not proven facts.
+HEART: And what's new now?
+RYAN: On Monday, Nvidia announced new top jobs, including a chief compliance officer and a chief security officer. And it said it will require all its so-called neocloud customers outside the United States to run a monitoring program called Fleet Intelligence. Neoclouds are the newer companies that rent out A I chips, as opposed to giants like Amazon or Microsoft.
+HEART: What does Fleet Intelligence actually do?
+RYAN: It's open-source software Nvidia launched in May. According to TechCrunch, it can provide real-time data that could help verify where a chip physically is. Nvidia says the data doesn't flow directly to Nvidia, and the program can't by itself identify smuggled chips. The idea is that the data would be checkable by agencies like the U S Bureau of Industry and Security, the export-control office.
+HEART: So it's like a tracking tag that the authorities can read, not Nvidia.
+RYAN: That's the design as described. Nvidia also said it looks forward to working with Congress and the administration to fight smuggling and diversion.
+HEART: And the timing is not an accident.
+RYAN: Not at all. Huang is scheduled to appear before House committees focused on China today, Tuesday. Then on Thursday, he's due to give public testimony to the Senate Banking Committee. What's unknown is how many customers this affects, when it starts, and whether lawmakers think it goes far enough.
+RYAN: Story four. A black October for cyber defenders.
+HEART: I saw this from Reuters. It's a bit alarming.
+RYAN: Reuters surveyed sixteen firms, a mix of companies that respond to hacks, tech companies and insurers, across the U S, Israel, Europe and Japan. Most reported a sharp jump in breaches in October, often between thirty and one hundred percent compared with a year earlier or the rest of this year. Some in the security world are calling it Black October, and many experts blame AI tools that make finding and exploiting weaknesses faster.
+HEART: Give me a few of the numbers.
+RYAN: The Israeli firm Sygnia said attacks tripled in October from a year earlier. GuidePoint Security saw five times as many calls for incident response. Cisco said its October incident volume was more than double its average for this year. Kroll reported a rise of about seventy percent.
+HEART: And the headline said firms were turning victims away.
+RYAN: Yes. Sygnia's chief executive, Guy Segal, said that on a single day, October twenty-ninth, they turned away as many victims as they had from January to June. And there's a darkly funny detail. He said one ransomware gang told an American victim it was too busy to respond to their payment.
+HEART: Wow. Even the criminals have a backlog.
+RYAN: But, balance. Not everyone saw a spike. Sophos and Huntress said their October incident counts were flat compared with last year, though Sophos said billable hours went up. And Rapid7, which did see incidents rise about forty percent, said the most severe ones stayed about level. The jump was mostly in smaller break-ins.
+HEART: So the AI link is an explanation, not a proven fact.
+RYAN: Right. These are company-reported numbers, not an audited count. But the message for any business is clear. If you get hit, help may be slower and pricier than it used to be.
+RYAN: Story five. Amazon wants to run your agents, and sell you its chips.
+HEART: This is the big Amazon cloud conference, right?
+RYAN: Yes, A W S re:Invent, running this week in Las Vegas. The main keynote is today, led by A W S chief executive Matt Garman, and Amazon's keynote page lists OpenAI's Sam Altman among the speakers. We don't yet know what he'll say.
+HEART: What's already come out?
+RYAN: A notable agent product. Amazon WorkSpaces, which is its service for virtual desktops in the cloud, now has an AI agent built into each worker's desktop, in preview. Each agent is set up for that person's role. Company admins decide which AI models each role can use, connect tools like GitHub and Asana, and publish house rules as reusable skills. According to Amazon's documents, as reported by SiliconANGLE, the agent is Claude Code running in a sandbox.
+HEART: So a cloud computer where the agent lives next to you, with guardrails.
+RYAN: That's the pitch. Amazon also offers cloud desktops for agents themselves, with a session replay feature that records what the agent did on screen. The analyst who wrote about it notes the usage logs don't capture the actual prompts, and the replays don't hide sensitive data.
+HEART: And the chip part?
+RYAN: That's a report from Bloomberg. It says Amazon is preparing to sell its own A I chips, called Trainium, directly to outside customers, not just rent them through its cloud. First shipments of ready-made systems are expected in late twenty twenty-seven. Amazon's chief executive, Andy Jassy, said earlier this year that if Amazon sold its chips, counting its own cloud as a customer, it would likely be about a fifty-billion-dollar-a-year business.
+HEART: That's a direct shot at Nvidia.
+RYAN: It is. But there's a bottleneck that brings us right back to Taiwan. Amazon's chips are mostly made by T S M C on its three nanometer process, and the reporting says getting enough T S M C capacity is a key challenge. Everyone wants the same factories.
+RYAN: Story six. Cursor becomes Grok Build.
+HEART: Cursor, the AI coding app a lot of developers love?
+RYAN: That one. It was bought this summer by SpaceX's AI business, reportedly for around sixty billion dollars. On Monday, the company said Cursor is being folded into its Grok Build brand. The Cursor desktop app becomes the Grok Build desktop app, and the existing Grok Build terminal tool becomes its companion.
+HEART: Does it change anything for people actually using it?
+RYAN: Some things. The company says it rebuilt the main agents window, which now loads faster and uses less memory, though that's its own claim, not independently tested. It's adding team projects, hosted apps, and the ability for agents to operate a computer. The terminal tool now also works with models from Anthropic and Google. And the company says teams that use Cursor inside Slack or GitHub should switch to the new Build setup starting December seventh.
+HEART: So if you use it at work, check that date.
+RYAN: Exactly. The bigger picture is consolidation. The tools developers rely on are being absorbed by the biggest AI players, which raises questions about pricing and about which models those tools will favor over time.
+RYAN: Quick hits.
+HEART: Update on holiday shopping. Adobe raised its Cyber Monday forecast to between fifteen point two and fifteen point seven billion dollars in U S online spending, which would be the first day ever over fifteen billion. It also expected AI-driven traffic to retail sites to jump almost ninety percent on the day, and buy now, pay later spending to top one billion dollars. Final numbers weren't out yet when we put this together.
+RYAN: Also, Mastercard SpendingPulse said U S retail sales on Black Friday rose almost six percent from last year, with in-store spending up nearly four percent, the strongest since twenty twenty-two. Stores are not dead.
+HEART: Taiwan watch. The White House says President Trump will tour and speak at T S M C's site in Phoenix, Arizona, on Friday, December fourth, for the groundbreaking of its latest expansion. A White House official said the expansion should create more than ten thousand direct jobs and about eleven thousand more indirectly. Those are the administration's estimates.
+RYAN: And a payments breach disclosed this month. Cleverbridge, a company that processes payments for many software sellers, confirmed that an intruder copied stored payment card data, including card numbers, expiry dates and the three-digit security codes, according to a notice reported by BleepingComputer. It says it spotted the intrusion in early November, only a small percentage of customers were affected, and it hasn't named which businesses. We'll come back to this in Be aware.
+RYAN: Okay, let's unzip it.
+HEART: Let's start with takeaways. Ryan, if someone remembers only two or three things from today, what should they be?
+RYAN: First, the people building the most powerful AI are now publicly saying it's moving too fast for voluntary promises alone. Anthropic delayed its own work and asked for laws. OpenAI asked for limits. You can be skeptical of motives and still notice that the builders are worried about speed.
+HEART: Second?
+RYAN: Second, AI is starting to show up in discovery, not just in chat. If the cryptography paper holds up, it's an example of an AI model helping find something experts hadn't. That's powerful, and it's double-edged, because the same skill that finds a flaw for researchers could find one for attackers.
+HEART: Which ties to the third one, I think. Black October.
+RYAN: Yes. Third, the security workload is outrunning the defenders. Faster attacks, overloaded responders, and companies like Nvidia being asked to prove where their products go. The common thread today is trust, and how we verify it when things move this fast.
+HEART: I like that. Trust, and how you check it.
+RYAN: Your turn. What does this mean for everyday life?
+HEART: A few things. Start with encryption, because it sounds abstract but it's everywhere. Every time you see the little padlock in your browser, pay with your phone, or send a message, you're relying on math problems being too hard to solve. The world has been slowly switching to the quantum-resistant kind. If that new kind needs strengthening or a redesign, it doesn't affect you today. But it means banks, browsers and phone makers may need to update again, and that's years of quiet work happening behind the screen.
+RYAN: And the good news is you mostly don't have to do anything except keep your devices updated.
+HEART: Exactly. Second, the speed limits debate affects regular people too. If laws require testing before powerful models are released, new features may arrive a little slower, but with more checks. Some people will see that as a fair trade, others as needless red tape. Either way, it's a sign that AI is being treated like other powerful technologies, like medicines or airplanes, where release comes after testing.
+RYAN: That's a good comparison. Nobody wants an untested airplane.
+HEART: And third, the cyber story. When response firms are turning victims away, the smart move for families and small businesses is prevention. Backups, updates, and strong sign-ins are boring, but they're what keeps you out of the queue.
+RYAN: And if you shop online, which, let's face it, many of us did this weekend, the Cleverbridge breach is a reminder that your card details live in places you never think about.
+HEART: Right. You bought software from a brand you know, but the payment was handled by a company you've never heard of.
+RYAN: Let's talk about work. How are jobs changing, based on today's news?
+HEART: Let's start with Amazon's agent desktops, because that's a picture of the office of the near future. Imagine you work in finance operations. Your company gives you a cloud desktop, and inside it there's an agent trained on your team's rules. It can open the spreadsheet, check the ticketing system, draft the summary. Your job shifts from doing each click to setting it up, checking it, and handling the exceptions.
+RYAN: And someone has to decide what that agent is allowed to touch.
+HEART: That's a new kind of role. Call it an agent administrator. Someone in I T who picks which AI models each team can use, which tools they connect to, and writes the house rules as skills. It sits somewhere between system administrator and policy writer.
+RYAN: Security is the obvious growth area. If Reuters is right that firms are turning victims away, there's real demand for incident responders, forensic analysts, and people who can handle the first hours after a breach.
+HEART: And not only at big companies. Insurers, accountants, even managed service providers who look after small offices, they all need people who can say, here's what happened and here's what to do now.
+RYAN: The Nvidia story points to compliance jobs. Chief compliance officer at the top, but underneath, trade compliance specialists, people who understand export rules, customer checks, and now, apparently, reading chip location data.
+HEART: That's a job that barely existed in tech five years ago, and now it's in the news every week.
+RYAN: And cryptography. If quantum-safe encryption needs another round of changes, there's a wave of migration work. Security engineers who know how to take inventory of where encryption is used inside a company and swap it out without breaking things. Very unglamorous, very valuable.
+HEART: And for developers, the Cursor news is a small lesson in tool risk. The tool you depend on can change owners, names and settings in a month. Being good at the underlying skills, reading code, testing it, explaining it, matters more than mastering one app.
+RYAN: One more, close to home for small businesses. Adobe expected AI-driven traffic to retail sites to jump almost ninety percent on Cyber Monday. If you run an online shop, like Andy does, someone on your team needs to think about how AI shopping assistants read your product pages. Clear titles, accurate measurements, honest photos, real return policies. That's becoming part of the merchandising job.
+HEART: Writing for humans and for the robots that shop for humans.
+RYAN: Exactly.
+HEART: Okay. Learn one thing.
+RYAN: Take it away.
+HEART: Today's concept is public-key encryption, and why quantum computers make people nervous about it. Let's go step by step.
+RYAN: I'm ready.
+HEART: Step one. When you visit your bank's website, your phone and the bank need to agree on a secret code, but they're talking over the open internet, where anyone could be listening. How do you agree on a secret in public?
+RYAN: Seems impossible.
+HEART: That's where public-key encryption comes in. Think of a padlock. The bank hands out open padlocks to anyone who asks. That's the public key. You put your message in a box, snap the padlock shut, and send it. Anyone can close the padlock, but only the bank has the key that opens it. That's the private key.
+RYAN: So the padlock can be public, because closing it is easy and opening it is hard.
+HEART: Exactly. Step two. In computers, the padlock is a math problem that's easy to do in one direction and very hard to undo. The classic example is multiplying two huge prime numbers. Multiplying them is quick. Taking the giant result and figuring out which two primes made it takes ordinary computers an absurd amount of time.
+RYAN: Like mixing paint. Easy to mix blue and yellow into green. Very hard to separate the green back into the exact blue and yellow.
+HEART: Lovely, yes. Step three. The problem is that a large enough quantum computer could undo some of these math problems quickly, using a different style of computing. So the padlocks we use today could, one day, be picked.
+RYAN: Even if that day is years away.
+HEART: Right, and that matters because attackers can record encrypted data now and try to unlock it later. So the world started switching to new padlocks based on a different kind of math problem, called lattices.
+RYAN: And what's a lattice, in plain words?
+HEART: Picture a huge grid of points, like the joints of a giant climbing frame. Now imagine it stretches in hundreds of directions at once instead of just three. Someone gives you a spot that's slightly off the grid, nudged by a little random noise, and asks, which grid point is closest? In three dimensions, easy. In hundreds of dimensions, with fog and noise everywhere, it has been believed to be extremely hard, even for quantum computers.
+RYAN: So the security rests on, nobody knows a shortcut through the fog.
+HEART: Exactly. Step four, today's news. The new standards use a tidier, more patterned version of the grid, because it makes the padlocks smaller and faster. The reported paper suggests someone, with Claude's help, found a shortcut through that patterned fog, at least for a future quantum computer. Not a way to break today's systems tomorrow. More like discovering that a padlock design has a weak spot, so locksmiths start debating whether to make it thicker or switch to a plainer, bulkier design.
+RYAN: Which is why the advice is careful upgrades, not panic.
+HEART: That's it. So, to recap. Public-key encryption is a padlock anyone can close but only the owner can open. It works because some math is easy one way and hard the other way. Quantum computers threaten the old math, so we're moving to lattice math. And this week's news is a possible weak spot in the new padlocks. Nothing breaks today, but experts may need to strengthen or redesign them before quantum computers arrive.
+RYAN: Easy to mix, hard to unmix. I'll remember that.
+RYAN: Be aware. Heart, I'll take this one.
+HEART: Go for it.
+RYAN: Today's warning is about your card details sitting with companies you've never heard of, and what crooks do with them. The Cleverbridge breach is a good example. When you buy software or a subscription online, the checkout is often run by a separate payment company. If that company is breached, your card number, expiry date and even the security code can leak, even though you did everything right.
+HEART: So what do criminals do with stolen cards?
+RYAN: Often, the first thing is card testing. They make one or more tiny charges, like a dollar or two, sometimes from an odd-sounding merchant, to see if the card still works. If the small charge goes through, they come back later for a bigger one.
+HEART: Which is why people miss it. Who notices a two-dollar charge?
+RYAN: Exactly. So here's what to do. One, turn on transaction alerts in your banking app, ideally for every charge, not just big ones. It takes two minutes. Two, if your bank or card offers virtual card numbers, use them for subscriptions and smaller online shops. If one leaks, you cancel just that number. Three, if you see a charge you don't recognize, even a tiny one, call the number on the back of your card and ask for a new card. Don't wait to see if it happens again.
+HEART: And if you get a breach notice email?
+RYAN: Treat it as a heads-up, not a link to click. Go to your bank directly, not through the email. And for business owners, check which apps and plug-ins in your store handle or store payment data, and remove any you no longer use.
+HEART: Tiny charges, big warning sign.
+RYAN: That's it.
+HEART: One thing to watch this week.
+RYAN: Thursday and Friday are a big pair. On Thursday, Jensen Huang gives public testimony to the Senate Banking Committee. Watch for whether lawmakers push for stricter rules on where chips can go, and whether Nvidia's new chip-location plan satisfies them. Then on Friday, President Trump is due at T S M C in Arizona for the expansion groundbreaking.
+HEART: And I'll add a bonus. Watch for that cryptography paper. If Anthropic publishes it this week, the real test begins, when other experts try to confirm or poke holes in it.
+RYAN: Good one. Science by press release is never the final word.
+HEART: And one practical thing to try today.
+RYAN: Do a ten-minute subscription and card audit. Open your banking app, look at the last two months of charges, and list every recurring one. Cancel what you don't use, switch the rest to a virtual card if you can, and while you're there, turn on those transaction alerts.
+HEART: And if you run a small shop, do the same for your store's apps. Anything you haven't used in three months, uninstall it.
+RYAN: Less surface area, fewer surprises.
+RYAN: That's it for today. Thanks for listening, Andy, and thanks to everyone walking, driving or making coffee with us this morning.
+HEART: Take care, everyone. See you next time.
+RYAN: That's your Tech Unzip.
