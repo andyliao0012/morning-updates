@@ -1,0 +1,162 @@
+RYAN: Good morning Andy, and everyone listening. This is Tech Unzip for Wednesday, December second. I'm Ryan.
+HEART: And I'm Heart. Good morning. Grab your coffee, it's a busy one.
+RYAN: Here are the top three. Amazon's cloud business wants to put a math-checked leash on A I agents.
+HEART: Google will let you keep your search history without handing it over to train its A I.
+RYAN: And the company that runs the S A T says it was hacked, and it blames sophisticated A I tools.
+HEART: Plus a two hundred ninety nine dollar A I keychain from Meta, a giant gas-powered plan for an A I campus in Texas, and a Chinese carmaker betting that robots will soon earn more than cars.
+RYAN: Let's get into it.
+RYAN: Story one. Rules that A I agents can't argue with.
+RYAN: On Tuesday in Las Vegas, Amazon Web Services held the big keynote of its yearly conference, called re Invent. The boss of A W S, Matt Garman, spent much of it on one problem: how do you let A I agents do real work without them doing something terrible?
+HEART: And the headline product is called Greenlight?
+RYAN: Right. Greenlight is in preview. A company writes its rules in plain English. Something like, never move money without a person approving it. Greenlight turns that into precise logic and checks it with a branch of math called automated reasoning. Then the rules are enforced outside the agent, so the agent can't change them or talk its way around them.
+HEART: So it's not asking the A I to please behave. It's a locked gate the A I has to walk through.
+RYAN: Exactly. And it can look at an agent's tools, its documents and its past runs, and suggest rules you forgot. It also checks your rules for conflicts before a human signs off.
+HEART: Who's actually using it?
+RYAN: A W S says Delta Air Lines is among the first companies planning to use it, and Salesforce and ServiceNow are connecting it to their own agent products. There's no price and no general launch date yet.
+HEART: I liked one line from an A W S engineer, Marvin Theimer, in GeekWire. His point was, guardrails that work ninety nine times out of a hundred aren't good enough once you're running at scale. He wants a hundred percent.
+RYAN: That's the whole story in one sentence. Now, a fair caveat, as GeekWire notes: the math only proves the agent follows the rules you wrote. If your rules miss something, the proof won't save you.
+HEART: What else did they announce?
+RYAN: Two things that matter for money. First, something called Bedrock Gateway, in a limited preview. A boss can set a dollar spending limit for each person or team using A I models. When the limit is hit, requests just stop. It can also pick a model for each request based on how hard the task is. A W S claims early tests show similar quality at forty to fifty percent lower cost than always using the most powerful model.
+HEART: That's a company claim, not an independent test.
+RYAN: Correct. Second, announced just before the show, A W S added a checkout for shopping agents, called AgentCore payments, working with Stripe, PayPal and Amazon Pay. The shopper has to approve each charge, items and total, and A W S keeps a signed record of that approval that the agent can't alter. Card details go into the payment company's own form, so the agent never sees them.
+HEART: And the store stays the seller, with its normal fraud and refund process.
+RYAN: Yes. What's still unknown: how well Greenlight works on messy real-world rules, and what any of this costs.
+HEART: Why does Amazon care so much about this? It sells cloud computing, not airline tickets.
+RYAN: Because agents are stuck. GeekWire reported that many companies have agents sitting in testing, because security chiefs won't approve software that could do serious damage. If Amazon can make those people comfortable, a lot more A I work runs on Amazon's computers. Google and Microsoft are selling their own versions of agent controls, so this is a race.
+HEART: So safety is the sales pitch now.
+RYAN: Safety is the sales pitch. Which, honestly, is a healthy direction.
+RYAN: Story two. Google splits your search history from A I training.
+HEART: This one's for anyone who's ever wondered what Google does with their searches.
+RYAN: On Monday, Google said it's adding a stand-alone setting. You'll be able to keep saving your search history, but opt out of your future activity being used to train Google's generative A I models.
+HEART: Wait, so before this, what was the deal?
+RYAN: According to TechCrunch, under a policy from earlier this year, Google could train its A I on your history from Search, Maps, Shopping, Flights, Hotels, News and Translate. The only way out was to switch search history off completely. All or nothing.
+HEART: Which is annoying, because your history is useful. It's how you find that lamp you looked at three weeks ago.
+RYAN: Right. Privacy groups like the Electronic Frontier Foundation and the Consumer Federation of America criticized it for putting the burden on users. And in August a law firm announced it was investigating Google's practices.
+HEART: Did Google say why it changed course?
+RYAN: No. It didn't give a reason. And two important details. It's rolling out globally over the coming months, so you may not see it yet. And it covers future activity. The report doesn't say what happens to data that's already been used.
+HEART: Which, spoiler, is exactly what we'll explain in the unzip.
+RYAN: It is. Why it matters: this is one of the biggest companies on Earth admitting that people want to separate useful personal history from feeding the A I machine. Expect other companies to be asked the same question.
+RYAN: Story three. The S A T's owner gets hacked.
+HEART: Oh no. Parents of teenagers are going to perk up.
+RYAN: The College Board, the nonprofit behind the S A T, says hackers got into some of its systems. Students first noticed on Thanksgiving, when their passwords were being reset without their knowledge.
+HEART: That's a terrible feeling.
+RYAN: The College Board says the attackers reached the systems used to create new accounts and to submit financial aid applications, called the C S S Profile. They got some basic account information and, in some cases, started password resets. The board says it has no evidence that test scores or test content were accessed.
+HEART: And the A I part?
+RYAN: That's the College Board's own preliminary assessment. It says the attack involved sophisticated A I tools that have recently been used to break into other major institutions. It hasn't said which tools, how many accounts were hit, or exactly when it started.
+HEART: So we should treat the A I bit as the company's claim for now.
+RYAN: Yes. What it did: signed everyone out, forced password resets, added a one-time security code at login, turned off new account creation and some online financial aid features, and called federal law enforcement. It also asked colleges to be flexible with applicants who can't reach the aid form.
+HEART: And there's a test this weekend, right?
+RYAN: The next S A T is this Saturday, December fifth. The College Board says it's working to make sure the test weekend runs smoothly, and so far it isn't aware of any problems. For context, about seven million students a year take its tests, but that's not a count of who was affected.
+HEART: The bigger point is that it's an education nonprofit, during application season, with deadlines looming. Attackers pick timing on purpose.
+RYAN: And notice how the break-in showed up. Not as a scary ransom message, but as password reset emails nobody asked for. That's often the first sign someone is trying to take over an account.
+HEART: Which is a good reason to never ignore those emails, even if they look routine.
+RYAN: Story four. Meta's A I in a keychain.
+HEART: Okay, I need to hear this one.
+RYAN: Meta started taking orders on Tuesday for the Muse Charm. It's two hundred ninety nine dollars, U S only for now. It's small enough to clip to your bag or your keys, with a little screen that shows a cartoon mascot for your Muse assistant. You can pick its name, its look and its voice.
+HEART: Muse being the Meta A I agent we've talked about a lot.
+RYAN: Right. You talk to it with a side button. It takes notes in meetings, sets reminders, manages your schedule, sends price-drop alerts, and can make purchases after you approve them in chat. Bloomberg's testers got it to order food and book a haircut.
+HEART: Does it need my phone?
+RYAN: Only for setup. It has Wi-Fi, Bluetooth and its own Verizon five G connection, with twelve months of cellular service included. After that you'll need a paid plan, and the price of that plan wasn't listed. It also has two cameras, microphones, a fingerprint sensor, and a battery Meta rates at twenty four hours. It can't make normal phone calls.
+HEART: Two cameras on a keychain. Hmm.
+RYAN: Noted, and we'll come back to that. The competitive picture: OpenAI's first device isn't expected until twenty twenty seven, so Meta gets there first. Apple sold a two hundred ninety nine dollar Siri display in November, and Google's Gemini glasses go on sale December tenth.
+HEART: And we've seen this movie before. The Humane A I Pin and the Rabbit R one both promised a lot and struggled.
+RYAN: That's the open question. Is a separate A I gadget something people want, or is it just a phone with fewer features?
+HEART: I can see the appeal of one feature, though. Price-drop alerts. You tell it, watch this coffee table, and it pings you when it's cheaper.
+RYAN: And that's interesting from a seller's side too. More shoppers will have an agent quietly watching prices for them. That makes it easier for people to wait for a deal, and harder for stores to rely on fake urgency.
+RYAN: Story five. A gas-powered brain for SpaceX.
+HEART: SpaceX again. Last week it was data centers in orbit.
+RYAN: And this is the ground part. Bloomberg reported on Monday that SpaceX filed a Texas permit application, dated November thirteenth, to install four point three gigawatts of fuel cells from Bloom Energy at its Starbase site in south Texas. The power would be used to train an A I model for Starmind, the planned network of data-center satellites.
+HEART: Four point three gigawatts. Help me picture that.
+RYAN: Roughly the output of four large nuclear reactors. These fuel cells run on natural gas. They turn it into electricity chemically, without burning it in a big flame, which is quieter and cleaner on some local pollutants. But they still produce carbon dioxide.
+HEART: How much?
+RYAN: The filing doesn't give a yearly carbon total. Yahoo Finance did its own estimate from Bloom's figures: roughly thirteen to sixteen million tons a year if it ran flat out around the clock. That's their calculation, not an official number.
+HEART: And investors?
+RYAN: Bloom's stock jumped about eighteen percent on Monday and kept climbing Tuesday morning. But note, neither company has announced a signed deal. And the filing projects construction starting December thirty first, with operation by the end of January, which is a very aggressive timeline.
+HEART: Why does it matter beyond SpaceX?
+RYAN: Because A I companies are increasingly building their own power plants right next to their data centers, rather than waiting years for the grid. That shifts questions about pollution, gas prices and local permits to small towns.
+RYAN: Story six. Robots that out-earn cars.
+HEART: This is our Asia story today?
+RYAN: It is. He Xiaopeng, the boss of Chinese electric carmaker X Peng, told Bloomberg that its humanoid robot business could earn more profit than its car business within three to five years.
+HEART: That's a bold forecast. What's the robot?
+RYAN: It's called Iron. X Peng says mass production starts in January, with sales planned for twenty twenty seven. It'll cost more than three hundred thousand yuan, about forty five thousand dollars, and he thinks the profit margin could be around fifty percent, nearly four times what the car business makes.
+HEART: Who buys a forty five thousand dollar robot?
+RYAN: About ninety eight percent are meant for business partners, not X Peng's own factories. The first jobs he described are helping shoppers in stores and guiding visitors in museums. Factory work might come later.
+HEART: And there's a Taiwan link?
+RYAN: There is. X Peng's in-house A I chip, called Turing, is made by T S M C, and he spoke positively about that partnership. He also said an internal review found that U S chip restrictions will have little effect on X Peng's A I work.
+HEART: Why is a carmaker doing this?
+RYAN: He called China's car market contracting, with a tough year or two ahead. Robots look like a more profitable bet. The caveat is big: humanoid robots are still early, and X Peng has to prove they work reliably and can be built at scale. This is a forecast, not a result.
+RYAN: Quick hits.
+HEART: Update: Nvidia's Jensen Huang testified behind closed doors to two House committees on Tuesday. In his prepared statement he said he did not believe Alice Huang was a Chinese spy, never got a government warning about her, apologized for his personal mistakes, and said Nvidia follows export rules. A public Senate Banking hearing is set for Thursday.
+RYAN: Update: Cyber Monday's final number from Adobe is fifteen point six billion dollars online in the U S, up nine and a half percent, a record day. Visits to stores from A I tools were up ninety one percent, and Adobe says those A I visitors were seventy two percent more likely to buy than everyone else. Furniture sales were about one point nine billion dollars, up about eight percent.
+HEART: Update: Anthropic has now published its lattice cryptography papers. The security firm Trail of Bits says the attack isn't practical at real key sizes, and advises companies not to rush to rotate keys, because hurried changes can cause worse mistakes.
+RYAN: Update: Europe's ban on A I apps that make fake nude images takes effect today, with fines up to thirty five million euros or seven percent of a company's yearly sales.
+HEART: And Amazon is taking on Microsoft and Google with A I office apps called Quick Docs, Quick Sheets and Quick Slides. Agents get their own cursor and make tracked changes alongside you. Docs enters preview this month, Sheets and Slides in January.
+RYAN: Finally, Japan's biggest power producer, JERA, which makes about thirty percent of the country's electricity, says hackers took more than four hundred records from one of its systems, possibly email addresses and business partner data. It says power supply wasn't affected.
+RYAN: Okay, let's unzip it.
+HEART: Let me start with the takeaways, because I think there's a clear thread today.
+RYAN: Go for it.
+HEART: Takeaway one. The A I race has moved from what can it do to how do we control it. Amazon's Greenlight, the spending limits, the signed approval for every purchase. Those aren't flashy features. They're brakes and seatbelts. And businesses won't let agents touch money or customer data without them.
+RYAN: I'd add that the control is moving outside the A I. For two years the approach was, tell the model nicely in its instructions. Now it's, put a fence around it that the model can't move. That's a real shift in how software is designed.
+HEART: Takeaway two. Your data is the price of the product, and the price is being renegotiated. Google separating history from training is a small switch, but it shows public pressure works. And the College Board hack is the other side: data you handed over for one purpose, a test, an aid form, becomes a target.
+RYAN: Small switch, big signal. And it only happened because people complained, loudly and for months.
+RYAN: Takeaway three. A I is getting physical. A keychain with cameras. Humanoid robots in shops. Four gigawatts of fuel cells in Texas. The software story is turning into a hardware, energy and real-world story, and that brings real-world questions: power, pollution, and who's being recorded.
+HEART: So, society and everyday life. Where do you feel this first?
+RYAN: I'd say in small moments of trust. If you're a parent and your kid's S A T account got reset on Thanksgiving, that's stress during an already stressful season. Families now have to think about account security for teenagers the way they think about car insurance.
+HEART: And I think about the people around a Muse Charm. If someone at your dinner table has a device with two cameras clipped to their bag, you didn't agree to anything. That's a social etiquette question that smart glasses already raised, and it's spreading to smaller, less obvious gadgets.
+RYAN: There's also a community angle with the Texas plan. Towns that host these power-hungry A I sites get jobs and tax money, but also air permits, gas pipelines and traffic. Decisions that used to be about a factory are now about a supercomputer.
+HEART: And it's not just Texas. Japan's power giant being hacked the same week reminds us that the energy that runs A I is itself a target. Power, data and security are now one conversation.
+RYAN: But there's a positive side too. If checks like Greenlight work, they could make agents safe enough to take boring, error-prone chores off people's plates. Think insurance paperwork, refunds, rescheduling appointments. That's time back in people's days.
+HEART: For Andy and anyone running an online store, I want to pull out the Cyber Monday number. A I visitors converting seventy two percent better than regular visitors. That's Adobe's data, so one source, but it says shoppers who arrive from an A I tool often already know what they want.
+RYAN: Which means your product pages need to answer the questions an A I would ask for a shopper. Exact dimensions, materials, care instructions, shipping times, return policy. Clear facts, not just pretty photos.
+HEART: For a home decor brand, that might mean saying the rug is five by eight feet, low pile, safe for homes with pets, ships in three days. The boring facts are what the A I repeats to the shopper.
+RYAN: And remember the Muse Charm price alerts. If agents are watching prices, a fair price that stays steady may win more trust than a big fake markdown.
+HEART: And with checkout tools like Amazon's, where the shopper approves each charge and there's a signed record, store owners may eventually have better evidence when an agent purchase gets disputed. Worth watching if you take orders from A I assistants.
+RYAN: Now, work and jobs. Let's be concrete. Whose job changes because of today's news?
+HEART: I'll start with a new one: the agent rule writer. Somebody in a company has to turn policies like, refunds over five hundred dollars need a manager, into rules a system like Greenlight can enforce. That sits between compliance, legal and engineering. Today it's often nobody's job. Soon it'll be someone's.
+RYAN: Then the A I budget manager. With spending limits per team, someone has to decide how much A I each department gets, track the bills, and choose when a cheap model is good enough. That looks a lot like what cloud cost teams already do, applied to A I.
+HEART: Office workers, broadly. Amazon's Quick Docs has agents with their own cursor, leaving comments and tracked changes. If that catches on, a lot of jobs become reviewing an agent's first draft rather than writing from scratch. The skill becomes editing and judgment.
+RYAN: Security and help desk staff. The College Board story shows attackers using A I to move faster, so defenders need to as well. And help desks get flooded after a breach. Those are the people resetting accounts and calming worried parents.
+HEART: In energy, electricians, gas technicians and permit specialists. Data centers that generate their own power need people who can run what is basically a power plant.
+RYAN: And robots in retail. If X Peng's plan works, someone will need to install, monitor and fix robots that help shoppers. Robot fleet technician sounds futuristic, but it's basically a mix of I T support and mechanic.
+HEART: And one honest note. Some roles shrink. If agents handle routine scheduling, data entry and simple customer requests, fewer people will be hired purely for that. The safest move is to be the person who checks, approves and improves the agent's work.
+RYAN: Alright. Learn one thing.
+HEART: Today's concept comes from the Google story. How does your data actually train an A I model, and why is it so hard to take it back out?
+RYAN: Walk us through it step by step.
+HEART: Step one. Collection. A company gathers huge amounts of text, like searches, articles and conversations. Your search for a blue velvet sofa might be one tiny drop in that ocean.
+RYAN: Billions of drops.
+HEART: Step two. Training. The model reads all that and tries to predict what comes next. Every time it guesses wrong, it nudges billions of internal numbers, called weights, a tiny bit. Over and over, across trillions of words.
+RYAN: So it's not storing my search like a file in a folder.
+HEART: Mostly no. Step three is the key idea. Your data dissolves into those numbers. Think of making soup. You add a pinch of salt, stir it in, and now the whole pot tastes a bit different. You can't reach in and pick the salt back out.
+RYAN: I like that. So step four is the problem.
+HEART: Step four. Removal. If you later say, please take my data out, there's no single place where it lives. The clean option is to make a fresh pot of soup without your salt, which means retraining the model, and that's hugely expensive. There's a research area called machine unlearning that tries to remove the effect of specific data, but it's still imperfect.
+RYAN: And there's an exception worth knowing, isn't there?
+HEART: Yes. Models sometimes memorize rare or repeated things nearly word for word, like a phone number that appears many times. That's why companies try to filter personal details before training.
+RYAN: Step five?
+HEART: Step five. That's why opt-outs usually talk about the future. Google's new switch covers your future activity. It's like telling the chef, no more salt from me from now on. That's still worth doing, because models get retrained and new versions are built from newer data.
+RYAN: So the takeaway is: the best time to say no is before your data goes into the pot.
+HEART: Exactly. Opting out is about the next pot of soup, not the one already served.
+RYAN: Now, be aware.
+HEART: This one's timely with holiday shopping. Before you buy, or gift, an A I gadget like the Muse Charm, ask five questions.
+RYAN: Go.
+HEART: One. What can it see and hear? If it has cameras and microphones, find out when they're on, whether there's a light that shows recording, and whether you can turn them off. Then think about the people around you, especially at work or around kids.
+RYAN: Two?
+HEART: Two. Where do the recordings and notes go? Check the privacy settings for how long they're kept, whether a person at the company might review them, and whether they're used to train A I. That links straight back to our learn one thing.
+RYAN: Three?
+HEART: Three. What does it cost after the free period? The Muse Charm includes twelve months of cellular service, then you'll need a paid plan whose price wasn't announced. Put a reminder in your calendar eleven months out so it doesn't quietly start billing.
+RYAN: Four.
+HEART: Four. What can it buy? If it can make purchases, make sure every purchase needs your approval, and check which card is saved. If it's for a teenager, think twice about attaching a card at all.
+RYAN: And five.
+HEART: Five. What happens when you're done with it? Before you sell, return or regift a device, delete your data from the app and do a full factory reset, and remove it from your account. Otherwise the next owner may inherit your notes and your login.
+RYAN: That's a good checklist for any smart gadget, not just this one.
+HEART: Exactly. A gift shouldn't come with a hidden microphone bill.
+RYAN: One thing to watch this week. Thursday is a big day. Jensen Huang faces a public hearing before the Senate Banking Committee. After a closed-door session with the House, this is the first time senators can question him in public about his relationship with Alice Huang and whether Nvidia chips leaked to China.
+HEART: What should we listen for?
+RYAN: Three things. Whether senators push for new rules on tracking where chips end up. Whether anything new comes out about the company Alice Huang led. And how the market reacts, because Nvidia and T S M C move together, and that touches Taiwan's whole economy.
+HEART: And also on Thursday, the Muse Charm reaches Meta's stores. Then Saturday is the S A T, so we'll see whether the College Board keeps things steady.
+RYAN: And finally, one practical thing to try today.
+HEART: Take ten minutes with your Google account. Go to your account's data and privacy page and look at your activity settings. The new A I training switch may not be there yet, since it's rolling out over months, but while you're there, turn on auto-delete for your activity, say after three or eighteen months, so old history doesn't pile up forever.
+RYAN: And if you have a teenager with a College Board account, or any important account, make sure it uses a unique password, not one shared with other sites, and turn on the extra login code. If you get a password reset email you didn't ask for, don't click it. Go to the site directly and check.
+HEART: Ten minutes, two good habits.
+RYAN: That's the show. Thank you, Andy, and thanks to everyone listening. We hope the walk home is a good one.
+HEART: Take care, everyone. See you next time.
+RYAN: That's your Tech Unzip.
