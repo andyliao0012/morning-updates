@@ -1,0 +1,179 @@
+RYAN: Good morning Andy, and everyone listening. This is Tech Unzip for Thursday, December third. I'm Ryan.
+HEART: And I'm Heart. Grab your coffee, or your walking shoes, because today has a little bit of everything.
+RYAN: It really does. Here are the top three. Canada says hackers using AI tools broke into the system it uses to approve military exports, and America's cyber defense agency says it has handled numerous attacks like that on its own government.
+HEART: Number two. OpenAI is reportedly struggling to finish a twenty billion dollar fundraising round, after cutting both the size and the price.
+RYAN: And number three. A leaked Google plan says search itself should become a personal agent that emails, shops and calls businesses for you, starting in twenty twenty seven.
+HEART: Plus Amazon gives away a giant AI model, Nvidia builds a supercomputer for space, and an AI that predicts how cancer cells react to drugs.
+RYAN: Let's get into it.
+RYAN: Story one. AI-assisted hackers hit governments.
+RYAN: Let's start in Canada. The government department that handles foreign affairs runs a website called New Export Controls Online. Companies use it to apply for permits to export military and other sensitive goods. On November twenty fifth, the department found someone had broken in.
+HEART: That sounds like a very bad place to have a break-in.
+RYAN: It is. They took the system offline and brought it back on November twenty eighth. Then on Tuesday, Foreign Minister Anita Anand said about four thousand six hundred people and organizations were affected, and officials said as many as one hundred twenty five thousand documents were breached.
+HEART: And where does AI come in?
+RYAN: In the government's own words, the unauthorized activity, which went on for several weeks, appears to be the result of attackers using AI-enabled tools. They have not said who did it, and they have not explained exactly how the AI was used.
+HEART: So that part is the government's assessment, not something outsiders have checked yet.
+RYAN: Right. Prime Minister Mark Carney acknowledged some data was compromised and said Canada needs to tighten the fences, working both inside government and with international partners. Anand said she would raise it with NATO foreign ministers this week.
+HEART: And there was a matching warning in the United States, wasn't there?
+RYAN: Yes. On November thirtieth, the Cybersecurity and Infrastructure Security Agency, usually called C I S A, published an alert about what it calls agentic offensive frameworks. Think of them as hacking toolkits where AI agents run many steps on their own. It named several, including one called ARTEX and others called Cairn and PentAGI.
+HEART: And C I S A says these have actually been used against government targets?
+RYAN: According to reports on the alert, the agency said it had responded to numerous incidents involving these tools, across federal agencies, state and local governments, and critical infrastructure. A spokesperson declined to say how many.
+HEART: What I find interesting is the agency's framing. It's not saying AI invented some new magic attack.
+RYAN: Exactly. The point is that these tools don't change what attackers do. They change how fast and how widely they do it. More targets, more attempts, more paths tried at once. The F B I also launched a ninety day campaign called Countershift to help organizations adjust.
+HEART: Can you picture that for me?
+RYAN: Imagine a burglar who used to check one street a night, trying doors. Now he has a hundred little robots checking every door in the city at once, and calling him only when one opens. The burglar's skills didn't change. His reach did.
+HEART: And the doors that open are usually the ones somebody forgot to lock.
+RYAN: Exactly, old software that wasn't updated, or a password that was reused. That's why the boring basics matter even more now.
+HEART: And the advice?
+RYAN: Pretty classic, which is almost reassuring. Put fewer systems on the open internet, patch quickly, give people only the access they need, and use sign-in methods that can't be phished. We'll come back to that last one in the be aware section.
+HEART: What's still unknown?
+RYAN: Who is behind the Canadian breach, what exactly was in those documents, and how much of each attack was truly run by AI versus people using AI as a helper. Canada's defence minister also said this looks like part of a series of incidents across Western countries.
+RYAN: Story two. OpenAI's fundraise stumbles.
+HEART: This one is about money, and a lot of it. Ryan, what did the Financial Times report?
+RYAN: The F T reported that OpenAI is struggling to close a new funding round. It first went looking for thirty billion dollars at a valuation of at least one point four trillion. It has now cut that to up to twenty billion, at one point two five trillion.
+HEART: So smaller and cheaper. How much has it actually got?
+RYAN: Reports relaying the F T say about eleven billion dollars has been committed so far, and OpenAI has given investors more time to join.
+HEART: Why are investors hesitating? It's the company behind ChatGPT.
+RYAN: Two big reasons in the reporting. First, losses. Counting stock-based pay for employees, OpenAI lost about thirteen and a half billion dollars in operating losses last quarter. The comparable figure for Anthropic was roughly five hundred sixty seven million.
+HEART: That's a huge gap. Like one company spending a full year's coffee budget every morning.
+RYAN: Ha. Second, comparison shopping. Anthropic is now publicly traded. Its shares dipped below their eighty three dollar listing price last week before bouncing back well above it. Either way, investors now have a public yardstick, and it's making them pickier about OpenAI's price.
+HEART: What does OpenAI say?
+RYAN: It told the F T its yearly revenue pace grew more than seventy percent in the third quarter, and it has about one point two billion weekly users and nearly one hundred million paying ones. Its finance chief, Sarah Friar, called this raise opportunistic, meaning it wasn't planned.
+HEART: And the I P O?
+RYAN: The report says OpenAI has pushed its stock market debut to the first half of twenty twenty seven. Two investors even told the F T it could list below its current private value if the mood doesn't improve.
+HEART: So what's still unknown?
+RYAN: Whether the round closes, at what final size, and whether this is a blip or the start of a cooler market for AI companies generally. Remember, these are reported numbers from investors and the company, not audited statements.
+RYAN: Story three. Google wants search to become your agent.
+HEART: Okay, this one's for every shop owner listening, and Andy, that includes you.
+RYAN: Business Insider reported on an internal Google strategy document shared by Liz Reid, who runs Google Search. The idea is to turn search from a classic search engine into what the plan calls a personal knowledge agent, starting in twenty twenty seven and beyond.
+HEART: What would that agent actually do?
+RYAN: According to the reporting, give advice, make plans, send emails, shop, and call businesses for you. And, with your permission, it would use much more personal context. Your interests, your projects, your favorite sources, your subscriptions.
+HEART: That's a lot of me in one place.
+RYAN: It is. To make it work, Google would need to tightly connect Search, Gemini, Chrome, Android, its work apps like Gmail and Drive, and Google Wallet.
+HEART: Is any of it real today?
+RYAN: Some building blocks are. Google's Gemini Tasks agent, which went free a couple of weeks ago, is starting to call businesses and buy things with Google Pay, in the U S first. But this roadmap is a direction, not a launch date. Google declined to comment.
+HEART: So why does it matter if it's just a plan?
+RYAN: Because Google Search is the front door of the internet. If the front door starts doing the shopping, the way people find products, websites and news changes. Publishers worry it gets harder to fund the open web, if fewer people visit the pages the AI is reading.
+HEART: And there's a security angle too, I'd guess.
+RYAN: Yes. One analyst quoted by Computerworld warned that an agent reading your email and web pages might treat something malicious in them as an instruction. He called it a design risk, not a proven attack.
+HEART: Unknowns?
+RYAN: Timing, how much users will actually agree to share, and how Google keeps its ad business healthy when the agent, not you, is doing the looking.
+HEART: Let me make it practical. Andy, if you sell home decor online, what changes if this happens?
+RYAN: The customer may never see your product page. Their agent reads it, compares it with ten others, and reports back in two sentences. So the winners are pages an agent can understand quickly. Clear dimensions, clear materials, honest photos, real reviews, and a return policy written in plain words.
+HEART: So less about catchy slogans, more about complete facts.
+RYAN: Exactly. And a brand that people ask for by name still has an edge, because an agent told to find that specific lamp from that specific shop will go looking for it.
+RYAN: Story four. Amazon gives away a giant model.
+HEART: At its big cloud conference this week, Amazon released something called Ergo. Ryan, what is it?
+RYAN: It's Amazon's first in-house open-weight model. Open-weight means you can download the model itself and run it on your own computers, not just rent it through someone's app.
+HEART: So the opposite of how most people use ChatGPT or Claude, where the model stays on the company's servers.
+RYAN: Right. With a closed model you send your question over the internet and get an answer back. With an open-weight model, you can bring the whole thing inside your own building. You get control and privacy, but you also take on the work of running it.
+HEART: And it's big?
+RYAN: Very. One point one trillion parameters, which are the internal settings the model learned. But only about fifty five billion of them are used for each word it writes. Hold that thought, because it's our learn one thing today.
+HEART: Noted. What's it for?
+RYAN: Coding and long-running agent tasks. The weights are on Hugging Face under a license that allows commercial use. If you rent it on Amazon's Bedrock service, it costs one dollar per million words in, roughly, and three dollars per million out. Strictly speaking those are tokens, which are word pieces.
+HEART: And how fast?
+RYAN: Amazon says more than four hundred tokens per second on its own Trainium chips, and a turbo mode in limited preview around two thousand two hundred, using a new chip variant. Amazon also claims it ranks first among American open-weight models on the coding tests it ran. That's Amazon's own claim, not an independent result.
+HEART: Why would Amazon give this away?
+RYAN: Two reasons in the reporting. TechCrunch says Amazon pitched it around what it calls context exhaust. That's all the prompts and company data businesses send to AI makers. Some firms don't want a model maker seeing that, so running a model in-house keeps it private.
+HEART: And the second?
+RYAN: Competition. Cheaper Chinese open models have been popular, and Axios reported earlier this year that U S officials had considered restricting some Chinese AI labs. Ergo is positioned as an American alternative. And of course, it sells Amazon's chips and cloud.
+HEART: One fun detail I liked. An Amazon chips executive said there are cases where Amazon likes using Claude, and it uses Ergo when time and cost per task matter most.
+RYAN: That's an honest way to put it. Unknowns: how good it is in independent testing, and how hard it really is for a normal company to run a model this size.
+RYAN: Story five. A supercomputer built for orbit.
+HEART: Ryan, two weeks ago we covered regulators clearing SpaceX for data center satellites. What's new now?
+RYAN: The hardware. At its conference in Washington on Tuesday, Nvidia unveiled Kyber Galaxy, built with SpaceX. It's a space-ready version of Nvidia's newest rack-scale system, with seventy two of its Rubin graphics processors linked together.
+HEART: And how do you squeeze that into a satellite?
+RYAN: Nvidia says it matches the computing density of the earthbound version in about a third of the space. It's built to recover from data errors caused by radiation, and it uses materials that don't give off harmful gases in a vacuum.
+HEART: When does it fly?
+RYAN: CNBC reported SpaceX plans to start launching them as early as next year. Nvidia also says a lot of the space software is still in development, with no firm delivery dates.
+HEART: And there's a money twist, right?
+RYAN: There is, and it's my favorite detail of the week. Elon Musk has said SpaceX signed a forty billion dollar debt deal in October to buy graphics chips, expected to close in the first half of next year. And the Financial Times reported last month that lenders want safeguards against the chips they hold as collateral being sent into space.
+HEART: Because you can't exactly repossess a chip in orbit.
+RYAN: Exactly. If a borrower can't pay, a bank normally takes the equipment back. That's tricky at several hundred kilometers up.
+HEART: It also says something about how AI is being paid for. These chips are so expensive that companies borrow against them, like a mortgage on a house.
+RYAN: Right, and lenders are learning to treat graphics chips as a kind of property. That works fine when the chips sit in a building in Texas. Space adds a whole new set of questions for the lawyers.
+HEART: What's unknown?
+RYAN: Whether these work reliably and economically in orbit, how long they last, and whether the business case beats simply building more data centers on the ground.
+RYAN: Story six. An AI that predicts how cells react.
+HEART: Let's end the news on a hopeful note. Google DeepMind released CellGemma on Tuesday. Ryan, what is it?
+RYAN: It's an open model that predicts how human cells will respond to treatments. Drugs, immune signaling proteins, or gene edits made with the tool called CRISPR. So researchers can test ideas on a computer first, and only take the most promising into the lab.
+HEART: Like a flight simulator before you fly the real plane.
+RYAN: Nice. It was trained on more than five hundred sixty four million snapshots of cell states. And it's small enough to run on a single workstation graphics card, which matters for university labs that can't afford big cloud bills.
+HEART: Did it find anything?
+RYAN: In a lab proof of concept, researchers screened about twenty thousand genes and fifteen thousand drugs virtually, then tested the top picks on thyroid cancer cells that normally hide from a certain engineered immune therapy. Several drugs made those cells visible, and the treated cells were then eliminated by the immune cells, which couldn't clear them alone.
+HEART: That's exciting, but I want to put a big caution sign on it.
+RYAN: Absolutely. This was cancer cells in a dish, not patients. The performance comparisons come from Google's own research. It's a promising research tool, not a treatment. It's released under an open license, so other scientists can test it themselves.
+RYAN: Quick hits.
+HEART: Update: Nvidia's Jensen Huang is due to testify publicly today before the Senate Banking Committee, on oversight of chip export controls. Senators are pushing three bills to tighten chip exports, and Bloomberg reports talks to attach them to the big defense bill lawmakers usually pass in December.
+RYAN: Update: In the Apple versus OpenAI fight, Apple filed on Monday to expand its lawsuit, saying OpenAI took at least four hundred eighty one trade secrets through hires, with OpenAI's hardware chief Tang Tan at the center. OpenAI denies it, and has agreed not to use the alleged secrets while the case runs.
+HEART: Taiwan markets. On Wednesday the Taiwan stock index opened up more than a thousand points, then reversed to close down about two hundred ninety, near forty one thousand two hundred fifty. T S M C bucked the trend, rising thirty Taiwan dollars to about two thousand three hundred ten, while MediaTek fell.
+RYAN: And tomorrow, President Trump is scheduled to speak at the groundbreaking for T S M C's next Phoenix facility, so expect chip headlines all week.
+RYAN: Okay, let's unzip it.
+HEART: Let's start with the big takeaways. Ryan, if Andy remembers three things from today, what are they?
+RYAN: One. AI-assisted hacking is no longer a warning about the future. Two governments said in the same week that it is happening to them, and the main change is speed and scale, not brand new tricks.
+HEART: Two?
+RYAN: Two. The money side of AI is getting more selective. OpenAI is still growing fast, but investors now have a public comparison in Anthropic, and they're asking harder questions about losses. Meanwhile, the hardware money gets more creative, all the way to loans backed by chips headed for orbit.
+HEART: And three, which I'll take. The front door of the internet is being redesigned. Google is planning a search that acts for you. Amazon is releasing a free model for companies that want to run agents privately. The common thread is agents doing the work, not people clicking links.
+RYAN: Well put. And if there's a fourth, it's CellGemma. The same agent and model technology is also making science cheaper and faster, at least in early lab work.
+HEART: Now let's talk about society and everyday life. I'll start with the hacking story, because it touches regular people in a quiet way.
+RYAN: Go for it.
+HEART: When a government system is breached, people don't just lose data. Services go offline. Canada warned it may take some public web pages down temporarily while it patches. So the everyday cost is slower service, longer waits, and more confusing messages.
+RYAN: And confusing messages are exactly what scammers love.
+HEART: Right. Then there's search. If Google's agent plan happens, a lot of everyday decisions get quietly delegated. Which plumber, which lamp, which recipe. That's convenient. But it means trusting one company's agent with what used to be your own comparison shopping.
+RYAN: There's a fairness question there too. Who gets recommended? Small businesses with clear information, or whoever pays? We don't know how ads would work inside an agent yet.
+HEART: And there's a subtle habit change. When you search today, you see ten options and you choose. When an agent answers, you see one or two. That's faster, but you lose the accidental discoveries, the shop you never knew existed.
+RYAN: Which is why I'd suggest, even when agents get good, occasionally asking them to show you the options they rejected and why.
+HEART: And privacy. The plan explicitly needs more personal context. The trade-off is going to be very personal, and I think people will land in different places, which is fine, as long as the choice is clear and easy to undo.
+RYAN: On the Amazon side, open models are a quieter privacy story. If a hospital, a bank, or a law firm can run a strong model on its own machines, your data doesn't have to leave the building. That's a genuine plus for regular people, even if they never hear the word Ergo.
+HEART: And space computing?
+RYAN: The honest everyday impact is small for now. But it's a sign of how much demand there is for computing power, and how far companies will go to find electricity and room for it. That demand shows up in power bills, land use and local debates here on Earth too.
+HEART: Let's move to work and jobs. This is where I think today gets really practical. Ryan, start with security.
+RYAN: Security operations analysts, the people who watch alerts, are going to work at machine speed. If attackers can try a hundred doors at once, defenders need their own automation to spot bursts of activity and shut them down. The human job shifts toward judgment. Which alert is real, what to isolate, who to call.
+HEART: And there's more demand for incident responders, the people who come in after a breach. Plus identity specialists, because so many of these attacks begin with stolen sign-ins.
+RYAN: Next, marketing and search. People who did search engine optimization are already becoming, call it, agent optimization specialists. Their job is making sure an AI agent understands a product. Clear specs, clear prices, clear return policies, real reviews.
+HEART: That's a role a small brand might not hire for, but someone has to do it. Andy, that might be you for an hour a week.
+RYAN: Then publishers and writers. If agents read pages instead of people, newsrooms need new ways to get paid. Expect more licensing deals and more subscription-first products.
+HEART: What about Ergo, the open model?
+RYAN: That creates demand for machine learning engineers who can run and tune models in-house, and for platform teams who manage the chips and servers. It also gives smaller software companies a cheaper base model to build on, which could mean more niche tools for, say, accountants or logistics teams.
+HEART: And finance jobs, from the SpaceX story.
+RYAN: Yes. Credit analysts and lawyers are now writing loan terms for graphics chips as collateral, including what happens if those chips go to space. It's a new specialty inside an old profession.
+HEART: And science.
+RYAN: Lab scientists aren't being replaced by CellGemma. Their work shifts. More time designing virtual screens and deciding which predictions are worth a real experiment, and less time testing every option by hand. Computational biologists, people who bridge biology and code, are in high demand.
+HEART: The pattern across all of these is the same thing we keep seeing. The routine trying of many options moves to software. The choosing, checking and taking responsibility stays with people.
+RYAN: Learn one thing. Today it's mixture of experts.
+HEART: This is the fifty five billion out of one point one trillion thing.
+RYAN: Exactly. Let's go step by step. Step one. A language model is made of parameters, numbers it learned in training. Normally, every time it writes one word piece, it uses all of them. That's slow and expensive for huge models.
+HEART: Step two?
+RYAN: Step two. In a mixture of experts model, the big model is split into many smaller sections, called experts. Each one tends to get good at certain kinds of patterns.
+HEART: Step three?
+RYAN: Step three. There's a small piece in front called a router. For every word piece, the router picks just a few experts that look most useful, and only those do the work.
+HEART: So the model has a trillion settings in total, but only a fraction wake up each time.
+RYAN: Right. That's step four. You get the knowledge of a giant model, at closer to the running cost of a much smaller one. That's why Ergo can be large and still fairly cheap and fast.
+HEART: Give me the everyday picture.
+RYAN: Think of a big hospital. It has hundreds of specialists. When you walk in, a triage nurse at the front desk listens and sends you to the two or three doctors you actually need. You don't see every doctor in the building, and you don't pay for every doctor. But the hospital as a whole knows a huge amount.
+HEART: And the triage nurse is the router.
+RYAN: Exactly. And just like a hospital, there are trade-offs. All the specialists still need a building, so the full model still needs lots of memory. And if the triage nurse makes a bad call, you get the wrong specialist. Training a good router is a real part of the craft.
+HEART: So next time you see a model described as, say, a trillion total and fifty five billion active, you'll know what that means. Total is the whole hospital. Active is the doctors who see you.
+RYAN: Be aware.
+HEART: Today's warning comes straight from C I S A's advice. Use sign-ins that can't be phished, especially now that attackers can try things at machine speed.
+RYAN: Let's explain why the old method isn't enough.
+HEART: A lot of people rely on a code sent by text message, or a code from an app. That's much better than a password alone. But a fake login page can ask you for that code and pass it to the real site in real time. With automation, an attacker can do that at scale.
+RYAN: So what's better?
+HEART: Passkeys, or physical security keys. A passkey lives on your phone or computer and only works on the real website it was made for. If you're on a lookalike site, it simply won't work, so there's nothing to steal.
+RYAN: What should people actually do?
+HEART: Four steps. One. Start with your email account, because it resets everything else. Turn on a passkey in its security settings. Two. Do the same for your bank and any account that moves money, and if you run a store, Andy, your store admin, your payment processor and your marketplace seller account.
+RYAN: Three?
+HEART: Three. Where you can, remove text message codes as a backup once a passkey works, because a backup that can be phished is still a door. Keep printed recovery codes somewhere safe. Four. Never approve a login prompt or share a code for a sign-in you didn't start yourself, no matter how urgent the call or message sounds.
+RYAN: And with government sites going offline, expect fake messages about it.
+HEART: Yes. If you get a text or email claiming a government agency needs you to verify something because of a breach, don't click. Go to the official site by typing the address yourself.
+RYAN: One thing to watch this week.
+HEART: Huang's public Senate hearing today, and what happens to those chip export bills. If they get attached to the defense bill this month, the rules for selling advanced chips abroad could tighten quickly. That touches Nvidia, T S M C, Taiwan's economy, and the price of AI computing for everyone.
+RYAN: And tomorrow's T S M C groundbreaking in Phoenix will add to that story. Chips are policy now, not just products.
+HEART: And finally, one practical thing to try today.
+RYAN: This one's for shop owners, and anyone with a website. Pick one product page and do a five minute agent check. Read it as if you were an AI agent that can only read text.
+HEART: What are we checking?
+RYAN: Is the price in plain text? Are size, materials and colors written out, not just shown in photos? Are shipping times and the return policy on the page or one clear click away? If an agent can't read it, it can't recommend it.
+HEART: And for everyone else, set up one passkey today, on your email. It takes about two minutes.
+RYAN: Two small jobs, both worth it.
+RYAN: That's our show. Thank you, Andy, and thank you to everyone listening. Stay curious, and stay a step ahead of the scammers.
+HEART: Take care, everyone. See you next time.
+RYAN: That's your Tech Unzip.
