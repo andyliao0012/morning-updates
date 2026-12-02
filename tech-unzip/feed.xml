@@ -15,6 +15,18 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Thu 03 Dec · AI hacks on governments, OpenAI fundraise stumbles, Google&#x27;s search agent</title>
+      <description>Canada and the US say AI-assisted hackers hit government systems, OpenAI struggles to close a smaller funding round, and Google plans to turn Search into a personal agent. Plus Amazon&#x27;s open Ergo model, Nvidia&#x27;s space supercomputer, and CellGemma; we unzip mixture-of-experts models and passkeys.</description>
+      <itunes:summary>Canada and the US say AI-assisted hackers hit government systems, OpenAI struggles to close a smaller funding round, and Google plans to turn Search into a personal agent. Plus Amazon&#x27;s open Ergo model, Nvidia&#x27;s space supercomputer, and CellGemma; we unzip mixture-of-experts models and passkeys.</itunes:summary>
+      <link>https://claude.ai/artifact/6Y5pZj2EQgH56b1mWyMiTU#46a3c3c2-f203</link>
+      <guid isPermaLink="false">tech-unzip-2026-12-03</guid>
+      <pubDate>Thu, 03 Dec 2026 07:00:00 +0800</pubDate>
+      <enclosure url="https://andyliao0012.github.io/morning-updates/tech-unzip/episodes/2026-12-03.mp3" length="13028780" type="audio/mpeg"/>
+      <itunes:duration>00:27:08</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Wed 02 Dec · AWS math-checks AI agents, Google AI opt-out, SAT maker hacked</title>
       <description>Amazon puts math-checked rules and spending limits on AI agents, Google lets you keep search history without feeding its AI training, and the College Board says it was hacked with AI tools. Plus Meta&#x27;s $299 Muse Charm, SpaceX&#x27;s gas-powered AI campus plan and XPeng&#x27;s robot bet.</description>
       <itunes:summary>Amazon puts math-checked rules and spending limits on AI agents, Google lets you keep search history without feeding its AI training, and the College Board says it was hacked with AI tools. Plus Meta&#x27;s $299 Muse Charm, SpaceX&#x27;s gas-powered AI campus plan and XPeng&#x27;s robot bet.</itunes:summary>
