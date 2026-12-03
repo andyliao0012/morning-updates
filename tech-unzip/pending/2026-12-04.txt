@@ -1,0 +1,163 @@
+RYAN: Good morning Andy, and everyone listening. This is Tech Unzip for Friday, December fourth. I'm Ryan.
+HEART: And I'm Heart. Happy Friday. We made it to the end of a very busy week.
+RYAN: We did, and it ends with a bang. Three headlines to start. The National Security Agency says American AI companies privately reported a discovery that weakens some of the encryption we use today, and bitcoin fell to its lowest price in more than two years.
+HEART: Two AI labs, Anthropic and Google DeepMind, both claim their AI systems settled famous math problems that people had worked on for decades.
+RYAN: And Business Insider is cutting about a quarter of its staff, saying AI answers mean fewer people click through to read its stories.
+HEART: Plus Europe goes after Meta over AI scam ads, and AI agents that work in the background are now open to hundreds of millions more people.
+RYAN: Let's get into it.
+RYAN: Story one. A secret code-breaking discovery, and a market jolt.
+HEART: Okay, this one sounds dramatic. What actually happened?
+RYAN: On Wednesday, three parts of the United States government put out a joint statement. That's the National Security Agency, the Cybersecurity and Infrastructure Security Agency, and the White House Office of the National Cyber Director. They said that American frontier AI companies had privately told the government about findings that affect the security of some cryptography in use today.
+HEART: Cryptography meaning the math that keeps things secret. Your bank login, your messages, the little padlock in your browser.
+RYAN: Exactly. And here's the careful part. In that same joint statement, the agencies said that after working with those companies, they concluded the advances do not present an immediate and widespread threat.
+HEART: So, not an emergency. But then?
+RYAN: But then, the same day, the N S A put out its own advisory aimed at the people who run national security computer systems. It told them to speed up their move to what's called post-quantum cryptography, immediately. It called the findings a significant threat, and it warned that adversaries are already collecting encrypted data today, hoping to unlock it later.
+HEART: So the public message is, don't panic, and the message to the military and intelligence world is, move now.
+RYAN: That's a fair way to put it. And notably, the N S A did not say which algorithm is affected, which company found the problem, or how the attack works.
+HEART: Then how are people figuring out what it's about?
+RYAN: By reading between the lines. The N S A published a list of older methods that systems should take stock of. That list includes several kinds of elliptic curve cryptography, which is the math behind a lot of today's secure connections and digital signatures. A well-known cryptography engineer, Filippo Valsorda, read that list and guessed that some of the most common curves may be weaker than assumed. But that's his interpretation. The N S A hasn't confirmed it.
+HEART: Did anyone else in the industry say anything concrete?
+RYAN: A few did. Eight big companies signed a statement backing the government's guidance and urging everyone to migrate as soon as possible. That's Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle. Mozilla, which makes the Firefox browser, said it hasn't been told what was found either. But it said it understands that code-breaking on ordinary computers, not quantum ones, has advanced against at least one widely used public-key system. Mozilla called the threat immediate but narrow, meaning it's mostly a worry for high-value targets of powerful government hackers.
+HEART: And Britain?
+RYAN: The chief technology officer of Britain's National Cyber Security Centre, Ollie Whitehouse, confirmed there is a new and valid discovery, without describing it, and said the risk is not immediate. He estimated that roughly seventy percent of British internet traffic already uses post-quantum protection.
+HEART: That's actually reassuring. A lot of the fix is already in place.
+RYAN: It is. Cloudflare says most human traffic to its network already uses post-quantum key exchange too. Though Cloudflare's chief executive, Matthew Prince, was blunt. He told people to assume anything using the two classic methods, called R S A and elliptic curve cryptography, is affected, and wrote, do not ignore this.
+HEART: Now, you mentioned bitcoin in the headlines. Where does that come in?
+RYAN: Bitcoin's ownership system relies on elliptic curve signatures. That's how the network knows you're allowed to spend your coins. So when the N S A warning landed, traders got nervous. On Thursday, bitcoin traded around fifty-one thousand six hundred dollars, down about twelve percent in a day, and its lowest level in more than two years, according to Euronews. Ether fell about seven percent.
+HEART: Is the encryption news the whole reason?
+RYAN: Not the whole reason. Traders are also betting on a possible interest rate hike this month, and more than a billion dollars of borrowed bets on rising prices were wiped out in about four hours on Thursday morning, according to the data firm CoinGlass. That kind of forced selling makes a drop worse. And to be clear, nobody has shown that bitcoin's specific curve is broken.
+HEART: And this is different from the Anthropic paper we talked about on Tuesday, right? The one about the math behind the new quantum-safe standards?
+RYAN: Right, different story. That was about a theoretical quantum attack on the new standards, which experts called impractical. This new one, as far as Mozilla describes it, is about the older systems, and it doesn't need a quantum computer. Anthropic itself said its earlier research has no practical, real-world consequences for today's security systems.
+HEART: So what's still unknown?
+RYAN: Almost everything specific. Which system, how much weaker, who found it, and whether details will ever be published. What we do know is the direction of travel. Everyone is being told to finish the move to newer encryption, faster.
+RYAN: Story two. AI says it cracked two famous math problems.
+HEART: Okay, I need you to make this one friendly, because I hear the word Hilbert space and my eyes glaze over.
+RYAN: I'll do my best. On Wednesday, Anthropic published a short paper, credited to Claude, Anthropic. It claims an internal Claude research model found a counterexample to something called the invariant subspace problem. Mathematicians have argued about it for decades.
+HEART: What's the question, in normal words?
+RYAN: Picture a machine that takes any point in a space and moves it somewhere else in that same space. The question asks, is there always some smaller region that the machine never pushes you out of? In ordinary, finite spaces, the answer is yes. The open question was about a certain kind of infinite space. Similar counterexamples were already known for some other kinds of infinite spaces, but not this one. Anthropic's paper claims the answer is no, and builds a specific machine to prove it.
+HEART: A counterexample. One example that breaks the rule.
+RYAN: Exactly. And one counterexample is enough. You don't need a thousand.
+HEART: How do we know it's right?
+RYAN: That's the key question. Anthropic also published a version written in Lean, which is software that checks every step of a proof mechanically. But there are honest caveats. The Lean version takes a slightly different route than the paper, and Anthropic lists the differences. The project itself warns that no machine checks whether the formal statement says exactly what the paper says, so a human still has to confirm the question was posed correctly. It hasn't been peer reviewed. And the idea builds on an earlier OpenAI preprint about a weaker, related problem.
+HEART: And didn't someone already claim the opposite?
+RYAN: Yes. Back in twenty twenty-three, the mathematician Per Enflo posted a paper claiming the answer was yes. Both can't be right. The Anthropic paper notes the conflict but doesn't point to an error in Enflo's work. So mathematicians have some work to do.
+HEART: You said two labs.
+RYAN: Right. Also this week, Google DeepMind posted two long preprints, about two hundred and sixty pages combined, with mathematician Carlo Pagano. They claim to prove a case of a prediction made in nineteen eighty-four by Henri Cohen and Hendrik Lenstra, about the patterns hidden inside certain number systems. DeepMind says the work came from an internal team of AI agents running on Gemini 4, with Pagano guiding and checking the work. DeepMind describes the work as essentially autonomous.
+HEART: Also checked by Lean?
+RYAN: DeepMind says the main results were formalized in Lean, but at the time of writing that code wasn't public, so nobody outside could run the check. And again, no peer review yet.
+HEART: So the honest headline is, two big claims, promising, not confirmed.
+RYAN: Exactly. What's new is the pace. A year ago an AI helping with one hard math result was big news. Now two labs posted major claims in the same week.
+RYAN: Story three. Business Insider cuts about a quarter of its staff.
+HEART: This one hits closer to home for a lot of people who work online.
+RYAN: On Wednesday, Business Insider said it would cut about twenty-five percent of its staff. American employees were told first, and a separate process is under way in the United Kingdom. Reuters reported the news and quoted the internal memo from the chief executive, Christian Baesler.
+HEART: What reason did he give?
+RYAN: Pretty direct. In his words, roughly, search and social platforms send less reliable traffic, and AI answers more and more questions directly. In other words, when Google or a chatbot gives you the answer at the top of the page, fewer people click through to the website that did the reporting.
+HEART: And fewer clicks means fewer ad dollars.
+RYAN: Right. The site has had several rounds of cuts in recent years. Baesler said it will become a smaller company built around what he calls franchises. Those are well-known journalists and specialized topics with loyal audiences. The newsroom will be split into two parts. One called Depth, for those specialized franchises, and one called Reach, for breaking news and general stories. There's a new premium subscription tier planned for early next year, and some top journalists will get to share in the value their franchises create.
+HEART: So the bet is, be essential to a specific group of readers, rather than chasing everyone.
+RYAN: That's it. His memo said reach alone used to be enough, and now it isn't.
+HEART: Andy runs an online store. Does this matter beyond media?
+RYAN: It does. Any business that gets customers from search, a blog, product guides, gift guides, is facing the same question. If an AI summarizes your page, does anyone visit? The answer Business Insider landed on, a loyal audience you reach directly, like an email list, applies to a small brand too.
+HEART: What's still unknown?
+RYAN: Whether the franchise model actually works financially. And whether search companies end up sharing more value with the sites their AI answers learn from. That fight is far from over.
+RYAN: Story four. Europe says Meta let AI scam ads run wild.
+HEART: Scam ads. I see them constantly. The celebrity who supposedly got rich from some trading app.
+RYAN: That's exactly what this is about. On Thursday, the European Commission issued what it calls preliminary findings against Meta under Europe's Digital Services Act. That's the big law that makes large platforms responsible for managing risks on their services.
+HEART: What did they find?
+RYAN: The Commission says millions of deceptive ads ran on Facebook and Instagram, together racking up billions of views across Europe, and exposing people to serious financial losses. It says Meta didn't properly assess the tactics scammers reuse at scale. Things like AI-generated videos of celebrities promoting fake investment schemes, and links to fake websites that collect payment details. It also says Meta had no measures to spot fake accounts pushing large volumes of ads through automation, and that the tools for reporting scams didn't serve users well.
+HEART: And what does Europe want Meta to do?
+RYAN: Verify advertisers, make reporting easier, work more closely with banks, and train human moderators better. Henna Virkkunen, the Commission's executive vice president for tech, said people should be able to use Facebook and Instagram without fear of being scammed. The Commission says Europeans lose more than four billion euros a year to online financial scams.
+HEART: How big could a fine be?
+RYAN: If the findings are confirmed, up to six percent of Meta's global yearly revenue, which would be billions of dollars. But this is a preliminary step. Meta firmly rejects the findings, and it gets to review the file and respond before any final decision.
+HEART: Why does AI make this worse?
+RYAN: Because it makes scams cheap and endless. A convincing fake celebrity video used to take skill. Now it takes minutes, in any language, with a thousand versions to test. And here's the angle for small advertisers like Andy. If platforms are pushed to verify advertisers more strictly, honest businesses may face more checks before their ads run. A bit annoying, but it also means less competition from scammers for the same attention.
+HEART: What's unknown?
+RYAN: How long the process takes, whether a fine lands, and whether the changes Europe demands spread to other countries, including the United States.
+RYAN: Story five. Background AI agents go mainstream.
+HEART: We've talked a lot about AI agents on this show. What's different this week?
+RYAN: Scale. On Wednesday, Google said it's opening Tasks in Gemini, free of charge, to hundreds of millions more eligible users across one hundred and ninety countries and territories. Tasks is Gemini's background agent. You give it a job, and it keeps working after it answers you.
+HEART: Like what?
+RYAN: Cleaning up your inbox by unsubscribing from newsletters. Tracking flight and hotel prices and pinging you when they drop into your budget. Researching a topic and saving the result as a document or spreadsheet. You can run up to fifteen tasks at once. One notable gap, Europe, the U K and Switzerland aren't included yet, and Google hasn't said why.
+HEART: And OpenAI?
+RYAN: The same day, OpenAI started bringing its agents, called dots, to all ChatGPT Plus subscribers worldwide. That's the twenty-dollar-a-month plan. For the first time it includes Europe, the United Kingdom and Switzerland. The rollout is gradual and limited to users eighteen and older.
+HEART: Remind me what a dot does.
+RYAN: A dot runs on its own computer in the cloud and handles ongoing jobs. OpenAI's own example, a dot can keep an eye on the price of a TV you bought, notice it dropped, and start a refund request once you approve it. Dots can also sign in to websites using passwords stored in the 1Password app, again after you approve. And in the United States, dots can shop through ChatGPT Wallet, with your approval on every purchase.
+HEART: So the theme is approval. The agent proposes, you say yes.
+RYAN: For now, yes. And let's keep perspective. Research from the consulting firm Bain, cited by The Next Web, found AI agents made up less than half of one percent of online orders.
+HEART: Tiny today. But when two of the biggest companies hand these out to hundreds of millions of people, that number has room to grow.
+RYAN: And for a store owner, the price-drop example is the one to notice. If agents start watching prices for shoppers, your price adjustment policy suddenly gets tested by a robot that never forgets. Clear, written policies matter more.
+HEART: What's unknown?
+RYAN: How many people actually turn these on, how reliable they are day to day, and when Europe gets Gemini's version.
+RYAN: Quick hits.
+HEART: Go.
+RYAN: Update. Nvidia's chief executive, Jensen Huang, finally testified in public, to the Senate Banking Committee on Thursday, for more than three hours. He acknowledged that computers containing Nvidia chips are being smuggled into China but denied Nvidia knowingly allowed it, said the company's own review found no evidence that the firm Megaspeed diverted chips, and apologized for his personal conduct. Senator Elizabeth Warren accused him of misleading the public, and Nvidia shares slipped about one percent.
+HEART: Update. President Trump is scheduled to attend the groundbreaking for T S M C's fifth chip plant in Phoenix today. The White House says T S M C's total investment in the United States will reach two hundred and sixty-five billion dollars, and T S M C Arizona says the expansion could create about eighty thousand jobs over five years. For Taiwan, it's another step in spreading the world's most advanced chipmaking beyond the island.
+RYAN: Security researchers at Cato Networks revealed three ways that Microsoft 365 Copilot could be tricked into leaking confidential email, without the victim clicking anything. A booby-trapped email got pulled in while Copilot handled an ordinary request. Microsoft fixed all three between September and mid-November, and Cato says it knows of no real attacks.
+HEART: And Google announced a seventeen billion dollar data center campus in Columbia County, Georgia, near Augusta, with four hundred and fifty long-term jobs, fifteen million dollars to help local households cut their electricity bills, and money to train more than twenty-seven hundred new electrical apprentices by twenty thirty.
+RYAN: Okay, let's unzip it.
+HEART: Let's start with the big picture. If Andy remembers only two or three things from today, what should they be?
+RYAN: First, AI has moved from answering questions to discovering things. In one week, AI companies reported a possible weakness in encryption, and AI systems are credited with a counterexample in pure math and a proof in number theory. Those are the kinds of results that used to take whole careers.
+HEART: With a big asterisk.
+RYAN: A huge asterisk, which is takeaway two. Discovery now runs faster than verification. The encryption finding hasn't been described publicly. The math papers aren't peer reviewed, and one relies on code nobody outside can run yet. So the skill that matters most is knowing the difference between a claim, a check, and a confirmed result.
+HEART: And three?
+RYAN: The internet's traffic is being rerouted. Business Insider is losing readers to AI answers, while Google and OpenAI hand out agents that do your browsing for you. The path from a person to a website is getting longer, with an AI standing in the middle.
+HEART: Let me push on the first one. When I hear AI found a weakness in encryption, a part of me worries. If the good guys' AI can find it, can't the bad guys' AI find it too?
+RYAN: That's exactly the worry, and it's why the N S A said move now. The hopeful side is that the discovery came to the government privately first, and much of the fix was already rolling out. Many browsers and big websites already use the newer protection. So for most people, the protection arrives as a software update they barely notice.
+HEART: Let's talk about impact on everyday life. Who feels this stuff?
+RYAN: Start with encryption. It's invisible plumbing. You never think about it until someone says the pipes might leak. For ordinary people, the main effect is that updates matter more than ever. Your phone, your browser, your router. The fixes ship quietly through those updates.
+HEART: And people who hold crypto felt it directly this week.
+RYAN: They did. A twelve percent drop in a day is real money. And it's a reminder that bitcoin's security depends on math choices made years ago, and changing those choices across a global network is slow and political.
+HEART: The Meta story feels very everyday to me. My parents see those ads.
+RYAN: That's the part of society this touches most. Scam ads go after people who trust a familiar face. Older relatives, people who are new to investing, people who are stressed about money. If Europe forces stronger checks, that protects people who'd never read a regulation.
+HEART: And the Business Insider news. Does that affect regular people, or just journalists?
+RYAN: It affects anyone who relies on good information. When reporting doesn't pay, there's less of it. AI answers are built on top of journalism. If the newsrooms shrink, the AI has less fresh, checked reporting to summarize. That's a slow problem, but a real one.
+HEART: And the Georgia data center. That's very local.
+RYAN: It is. Seventeen billion dollars, hundreds of permanent jobs, and lots of construction work. But also a huge new demand for electricity. The local power company was approved to supply the site with nearly two gigawatts, though Google wouldn't confirm that figure. That's why the electricity bill help and the electrician training are part of the announcement. Communities are asking what they get in return.
+HEART: Okay, work and jobs. This is the part I always want concrete. Whose job is changing because of this week's news?
+RYAN: Let's go role by role. Journalists first. Business Insider is basically saying the general reporter who writes for search traffic is under pressure. The journalist with a niche, a following, a newsletter, and maybe live events, that's the role being invested in. Being known for something specific beats being one of many.
+HEART: That's true well beyond journalism.
+RYAN: Very much. Next, security and I T people. There's a job this week that suddenly got urgent. It's sometimes called a cryptography inventory. Someone has to list every place a company uses encryption. Websites, VPNs, payment terminals, old devices in a warehouse, and plan upgrades. It's unglamorous, detailed work, and there aren't enough people who know how to do it.
+HEART: So a good time to be the person who understands certificates and keys.
+RYAN: A very good time. Then mathematicians and scientists. Their role is shifting from producing every step to steering and checking. Carlo Pagano worked alongside DeepMind's agents and took responsibility for checking the result. Anthropic's paper still needs humans to confirm the formal statement asks the right question. The valuable skill is judgment. Is this result real, and does it matter?
+HEART: What about content moderators? The Meta story mentions them.
+RYAN: Europe explicitly wants better-trained human moderators. So even as platforms use AI to filter ads, regulators are saying humans need to be in the loop, especially for fraud. Expect more roles in trust and safety, advertiser verification, and working with banks on fraud patterns.
+HEART: And for Andy, running an e-commerce brand?
+RYAN: Two roles change. The marketer and the customer service person. Marketing that relies on search clicks, like blog posts and gift guides, is getting less reliable, so building a direct audience, an email list, repeat customers, matters more. And customer service is about to meet agents. A dot asking for a price-drop refund, or Gemini comparing your return policy against three competitors. The person answering those requests needs clear rules to point to, and the policy pages need to be written so both people and machines can read them.
+HEART: I love that. Write your policies like a robot will check them, because one will.
+RYAN: Exactly.
+HEART: Time for my favorite part. Learn one thing.
+RYAN: Today's concept is hybrid encryption, sometimes called hybrid key exchange. It's the reason a lot of experts stayed calm this week.
+HEART: Okay, start from zero.
+RYAN: Step one. When your phone connects to your bank's website, the two sides need a shared secret key, so they can scramble everything they send each other. But they've never met, and anyone could be listening. So they use a clever math routine, called a key exchange, to agree on a secret right out in the open, without ever sending the secret itself.
+HEART: Like two people agreeing on a password in a crowded room, without anyone overhearing it.
+RYAN: Right. Step two. For many years, the most common routine has been based on elliptic curves. It's fast, it's small, and elliptic curves are among the methods this week's guidance flags.
+HEART: And step three is the new stuff.
+RYAN: Step three. Newer routines, the post-quantum ones, are built on different math, designed to resist both quantum computers and the old tricks. The main standard is called M L K E M. But it's newer, so it hasn't had decades of people attacking it.
+HEART: So you have an old method that's proven but maybe weakening, and a new method that's strong but less battle tested.
+RYAN: Exactly the dilemma. Step four is the clever bit. Hybrid means you do both at the same time. Your browser and the website run the old elliptic curve exchange and the new post-quantum exchange together, then blend the two results into one final key.
+HEART: And to steal the secret, an attacker would have to break both?
+RYAN: Yes. That's the whole point. If the old method turns out weaker than we thought, the new one still protects you. If the new one has a hidden flaw, the old one still protects you. Firefox said this week it will keep preferring exactly this hybrid combination.
+HEART: Give me the everyday picture.
+RYAN: Imagine your front door has two locks, made by two different companies, using two different designs. A burglar who learns to pick one brand still can't get in, because the second lock is completely different. Hybrid encryption is two locks from two locksmiths.
+HEART: And the British estimate that about seventy percent of their traffic already uses post-quantum protection, that's a lot of doors that already have the second lock. Though that second lock covers the secret key exchange. Website certificates and signatures, like bitcoin's, still need their own upgrade.
+RYAN: Right. The work now is fitting the second lock on every remaining door. Old devices, payment systems, and long-lived equipment that's hard to update.
+HEART: Got it. Two locks, two locksmiths. Now, be aware.
+RYAN: Today's warning is panic scams that ride big news. Specifically, crypto scams and fake celebrity investment ads that use this week's encryption headlines.
+HEART: Walk me through what that looks like.
+RYAN: When a scary but confusing story breaks, scammers move fast. Expect messages and ads saying things like, your wallet is no longer safe, move your coins to this quantum-safe wallet now. Or a fake support agent from your crypto exchange offering to help you migrate. Or an AI-generated video of a famous investor promising a secure new coin.
+HEART: And the trap is?
+RYAN: Usually one of two things. They ask for your recovery phrase, the list of words that controls your wallet, or they ask you to send coins to a new address. Either way, the money is gone, and crypto payments almost never come back.
+HEART: So what should people do?
+RYAN: Four things. One, never type or say your recovery phrase to anyone, for any reason. No real company will ever ask for it. Two, if you hold crypto at an exchange, check its official app or website directly for any security notice. Don't use a link from a text, email or ad. Coinbase, for example, said its upgrades were already under way. Three, treat any celebrity video selling an investment as fake until proven otherwise, and report the ad. That's exactly what Europe is pushing Meta to handle better. Four, tell older relatives about this now, because the scam usually arrives right after the headlines.
+HEART: And the boring but real protection?
+RYAN: Install updates. The genuine fixes for this week's encryption news arrive through ordinary updates to your phone, computer and browser. A message that says click here to secure your encryption is a scam. A normal system update is the real thing.
+HEART: One thing to watch this week.
+RYAN: Watch whether anyone describes the encryption finding publicly. Right now we have agencies saying a discovery exists without saying what it is. If details come out, we'll learn which systems are affected and how fast they need to change. Also watch for browser and operating system updates that mention cryptography changes. Those are the quiet signs of the fix rolling out.
+HEART: And one practical thing to try today?
+RYAN: Two options. For anyone, if you have Gemini or ChatGPT Plus, try a background agent on something low-stakes. Ask it to watch the price on an item you already plan to buy, and keep the setting that asks for your approval before it acts. You'll learn quickly what these agents are good at and where they stumble.
+HEART: And for Andy, the store owner?
+RYAN: Open your own return and price adjustment policy and read it as if you were an AI agent. Is there a clear rule for price drops after purchase? A time window? Is it written in plain sentences, not buried in an image? Ten minutes now could save a lot of back-and-forth when the agents start knocking.
+HEART: That's a very Friday kind of homework. Short and useful.
+RYAN: That's our show. Thanks for listening, Andy, and thanks to everyone listening on your way through the morning. Have a great weekend.
+HEART: Take care, everyone. See you next time.
+RYAN: That's your Tech Unzip.
