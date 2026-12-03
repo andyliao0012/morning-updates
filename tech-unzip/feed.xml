@@ -15,6 +15,18 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Fri 04 Dec · NSA crypto warning, AI math claims, Business Insider cuts</title>
+      <description>The NSA says AI companies privately reported a weakness in some of today&#x27;s encryption as bitcoin slides to a two-year low; Anthropic and DeepMind claim AI-made math breakthroughs; Business Insider cuts a quarter of staff over AI answers. Plus Europe vs Meta on AI scam ads, and background agents for hundreds of millions.</description>
+      <itunes:summary>The NSA says AI companies privately reported a weakness in some of today&#x27;s encryption as bitcoin slides to a two-year low; Anthropic and DeepMind claim AI-made math breakthroughs; Business Insider cuts a quarter of staff over AI answers. Plus Europe vs Meta on AI scam ads, and background agents for hundreds of millions.</itunes:summary>
+      <link>https://claude.ai/artifact/6Y5pZj2EQgH56b1mWyMiTU#8445d0db-c5e8</link>
+      <guid isPermaLink="false">tech-unzip-2026-12-04</guid>
+      <pubDate>Fri, 04 Dec 2026 07:00:00 +0800</pubDate>
+      <enclosure url="https://andyliao0012.github.io/morning-updates/tech-unzip/episodes/2026-12-04.mp3" length="14264300" type="audio/mpeg"/>
+      <itunes:duration>00:29:42</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Thu 03 Dec · AI hacks on governments, OpenAI fundraise stumbles, Google&#x27;s search agent</title>
       <description>Canada and the US say AI-assisted hackers hit government systems, OpenAI struggles to close a smaller funding round, and Google plans to turn Search into a personal agent. Plus Amazon&#x27;s open Ergo model, Nvidia&#x27;s space supercomputer, and CellGemma; we unzip mixture-of-experts models and passkeys.</description>
       <itunes:summary>Canada and the US say AI-assisted hackers hit government systems, OpenAI struggles to close a smaller funding round, and Google plans to turn Search into a personal agent. Plus Amazon&#x27;s open Ergo model, Nvidia&#x27;s space supercomputer, and CellGemma; we unzip mixture-of-experts models and passkeys.</itunes:summary>
