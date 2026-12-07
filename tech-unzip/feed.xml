@@ -15,6 +15,18 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Tue 08 Dec · DoorDash AI-tool breach, Taiwan stocks plunge, Meta&#x27;s Muse reaches Europe</title>
+      <description>DoorDash says hackers used AI tools in a breach a tracker puts at over 273 million customers, Taiwan&#x27;s market drops 5% as it joins the US hunt for smuggled AI servers, and Meta&#x27;s Muse agent launches in the EU. Plus an agent interoperability group, the Tumbler Ridge lawsuits against OpenAI, ads inside AI answers, and what an API is.</description>
+      <itunes:summary>DoorDash says hackers used AI tools in a breach a tracker puts at over 273 million customers, Taiwan&#x27;s market drops 5% as it joins the US hunt for smuggled AI servers, and Meta&#x27;s Muse agent launches in the EU. Plus an agent interoperability group, the Tumbler Ridge lawsuits against OpenAI, ads inside AI answers, and what an API is.</itunes:summary>
+      <link>https://claude.ai/artifact/6Y5pZj2EQgH56b1mWyMiTU#18463cfd-1dad</link>
+      <guid isPermaLink="false">tech-unzip-2026-12-08</guid>
+      <pubDate>Tue, 08 Dec 2026 07:00:00 +0800</pubDate>
+      <enclosure url="https://andyliao0012.github.io/morning-updates/tech-unzip/episodes/2026-12-08.mp3" length="13219052" type="audio/mpeg"/>
+      <itunes:duration>00:27:32</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Mon 07 Dec · Artex spy-agency breaches, Nvidia controls, AI sphere claim</title>
       <description>China-linked hackers reportedly used the AI tool Artex to breach systems used by the CIA and FBI; Nvidia delays its quarterly report and admits control weaknesses; OpenAI claims an AI disproof of the 4D Poincaré conjecture. Plus YouTube and AI music, AI shopping agents&#x27; 1-in-500 purchase rate, and time series forecasting explained.</description>
       <itunes:summary>China-linked hackers reportedly used the AI tool Artex to breach systems used by the CIA and FBI; Nvidia delays its quarterly report and admits control weaknesses; OpenAI claims an AI disproof of the 4D Poincaré conjecture. Plus YouTube and AI music, AI shopping agents&#x27; 1-in-500 purchase rate, and time series forecasting explained.</itunes:summary>
