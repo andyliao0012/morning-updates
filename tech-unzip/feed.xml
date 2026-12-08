@@ -15,6 +15,18 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Wed 09 Dec · Megaspeed charges, Claude crypto ban, EU cloud gatekeepers</title>
+      <description>The US charges a Megaspeed-linked CEO over $2.5 billion in Nvidia servers sent to China with dummy machines, Anthropic bars using Claude to develop attacks on widely used encryption, and Europe names AWS and Azure its first cloud gatekeepers. Plus Microsoft&#x27;s huge patch with an open Exchange hole, the NYT suing over Grok, new design tools for sellers, and vendor lock-in explained.</description>
+      <itunes:summary>The US charges a Megaspeed-linked CEO over $2.5 billion in Nvidia servers sent to China with dummy machines, Anthropic bars using Claude to develop attacks on widely used encryption, and Europe names AWS and Azure its first cloud gatekeepers. Plus Microsoft&#x27;s huge patch with an open Exchange hole, the NYT suing over Grok, new design tools for sellers, and vendor lock-in explained.</itunes:summary>
+      <link>https://claude.ai/artifact/6Y5pZj2EQgH56b1mWyMiTU#9473c23d-fdea</link>
+      <guid isPermaLink="false">tech-unzip-2026-12-09</guid>
+      <pubDate>Wed, 09 Dec 2026 07:00:00 +0800</pubDate>
+      <enclosure url="https://andyliao0012.github.io/morning-updates/tech-unzip/episodes/2026-12-09.mp3" length="13371500" type="audio/mpeg"/>
+      <itunes:duration>00:27:51</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Tue 08 Dec · DoorDash AI-tool breach, Taiwan stocks plunge, Meta&#x27;s Muse reaches Europe</title>
       <description>DoorDash says hackers used AI tools in a breach a tracker puts at over 273 million customers, Taiwan&#x27;s market drops 5% as it joins the US hunt for smuggled AI servers, and Meta&#x27;s Muse agent launches in the EU. Plus an agent interoperability group, the Tumbler Ridge lawsuits against OpenAI, ads inside AI answers, and what an API is.</description>
       <itunes:summary>DoorDash says hackers used AI tools in a breach a tracker puts at over 273 million customers, Taiwan&#x27;s market drops 5% as it joins the US hunt for smuggled AI servers, and Meta&#x27;s Muse agent launches in the EU. Plus an agent interoperability group, the Tumbler Ridge lawsuits against OpenAI, ads inside AI answers, and what an API is.</itunes:summary>
