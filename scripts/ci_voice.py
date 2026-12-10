@@ -10,6 +10,7 @@
 Any error is written to a *.error.txt file next to the input so it shows up in the
 repo (Google's error messages never contain the key).
 """
+import datetime as dt
 import glob
 import json
 import os
@@ -23,10 +24,18 @@ ELEVEN_VOICES = os.path.join(ROOT, "scripts", "eleven_voices.json")
 failed = False
 
 
-def voice(show, script, mp3):
-    """ElevenLabs first (Tech Unzip, once voices are chosen); Google Chirp 3 HD as backup."""
+def eleven_today(date):
+    """ElevenLabs only on the weekdays listed in eleven_voices.json ("days", default Mondays)."""
+    if not os.path.exists(ELEVEN_VOICES):
+        return False
+    days = json.load(open(ELEVEN_VOICES)).get("days", ["Mon"])
+    return dt.date.fromisoformat(date).strftime("%a") in days
+
+
+def voice(show, script, mp3, date):
+    """ElevenLabs for Tech Unzip on chosen days; Google Chirp 3 HD otherwise and as backup."""
     note = ""
-    if show == "tech-unzip" and os.environ.get("ELEVENLABS_API_KEY") and os.path.exists(ELEVEN_VOICES):
+    if show == "tech-unzip" and os.environ.get("ELEVENLABS_API_KEY") and eleven_today(date):
         r = subprocess.run(ELEVEN + [script, mp3], capture_output=True, text=True)
         if r.returncode == 0:
             return "elevenlabs", ""
@@ -60,7 +69,7 @@ for meta_path in sorted(glob.glob(os.path.join(ROOT, "*", "pending", "*.json")))
     try:
         meta = json.load(open(meta_path, encoding="utf-8"))
         mp3 = f"/tmp/{show}-{date}.mp3"
-        engine, note = voice(show, script, mp3)
+        engine, note = voice(show, script, mp3, date)
         cmd = [sys.executable, os.path.join(ROOT, "scripts", "publish_episode.py"), "--show", show,
                "--date", date, "--title", meta["title"], "--summary", meta["summary"], "--mp3", mp3]
         if meta.get("link"):
