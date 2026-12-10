@@ -24,6 +24,14 @@ API = "https://api.elevenlabs.io"
 VOICES_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "eleven_voices.json")
 MAX_CHARS = 2000   # characters per dialogue request; long scripts are split into chunks
 PAUSE = 0.35       # seconds of silence between chunks
+# ElevenLabs' standard voices, used when the key can't list voices (no voices_read permission)
+KNOWN = {"brian": "nPczCjzI2devNBz1zQrb", "sarah": "EXAVITQu4vr4xnSDCMaL", "chris": "iP95p4xoKVk53GoZ742B",
+         "jessica": "cgSgspJ2msm6clMCkdW9", "eric": "cjVigY5qzO86Huf0OWal", "laura": "FGY2WhTYpPnrIDTdsKH5",
+         "liam": "TX3LPaxmHKxFdv7VOQHJ", "alice": "Xb7hH8MSUJpSbSDYk0k2", "george": "JBFqnCBsd6RMkjVDRZzb"}
+
+
+class NoPermission(Exception):
+    pass
 
 
 def key():
@@ -42,6 +50,8 @@ def call(path, body=None):
             return r.read()
     except urllib.error.HTTPError as e:
         msg = e.read().decode(errors="replace")[:800]
+        if "missing_permissions" in msg:
+            raise NoPermission(msg)
         if "quota" in msg.lower():
             print(f"ElevenLabs credits ran out: {msg}", file=sys.stderr)
             sys.exit(3)
@@ -49,7 +59,11 @@ def call(path, body=None):
 
 
 def account():
-    s = json.loads(call("/v1/user/subscription"))
+    """Plan and credits left, or None if the key isn't allowed to read them."""
+    try:
+        s = json.loads(call("/v1/user/subscription"))
+    except NoPermission:
+        return None
     return {"tier": s.get("tier"), "used": s.get("character_count"), "limit": s.get("character_limit"),
             "left": (s.get("character_limit") or 0) - (s.get("character_count") or 0),
             "resets_unix": s.get("next_character_count_reset_unix")}
@@ -64,8 +78,11 @@ def resolve(names):
             out[n] = n
             continue
         if lookup is None:
-            vs = json.loads(call("/v1/voices"))["voices"]
-            lookup = {v["name"].split(" - ")[0].strip().lower(): v["voice_id"] for v in vs}
+            try:
+                vs = json.loads(call("/v1/voices"))["voices"]
+                lookup = {v["name"].split(" - ")[0].strip().lower(): v["voice_id"] for v in vs}
+            except NoPermission:
+                lookup = KNOWN
         vid = lookup.get(n.lower())
         if not vid:
             raise SystemExit(f"Voice not found in this ElevenLabs account: {n}")
@@ -107,7 +124,7 @@ def main():
     a = ap.parse_args()
 
     if a.account:
-        print(json.dumps(account()))
+        print(json.dumps(account() or {"note": "key has no user_read permission"}))
         return
 
     cfg = {}
@@ -122,7 +139,7 @@ def main():
     turns = parse(a.script)
     need = sum(len(t) for _, t in turns)
     acct = account()
-    if acct["left"] < need:
+    if acct and acct["left"] < need:
         print(f"Not enough ElevenLabs credits: need about {need}, have {acct['left']}", file=sys.stderr)
         sys.exit(3)
 
