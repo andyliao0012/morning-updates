@@ -18,7 +18,22 @@ import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TTS = [sys.executable, os.path.join(ROOT, "scripts", "google_tts.py")]
+ELEVEN = [sys.executable, os.path.join(ROOT, "scripts", "eleven_tts.py")]
+ELEVEN_VOICES = os.path.join(ROOT, "scripts", "eleven_voices.json")
 failed = False
+
+
+def voice(show, script, mp3):
+    """ElevenLabs first (Tech Unzip, once voices are chosen); Google Chirp 3 HD as backup."""
+    note = ""
+    if show == "tech-unzip" and os.environ.get("ELEVENLABS_API_KEY") and os.path.exists(ELEVEN_VOICES):
+        r = subprocess.run(ELEVEN + [script, mp3], capture_output=True, text=True)
+        if r.returncode == 0:
+            return "elevenlabs", ""
+        note = (r.stderr or r.stdout).strip().splitlines()[-1][:300] if (r.stderr or r.stdout).strip() else "unknown error"
+        print(f"ElevenLabs failed, using Google: {note}", file=sys.stderr)
+    run(TTS + [script, mp3])
+    return "google", note
 
 
 def run(cmd):
@@ -45,7 +60,7 @@ for meta_path in sorted(glob.glob(os.path.join(ROOT, "*", "pending", "*.json")))
     try:
         meta = json.load(open(meta_path, encoding="utf-8"))
         mp3 = f"/tmp/{show}-{date}.mp3"
-        run(TTS + [script, mp3])
+        engine, note = voice(show, script, mp3)
         cmd = [sys.executable, os.path.join(ROOT, "scripts", "publish_episode.py"), "--show", show,
                "--date", date, "--title", meta["title"], "--summary", meta["summary"], "--mp3", mp3]
         if meta.get("link"):
@@ -59,7 +74,9 @@ for meta_path in sorted(glob.glob(os.path.join(ROOT, "*", "pending", "*.json")))
         for p in (meta_path, script, err_path):
             if os.path.exists(p):
                 os.remove(p)
-        print(f"Published {show} {date}")
+        with open(os.path.join(ROOT, show, "voicing-log.txt"), "a") as log:
+            log.write(f"{date}{file_suffix}\t{engine}\t{note}\n")
+        print(f"Published {show} {date} ({engine})")
     except Exception as e:  # keep going with other episodes
         note_error(err_path, e)
 
@@ -74,6 +91,25 @@ if os.path.exists(req):
         if os.path.exists(err_path):
             os.remove(err_path)
         print("Samples made")
+    except Exception as e:
+        note_error(err_path, e)
+
+ereq = os.path.join(ROOT, "samples", "eleven-request.json")
+if os.path.exists(ereq):
+    err_path = os.path.join(ROOT, "samples", "error.txt")
+    try:
+        acct = subprocess.run(ELEVEN + ["--account"], capture_output=True, text=True)
+        open(os.path.join(ROOT, "samples", "eleven-account.json"), "w").write(acct.stdout or acct.stderr)
+        r = json.load(open(ereq, encoding="utf-8"))
+        script = "/tmp/eleven-sample.txt"
+        open(script, "w").write(r["script"])
+        for ryan, heart in r["pairs"]:
+            run(ELEVEN + [script, os.path.join(ROOT, "samples", f"eleven-{ryan}-{heart}.mp3"),
+                          "--ryan", ryan, "--heart", heart])
+        os.remove(ereq)
+        if os.path.exists(err_path):
+            os.remove(err_path)
+        print("ElevenLabs samples made")
     except Exception as e:
         note_error(err_path, e)
 
