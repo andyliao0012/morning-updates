@@ -32,10 +32,10 @@ def eleven_today(date):
     return dt.date.fromisoformat(date).strftime("%a") in days
 
 
-def voice(show, script, mp3, date):
+def voice(show, script, mp3, date, force=False):
     """ElevenLabs for Tech Unzip on chosen days; Google Chirp 3 HD otherwise and as backup."""
     note = ""
-    if show == "tech-unzip" and os.environ.get("ELEVENLABS_API_KEY") and eleven_today(date):
+    if show == "tech-unzip" and os.environ.get("ELEVENLABS_API_KEY") and (force or eleven_today(date)):
         r = subprocess.run(ELEVEN + [script, mp3], capture_output=True, text=True)
         if r.returncode == 0:
             return "elevenlabs", ""
@@ -69,7 +69,7 @@ for meta_path in sorted(glob.glob(os.path.join(ROOT, "*", "pending", "*.json")))
     try:
         meta = json.load(open(meta_path, encoding="utf-8"))
         mp3 = f"/tmp/{show}-{date}.mp3"
-        engine, note = voice(show, script, mp3, date)
+        engine, note = voice(show, script, mp3, date, meta.get("elevenlabs", False))
         cmd = [sys.executable, os.path.join(ROOT, "scripts", "publish_episode.py"), "--show", show,
                "--date", date, "--title", meta["title"], "--summary", meta["summary"], "--mp3", mp3]
         if meta.get("link"):
