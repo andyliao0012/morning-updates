@@ -1,0 +1,168 @@
+RYAN: Good morning Andy, and everyone listening. This is Tech Unzip for Friday, December eleventh. I'm Ryan.
+HEART: And I'm Heart. Happy Friday. We made it to the end of the week, and it's a busy one to finish on.
+RYAN: It really is. Here are the top three. Attacks that one government official describes as AI driven hit unemployment systems in at least seventeen American states, and several had to switch their websites off.
+HEART: Google opens its Gemini agent to businesses around the world, and here's the twist, it will run Anthropic's and OpenAI's models inside it too.
+RYAN: And Britain's competition watchdog opens an investigation into whether Meta is blocking rival AI agents from WhatsApp.
+HEART: Plus a European plan that says a human, not an algorithm, has to make the call when someone gets fired. And some very big chip numbers out of Taiwan.
+RYAN: Let's get into it.
+RYAN: Story one. The unemployment system attacks.
+HEART: Okay, so what actually happened?
+RYAN: Starting last Friday, December fourth, unemployment insurance systems in at least seventeen states were hit by attacks over about six days. That comes from a government official who spoke to the Associated Press, and that official described them as artificial intelligence attacks.
+HEART: Seventeen states. And some of them actually went dark?
+RYAN: At least seven took their portals offline, according to the same official. On Wednesday evening, the A P itself found sites down in at least nine states, including Kansas, Maryland, Missouri, New Jersey, Pennsylvania, South Carolina, South Dakota, Texas and Wisconsin.
+HEART: What were the attackers actually trying to do? Steal data, or something else?
+RYAN: The signs point to fraud. The official described spikes in unemployment claims filed in the names of people who had died, and an unusual number of changes to claimants' email addresses and bank details.
+HEART: Ah. So change where the money goes, then collect someone else's benefits.
+RYAN: That's the classic playbook, and it's the same thing that hit these systems hard during the pandemic. The difference this time, if the official is right, is that AI tools let attackers run it faster and at far larger scale.
+HEART: What did the states say?
+RYAN: Maryland's governor, Wes Moore, said multiple states, including Maryland, were managing outages. Wisconsin said it took its portal offline to protect claimants' information, and that claims were still being processed. Kansas called it a technical incident.
+HEART: And the federal government?
+RYAN: The official told the A P that the Labor Department was briefed at a meeting with states on Wednesday, and the department didn't answer the A P's questions. One expert, Haywood Talcove, who heads the government arm of LexisNexis Risk Solutions, said it is going to cost taxpayers and people in need a lot of money, and he suggested government agencies block AI agents for now.
+HEART: So what don't we know yet?
+RYAN: Quite a lot. We don't know who's behind it. We don't know exactly which tools were used, because the AI claim rests on one unnamed official. We don't know how many fraudulent payments went out, or whether personal data was stolen. And the A P says it's not certain all of the offline sites were tied to the attacks.
+HEART: And this fits a pattern we've been tracking, right? Canada, Britain's pensions department, and now American state agencies.
+RYAN: Exactly. Government services that hand out money are becoming a favorite target. We'll come back to what that means for you in the unzip.
+RYAN: Story two. Google's Gemini agent goes global, with rivals inside.
+HEART: This one surprised me. Tell me the basics.
+RYAN: On Wednesday, Google's chief executive Sundar Pichai posted that the Gemini agent is now expanding to businesses worldwide, on the web and on phones. Think of it as one prompt box for work. It can answer questions, write and run code, make images, and work across your email, calendar and documents.
+HEART: And it plugs into other company software too?
+RYAN: It does. Google says it connects to tools like Slack, Salesforce, Jira, ServiceNow and Microsoft 365, and to company data in other clouds without copying the files across.
+HEART: Okay, now the twist.
+RYAN: The twist is model choice. Business administrators can switch on Anthropic's Claude Opus five point five and Claude Sonnet five point five right now. OpenAI's models are due to arrive in a preview next week. Google says that will make it the only big cloud company offering the three leading closed frontier model families in one business AI platform.
+HEART: That's a bit like a supermarket stocking its biggest competitors' brands on its own shelves.
+RYAN: That's a good way to put it. Pichai's line was that no single model fits every job.
+HEART: And there's something called minis?
+RYAN: Yes. Minis are small, specialized helper agents for repeat jobs, like onboarding a new hire or a weekly sales report. A personal mini works for one person. A team mini works with a whole team and even gets its own Workspace account. They're in preview, so not everyone has them yet.
+HEART: Did Google share any numbers?
+RYAN: A few, and remember these are Google's own figures. It says nearly ninety percent of the Fortune one hundred use Gemini, and the Gemini app has about one billion users. It also claims that hooking the agent up to a company's data catalog makes answers nearly four times more accurate.
+HEART: Give me an example of what a business actually does with this.
+RYAN: Google named a few customers. Logitech is treating minis like teammates with their own inboxes and chat seats. AirAsia Next connected Gemini to its data and code so live numbers turn into engineering fixes and reports. And consultants at Deloitte used it to automate proposal work across email and shared drives.
+HEART: So less, ask a chatbot a question, and more, give a digital colleague a recurring job.
+RYAN: That's the shift Pichai described. People going from wanting Gemini to know things, to wanting it to do things.
+HEART: Why does this matter beyond big companies?
+RYAN: Two reasons. First, it shows the race is shifting from who has the best model to who owns the place where you do your work. Second, it's a quiet admission that companies want to mix and match models, and don't want to be locked to one. A personal version for consumers is promised soon, but there's no date or pricing yet.
+RYAN: Story three. Britain investigates Meta over AI agents on WhatsApp.
+HEART: This one is very relevant for anyone selling online. What's going on?
+RYAN: On Wednesday, Britain's Competition and Markets Authority, the C M A, opened a formal investigation into Meta. The concern is that Meta may be preventing third-party AI assistants and agents from reaching their users through WhatsApp, while Meta's own assistants, Meta AI and its Muse agent, are easy to find and prominent on the app.
+HEART: So, Meta lets its own agent in the front door and keeps the others outside.
+RYAN: That's the suspicion. The case is about abuse of a dominant position under Britain's competition law. The C M A will first look at whether Meta is dominant in any British market, and then whether its behavior is abusive. And it stresses that no one should assume the law has been broken at this stage.
+HEART: Is anything going to change quickly, or does this drag on for years?
+RYAN: That's the interesting part. The C M A told Meta it is minded to impose interim measures. Those would stop Meta from restricting rival AI agents' access to WhatsApp while the investigation runs. It hasn't formally imposed them yet.
+HEART: And Europe has been down a similar road with WhatsApp and rival chatbots.
+RYAN: It has. Brussels has had its own case on this. Britain is now moving on the agent version of the same question.
+HEART: Why should a small online store care?
+RYAN: Because messaging apps are becoming storefronts. If shoppers start asking an agent inside WhatsApp to find and buy things, then whoever controls which agents are allowed in, controls a lot of the shopping. This decision helps set who gets to stand at that door.
+HEART: And what's unknown?
+RYAN: Meta's full response, whether the interim measures happen, and how long the case takes. There's no deadline listed yet.
+RYAN: Story four. Europe says a human has to make the call on firing.
+HEART: This is about jobs, so I'm all ears.
+RYAN: Euronews obtained a leaked early draft of the European Commission's Quality Jobs Act, and Politico has reported on versions of it too. The headline rule is simple. A decision to end someone's employment must be taken by a human being, not by an algorithmic management system.
+HEART: Has that been a real problem?
+RYAN: It has. The principle comes from an earlier European law on gig platform workers. Euronews points to Uber drivers in the Netherlands who were dismissed without meaningful human review. This draft would stretch that idea to almost every workplace.
+HEART: What else is in it?
+RYAN: The scope is broad. It covers nearly any software that uses personal data to monitor or evaluate work, though basic tools like clocking in or calculating pay are left out. Employers would have to use monitoring in proportion, so it doesn't put excessive pressure on people.
+HEART: And there are outright bans?
+RYAN: Several, in this draft. No predicting how workers will behave or whether they'll use their rights. No inferring sensitive traits. No processing emotional or psychological data. And no processing brain data, the kind of signals a headset could pick up. Some versions reported by Politico add safety exceptions, like monitoring fatigue in risky jobs, but not productivity.
+HEART: Brain data at work. That sounds like science fiction.
+RYAN: It sounds far off, but lawmakers would rather set the rule before the gadgets arrive. The draft also gives unions or works councils the right to ask for a review of an algorithm after repeated complaints, and requires employers to fix a flawed system and compensate workers who were harmed. And it would create a Europe-wide right to disconnect, which today exists in only thirteen member states.
+HEART: Is this law yet?
+RYAN: No, and that's important. This is a leaked draft that could change. The Commission is due to present the act on Tuesday, December fifteenth. Then it's a directive, which means each country has to write it into its own law. That takes years.
+RYAN: Story five. A big data center for Anthropic hits pause.
+HEART: Okay, the money side of AI. What happened?
+RYAN: Nscale, a British data center developer, says it's doing what it calls a managed ramp-down of work at its Monarch Compute Campus in West Virginia while it secures financing. TechCrunch reports the first phase was planned at about one point four gigawatts, and Nscale was set to provide roughly a third of that to Anthropic.
+HEART: And how big was Anthropic's commitment?
+RYAN: Anthropic has said it would spend up to forty five billion dollars to use Nvidia chips hosted there. Work was already going to pause for the holidays. Now the pause looks likely to stretch into next year, and Nscale hopes to close new financing in the first quarter of twenty twenty seven. It has also pushed its planned stock market listing into next year.
+HEART: Help me picture one point four gigawatts.
+RYAN: Roughly speaking, a gigawatt is about what a large power plant produces. So the first phase alone was meant to draw more than a big power station's worth of electricity, around the clock, just to run and cool computer chips.
+HEART: That's a lot of electricity for one campus.
+RYAN: It is, and that's why these projects need huge amounts of borrowed money up front, long before they earn anything.
+HEART: Why can't it get the money?
+RYAN: Nscale points to current market conditions. TechCrunch links it to a wider change at Nvidia, which has often helped back these deals, people even nicknamed it the Bank of Nvidia. Nvidia's own delayed quarterly report this week warned that data center partners have had delays raising money and securing land and power. To be clear, though, nobody has said Nvidia directly caused this pause.
+HEART: Has Anthropic said anything?
+RYAN: Not in what we read. So we don't know whether its plans change, or whether it will look for the capacity somewhere else.
+HEART: So the takeaway is that building AI is limited by money and electricity, not just clever code.
+RYAN: That's it. Promises of tens of billions are only as solid as the financing underneath them.
+RYAN: Story six. Taiwan's chip numbers keep climbing.
+HEART: And now the opposite mood.
+RYAN: Right. On Thursday, T S M C, the Taiwanese company that makes most of the world's advanced chips, reported November revenue of about five hundred sixty two billion New Taiwan dollars. That's up about sixty four percent from a year earlier.
+HEART: Wow. Is that a record month?
+RYAN: Not quite. It's down about four percent from October. But for the first eleven months of the year, revenue is up about forty five percent compared with last year. That's what AI demand looks like on a factory's books.
+HEART: And there was another chip report, right?
+RYAN: Broadcom, the American company that designs custom AI chips for big cloud companies, reported its quarter on Wednesday. Revenue was about thirty five billion dollars, nearly double a year ago. AI chip revenue alone was about twenty two billion dollars, up roughly two hundred forty five percent. And it expects about twenty six billion dollars from AI chips next quarter.
+HEART: So in the same week, one data center pauses for lack of money, and the chipmakers post giant numbers.
+RYAN: That's the picture. Demand for chips is very strong right now, while the people building the buildings to put them in are finding money harder to raise. Both things can be true at once.
+RYAN: Quick hits.
+HEART: First, a follow up on something OpenAI announced at the end of October. Its help pages now spell out how ChatGPT handles conversations that raise serious concerns about violence toward others. A warning comes first, then the conversation can be ended, and repeated cases can bring a twenty four hour account suspension. It's still rolling out gradually on personal accounts.
+RYAN: Second, a cloud security warning from South Korea. The cloud provider N H N Cloud confirmed that attackers broke in and installed malware. Some reports point to flaws in Nvidia graphics chip drivers, but the exact way in hasn't been confirmed. The company says it hasn't confirmed any personal data was taken, and it is sending notices to affected customers.
+HEART: Third, Exa, a startup that builds search engines for AI agents rather than for people, raised five hundred million dollars at a valuation of seven billion dollars, according to TechCrunch. That's a sign investors think agents will need their own web.
+RYAN: And fourth, a money reminder. If you bought certain newer iPhones in the United States between June twenty twenty four and late March twenty twenty five, you may be able to claim from Apple's two hundred fifty million dollar settlement over delayed Siri AI features. The deadline is December twenty first. Use the official settlement website, and type the address yourself.
+HEART: Okay, let's unzip it.
+RYAN: Let's start with the big picture. Heart, what are the takeaways you'd keep from today?
+HEART: Three, I think. First, AI is now being used against the plumbing of everyday life, not just big companies. Unemployment checks are a lifeline, and if the official's account is right, these attacks went after exactly the part of the system that moves money.
+RYAN: Agreed. And the second?
+HEART: Second, the fight is about doors. Google letting rivals' models into its agent, and Britain asking whether Meta keeps rival agents out of WhatsApp, are two sides of the same question. Who decides which AI gets to sit between you and what you want?
+RYAN: And third?
+HEART: Third, rules about AI are moving from theory to the workplace. Europe's draft says a human must decide a firing. That's a very concrete line, and other places will watch how it works.
+RYAN: I'd add one quiet fourth point. The AI boom is physical and financial. Chips are selling like crazy, but a data center needs land, power and lenders. When one of those wobbles, a forty five billion dollar plan can pause.
+HEART: Let's talk about society and everyday life. What does the unemployment story mean for regular people?
+RYAN: The most direct impact is on the people who need the money. When a portal goes offline to stop fraud, a real person waiting on a benefit payment has to sit on hold instead. Defending the system can slow it down for honest users.
+HEART: That's the trade-off nobody likes. More checks mean more friction.
+RYAN: And it's going to get sharper. If attackers can file thousands of convincing claims in minutes, agencies will add more identity checks, more waiting periods, more phone calls. That protects public money, but it hurts people who don't have easy access to a smartphone or who struggle with forms.
+HEART: And there's a fairness question with the Europe story too. If an algorithm can score your work, at least a human has to look you in the eye before firing you. That's about dignity as much as efficiency.
+RYAN: There's also a trust thread. If people keep hearing that government sites are being hit, they may be quicker to believe a fake text that says, your benefit account is locked, click here. Scammers ride on real news.
+HEART: What about the WhatsApp and Gemini side? How does that touch everyday life?
+RYAN: More and more of what you do online may start with asking an agent rather than opening a website. Which agents you can use inside the apps you already have shapes what you're shown, which stores you buy from, and what data gets shared. Competition cases like this one decide whether you get real choices or just the house brand.
+HEART: Is there a hopeful side to all this? It can feel like a lot of bad news in one morning.
+RYAN: There is. The same AI tools that help attackers also help defenders spot strange patterns, like a sudden wave of claims for people who've passed away. And notice what's happening with rules. Britain is acting before agents are everywhere, not ten years later. Europe is writing workplace limits before brain-reading headsets are common. That's society trying to get ahead for once.
+HEART: And the chip numbers mean the money is still flowing into the industry, even if some projects stumble.
+RYAN: Right. Not a bubble popping, not a boom without limits. More like a busy road with some potholes.
+HEART: Let's do work and jobs. Who's affected by today's news?
+RYAN: Start with government. Fraud investigators and identity verification teams in state agencies are about to be very busy. So are the call center staff who answer the phone when a portal goes dark. Those roles get more important, and probably more stressful.
+HEART: And on the security side?
+RYAN: Security analysts who can spot automated traffic, people who tune bot defenses, and engineers who can patch old government systems quickly. A lot of these benefit systems run on older software, and there's real demand for people who can modernize them safely.
+HEART: What about human resources?
+RYAN: Big one. If Europe's rule lands, human resources managers and team leaders will have to document how they made a dismissal decision, and show that a person actually reviewed it rather than rubber-stamping a score. Employment lawyers and works council representatives will be asked to review algorithms. That's a new skill, reading a system's output critically.
+HEART: And the Google story?
+RYAN: It changes the job of whoever runs a company's IT. Instead of picking one AI vendor, they'll be choosing which models to switch on for which tasks, and setting what each agent is allowed to touch. You could call it AI operations. And everyday office workers may find a mini doing their weekly report, which frees time but also means checking its work.
+HEART: And the chip and data center story?
+RYAN: Electricians, power engineers and construction crews are still in demand, but those jobs depend on financing. If projects pause, crews get sent home. It's a reminder that the AI economy has very physical jobs in it, and they're tied to interest rates and lenders, not just to technology.
+HEART: For you, Andy, running a small store, the agent door question is the one to watch. If shoppers start buying through agents inside messaging apps, being visible to those agents becomes part of marketing.
+RYAN: Okay, time for Learn one thing.
+HEART: I'll take this one. Today's concept is rate limiting and bot detection. In plain words, how does a website tell the difference between a person and a program, and how does it stop a flood?
+RYAN: Perfect for today. Walk us through it.
+HEART: Step one. Every time you use a website, your browser sends requests. Log in, click submit, change your bank details. The site sees each request arriving, along with some clues about where it came from.
+RYAN: Clues like what?
+HEART: The internet address it came from, what kind of browser it claims to be, how fast the requests arrive, and how the person moves through the page. A human takes a few seconds to type. A program can fill a form in a fraction of a second.
+RYAN: So step two is spotting patterns.
+HEART: Right. Bot detection looks for things that don't look human. Hundreds of logins from one address. Perfectly identical timing. A brand new account that immediately changes its bank details. None of these prove fraud alone, but together they raise a flag.
+RYAN: And step three is rate limiting.
+HEART: Yes. Rate limiting simply means, you can only do this so many times in a period. For example, only five login attempts per minute from one address, or only one change of bank details per day per account. It doesn't decide who's good or bad. It just slows everyone down to a human pace.
+RYAN: Give me the everyday analogy.
+HEART: Think of a bakery with a sign that says, limit two loaves per customer. The baker doesn't need to know who you are. The rule just stops one person from walking in and clearing the shelves. Bot detection is the baker noticing the same person coming back in a different hat ten times.
+RYAN: I like that. So why is AI making this harder?
+HEART: Step four. AI agents can act more like people. They can pause, vary their timing, and fill forms in a natural-looking way. And attackers can spread requests across thousands of addresses, so no single one hits the limit. So defenders add other checks, like a code sent to a trusted phone, a waiting period before a bank change takes effect, or a call to confirm.
+RYAN: And the catch?
+HEART: The catch is that legitimate AI agents, the ones shoppers might actually use, look like bots too. So every website now has a decision to make. Block all agents, like the expert suggested for government sites, or let in the trusted ones and slow down the rest.
+RYAN: Which is exactly the WhatsApp question from a different angle. Who gets let through the door.
+HEART: Exactly. Limit two loaves per customer, and check the hats.
+RYAN: Now, Be aware.
+HEART: This one's practical. Today's warning is about unemployment and benefits fraud in your name, and as a small business owner, Andy, there's an employer angle too.
+RYAN: Start with individuals.
+HEART: When criminals file fake claims, they often use real people's identities, including people who still have jobs. You might not notice until a letter arrives from a state agency about a claim you never filed, or until January, when a tax form shows unemployment benefits you never received.
+RYAN: So what should people do?
+HEART: First, if you get a letter, email or tax form about a claim you didn't make, report it to your state's unemployment agency through its official website or phone number, and keep a copy. Don't ignore it, because those benefits can show up as income on your taxes.
+RYAN: And the employer angle?
+HEART: If you employ anyone, the state usually sends you a notice when someone files a claim against your account. If you get one for a person who never worked for you, or someone who still does, respond and report it as fraud. Otherwise it can affect your unemployment tax rate.
+RYAN: And the scam that rides along with this news?
+HEART: Expect texts and emails saying your benefits portal is locked or your claim needs verifying, with a link. Don't tap it. Government agencies generally don't fix accounts through a link in a text. Go to the agency's site by typing the address, or call the number on an official letter.
+RYAN: And one more for everyone.
+HEART: Yes. Look at any account where money lands, your bank, your payroll provider, your store's payout settings, and turn on alerts for changes to bank details or email address. Those were exactly the changes attackers were making in this wave.
+RYAN: One thing to watch in the days ahead.
+HEART: Next Tuesday, December fifteenth, when the European Commission is due to present its Quality Jobs Act. Watch whether the human decision rule on firing survives, whether the brain data ban stays, and how broad the definition of workplace software is. That tells you how far Europe wants to go on AI at work.
+RYAN: I'd also keep half an eye on whether Britain actually imposes those interim measures on Meta. If it does, that's a fast change.
+HEART: And one practical thing to try today?
+RYAN: Here's one, especially for you, Andy. Log into your store platform and your payment processor, and find the payout or bank account settings. Check three things. Who on your team has permission to change them. Whether changes need a second confirmation, like a code to your phone. And whether you get an alert when they change. Turn on whatever alerts are available. It takes ten minutes, and it closes the exact door these fraudsters were walking through.
+HEART: And if you're not running a store, do the same thing with your bank and your work payroll account.
+RYAN: That's the show. Thank you, Andy, and thank you to everyone listening. Have a great weekend.
+HEART: Take care, everyone. See you next time.
+RYAN: That's your Tech Unzip.
