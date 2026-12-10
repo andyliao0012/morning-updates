@@ -1,0 +1,1 @@
+ElevenLabs error 404: {"detail":{"type":"not_found","code":"voice_not_found","message":"A voice with voice_id 'EXAVITQu4vr4xnSDCMaL' was not found.","status":"voice_not_found","request_id":"d8537a3da213f8393855c75a5549f705"}}
