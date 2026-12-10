@@ -1,6 +1,17 @@
 [
   {
     "date": "2026-12-10",
+    "suffix": "-eleven",
+    "file": "2026-12-10-eleven.mp3",
+    "title": "Thu 10 Dec (ElevenLabs voices) · AI brakes push, Samsung cooling buy, Claude dwarf planet",
+    "summary": "Microsoft and California push for power to halt dangerous AI, Samsung buys cooling maker Modexus for $14.5 billion, and Claude helps spot a possible dwarf planet. Plus Gemini glasses, QuickBooks in Claude, and the changed-bank-details invoice scam.",
+    "link": "https://claude.ai/artifact/6Y5pZj2EQgH56b1mWyMiTU#0a57b744-ecd6",
+    "type": "full",
+    "bytes": 21487743,
+    "seconds": 1790
+  },
+  {
+    "date": "2026-12-10",
     "suffix": "",
     "file": "2026-12-10.mp3",
     "title": "Thu 10 Dec · AI brakes push, Samsung cooling buy, Claude dwarf planet",
