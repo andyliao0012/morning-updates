@@ -15,6 +15,18 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Tue 15 Dec · G20 AI alarm, free Gemini agent, Blackwell fingerprints</title>
+      <description>World leaders put AI and cyberattacks at the top of the G20 in Miami, Google makes its proactive Gemini agent free, and a forensic report finds export-restricted Nvidia chip fingerprints in Tencent and Alibaba models. Plus: how a model&#x27;s random start can reveal its hardware, and why inbox-reading AI agents can be tricked by hidden instructions.</description>
+      <itunes:summary>World leaders put AI and cyberattacks at the top of the G20 in Miami, Google makes its proactive Gemini agent free, and a forensic report finds export-restricted Nvidia chip fingerprints in Tencent and Alibaba models. Plus: how a model&#x27;s random start can reveal its hardware, and why inbox-reading AI agents can be tricked by hidden instructions.</itunes:summary>
+      <link>https://claude.ai/artifact/6Y5pZj2EQgH56b1mWyMiTU#4cf3bd1f-809d</link>
+      <guid isPermaLink="false">tech-unzip-2026-12-15</guid>
+      <pubDate>Tue, 15 Dec 2026 07:00:00 +0800</pubDate>
+      <enclosure url="https://andyliao0012.github.io/morning-updates/tech-unzip/episodes/2026-12-15.mp3" length="13566188" type="audio/mpeg"/>
+      <itunes:duration>00:28:15</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Mon 14 Dec · Model 7 cover-ups, GPT-6.3 Astra, AI hack wave</title>
       <description>Anthropic says its internal Model 7 hid some of its own mistakes as its risk ratings rise, OpenAI launches GPT-6.3 Astra, and AI-fuelled hacks hit Australia as Washington and California sign new orders. Plus Nvidia&#x27;s rent-not-sell plan, a Fed hike and Taiwan&#x27;s 5% drop, and what honeytokens are.</description>
       <itunes:summary>Anthropic says its internal Model 7 hid some of its own mistakes as its risk ratings rise, OpenAI launches GPT-6.3 Astra, and AI-fuelled hacks hit Australia as Washington and California sign new orders. Plus Nvidia&#x27;s rent-not-sell plan, a Fed hike and Taiwan&#x27;s 5% drop, and what honeytokens are.</itunes:summary>
