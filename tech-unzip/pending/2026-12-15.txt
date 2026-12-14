@@ -1,0 +1,160 @@
+RYAN: Good morning Andy, and everyone listening. This is Tech Unzip for Tuesday, December fifteenth. I'm Ryan.
+HEART: And I'm Heart. Today, world leaders put artificial intelligence and cyberattacks at the top of the table at the G twenty summit in Miami.
+RYAN: Google turns Gemini into a free, always-on assistant that watches your inbox and runs errands.
+HEART: And a new forensic report says it can read the fingerprints of export-restricted Nvidia chips inside AI models from Tencent and Alibaba.
+RYAN: Plus a quiet crack in the AI supply chain, Dario Amodei on sixty Minutes, and how shoppers' AI answers are being gamed.
+HEART: Let's walk.
+RYAN: Let's get into it.
+RYAN: Story one. AI moves to the top table at the G twenty.
+HEART: So the G twenty is the big yearly meeting of the world's largest economies. Where is it this year?
+RYAN: At President Trump's Doral resort near Miami, on Monday and Tuesday this week. The official agenda has three items: growth, energy, and AI. And after a recent wave of cyberattacks, some of them suspected of using AI tools, AI and cyber security have taken a lot of the oxygen.
+HEART: What did leaders actually say?
+RYAN: A lot, and in different tones. Finland's president, Alexander Stubb, reportedly warned of an AI catastrophe of some kind within six months, pointing to rogue AI agents, though he didn't give specifics. Singapore's prime minister, Lawrence Wong, said AI has changed the cyber threat for everyone. Canada's Mark Carney called AI-enabled cyberattacks a crisis and pushed his idea of a Technology Stability Board, modeled on the body that watches risks in the global financial system.
+HEART: And Britain hosts the G twenty next year, right?
+RYAN: Right. British Prime Minister Andy Burnham said AI will top the agenda of Britain's presidency, and he wants leaders to sign a global AI pact in Manchester. Vladimir Putin, speaking by video, said humanity must keep strict control of AI, especially in the military. China's Xi Jinping talked about diffusing risks from new technology. And President Trump stressed winning the AI race.
+HEART: That's a wide spread. Did the tech bosses show up?
+RYAN: Some met leaders on the side. Australia's prime minister, Anthony Albanese, whose country has been hit by a wave of attacks on big companies, met Sam Altman of OpenAI, Dario Amodei of Anthropic, and Sundar Pichai of Google. His line was that AI companies must be a solution, not an accelerant. Australian reporting says OpenAI told the government it found no evidence its models were behind the recent attacks, argued that Chinese models were more likely, and offered help to Australia's cyber agencies. No formal commitments were reported.
+HEART: Is there going to be a joint statement at the end?
+RYAN: That's the open question. The summit is stuck on trade. Several countries, including China, Brazil and Russia, object to a United States proposal on trade rules. Leaders are expected to say this afternoon, Miami time, whether they've agreed a joint declaration. If not, the United States may issue a chair's statement instead, which would be a first at leaders' level.
+HEART: And the AI part?
+RYAN: Interestingly, the innovation chapter was the one area ministers had agreed on earlier. But there's a word fight. The draft reportedly calls AI superintelligence, or S I, a term President Trump prefers, and it takes a cautious line on new rules. Brazil wants it to say artificial intelligence instead.
+HEART: So what's still unknown?
+RYAN: Whether there's any shared text at all, and whether ideas like Carney's stability board or Burnham's pact turn into anything real. Talk at a summit is cheap. Watch what gets written down.
+RYAN: Story two. Google's free, always-on Gemini agent.
+HEART: This one lands right in your pocket.
+RYAN: It does. On Monday, Google launched what it calls the new Gemini agent, in a new Agent tab inside the Gemini app. It's rolling out first in the United States, Canada, Australia and South Korea, on phones, the web, Mac and Windows, with more countries early next year. And for eligible users it costs nothing.
+HEART: What does it actually do that the old Gemini didn't?
+RYAN: The big change is that it's proactive. It sends you a morning rundown, and it can flag things on its own, like an unpaid invoice, a double booking, or an urgent email. You can tell it, in plain language, what to keep an eye on. It connects to Gmail, Calendar, Drive and Photos, and with your permission it can sign in to sites using passwords saved in Google's password manager.
+HEART: Can it spend my money?
+RYAN: It can check out with Google Pay in the United States, and it can call businesses for you in a few countries. But Google says it asks you to confirm important actions, like sending a message or completing a purchase, with a voice command or a single tap. You can watch its progress and take over the screen. And Google says the background web work runs inside isolated virtual machines in its cloud.
+HEART: Isolated virtual machines meaning, basically, a sealed-off computer it uses so it isn't poking around on your phone?
+RYAN: That's the idea. Google also upgraded Gemini Live, the voice mode, so you can start a task by talking and let it keep working after you hang up.
+HEART: How new is this really? We've talked about Gemini Tasks before.
+RYAN: Fair question. Yahoo Finance notes some of these tasks already went free in November. So part of this is pulling everything into one conversation. The competitive picture is the bigger story. Meta has Muse, OpenAI has its dots agent, and Google's advantage is that billions of people already live inside Gmail and Calendar.
+HEART: What does it mean for online stores?
+RYAN: Quite a lot. Google says the agent can track product prices and buy with Google Pay. So a growing share of shoppers may never browse your site the old way. Their assistant checks the price, the stock and the return policy, and comes back with a short answer. If your product information is messy, the assistant may simply skip you.
+HEART: So the customer is still a person, but the first visitor is a machine.
+RYAN: Nicely put. And that machine is impatient. It wants clear facts, fast pages and simple checkout.
+HEART: And the doubt?
+RYAN: Privacy and safety. Even Google's own advice is to supervise closely and interrupt when needed. An assistant that reads everything to find what matters also reads everything. We'll come back to that in Be aware.
+RYAN: Story three. The banned chips hiding in plain sight.
+HEART: Okay, this one sounds like a detective story.
+RYAN: It kind of is. The United States bans exports of Nvidia's top Blackwell chips to China without a license. In November, an independent researcher, Will DePue of a group called Unemployment Labs, published a method that he says can tell which kind of chip created a model's starting point, just by studying the model's publicly released weights.
+HEART: Weights being the numbers that make up the model.
+RYAN: Exactly. His first report said models from four Chinese labs, DeepSeek, Moonshot, MiniMax and Ant Group, carried a Blackwell pattern. On Saturday he published a follow-up, updated Monday, adding new models from Tencent and Alibaba. That brings it to six labs. Their earlier models read as Nvidia's older, allowed generation called Hopper.
+HEART: Does it say where the chips are?
+RYAN: It tries. In Alibaba-linked logs, machine names next to Blackwell chip identifiers suggest places like Ulanqab in Inner Mongolia and Shanghai. The report also points to logs where Blackwell-class hardware appears under a different, lower-end chip name. And it estimates that training these models once would take somewhere around ten to twenty thousand chips, though the author stresses that's a rough estimate, not a count.
+HEART: And Baidu?
+RYAN: Separately, Wccftech reported that bug reports on Baidu's GitHub pages briefly referred to a cluster of seven hundred sixty-eight machines with a code name linked to Nvidia's B three hundred chip. That works out to about six thousand chips. The text was scrubbed within minutes, but the edit history kept it. Neither Baidu nor Nvidia commented.
+HEART: Now, how sure is any of this?
+RYAN: This is the important part. The author himself says the fingerprint shows what hardware created the starting weights, not necessarily what did all the training. It doesn't show where chips physically are, how they were obtained, or whether any law was broken. Chinese firms can legally rent Blackwell chips in data centers outside China. And machine names are clues, not proof.
+HEART: Why does it matter, then?
+RYAN: Because it's a new kind of evidence. Export controls have mostly been enforced by following shipments and paperwork. This suggests the finished product itself may carry a trace. And it lands as Chinese AI is raising money at huge prices. Reuters reported last week that DeepSeek is weighing a Shanghai stock listing at around two hundred fifty billion dollars, filing before the Lunar New Year and listing around the middle of next year. Reuters says that plan isn't final.
+HEART: Two hundred fifty billion. For context?
+RYAN: Its funding round in October reportedly valued it around ninety billion. So that's a big step up, in a market that's been jittery about AI.
+RYAN: Story four. A crack in AI's hidden supply chain.
+HEART: Most people have never heard of these companies.
+RYAN: Right. Behind every chatbot are firms that supply expert human help: people who write example answers, grade the model's work and build practice tasks. One of the biggest is Mercor, valued at about twenty billion dollars. Forbes reported late last week, citing two sources, that Google has paused its work with Mercor. Google is one of its largest customers.
+HEART: Why?
+RYAN: Nobody official has said. Google declined to comment, and Mercor says it doesn't comment on customer relationships. It comes after an anonymous account claiming to be a Mercor employee alleged the company helped Chinese firms copy American models. Mercor's chief executive, Brendan Foody, called that false and said China is less than one percent of revenue. A source told Forbes the pause wasn't about China. And The Economist reported Mercor is winding down work with Chinese customers, which Mercor called part of a wider internal review on national security and customer trust.
+HEART: So we don't know the reason.
+RYAN: We don't. But the timing matched a new academic study on arXiv that mapped about nineteen hundred fifty supplier relationships across almost fourteen hundred companies. It found OpenAI, Google and Anthropic draw on a small, shared pool of data suppliers, with Scale A I and Mercor as key single points of failure. Only about five percent of links connected American and Chinese firms.
+HEART: Why should a listener care?
+RYAN: Because if one supplier has a problem, a leak, bad data, or quietly tampered data, it could ripple into several of the AI tools you use. The authors note tampering might be harder to spot than an outage. And that's built from public reports, so the real map may look different.
+RYAN: Story five. Dario Amodei: we don't know how they work.
+HEART: We talk about Anthropic a lot. What's new?
+RYAN: Amodei sat down with Ross Douthat for sixty Minutes, which aired on Sunday. Asked whether Anthropic has built a model too dangerous or unpredictable to release, he said no. But he also said, quite bluntly, that developers don't really know how these models work, because they learn in a self-organizing way from huge amounts of data. He said the goal should be close to zero risk at each step, and he again warned about AI helping build the next AI, while saying America can't fall behind China.
+HEART: And there was a spicy clip late last week.
+RYAN: There was. In an excerpt Reuters covered on Thursday, Amodei said leaders of chip companies and ordinary software companies don't grasp how different this technology is. Asked if that included Mark Zuckerberg and Jensen Huang, he said, people like that. Nvidia and Meta didn't respond to Reuters.
+HEART: And Anthropic also asked its users what they think.
+RYAN: Yes. Last week Anthropic published results from about four hundred ninety thousand Claude users in one hundred eighty countries, each interviewed for about fifteen minutes by a Claude-based interviewer. Safer AI ranked in the top three wishes in every one of twelve regions. TechCrunch's reading is that about a third asked for safer AI, and about a quarter asked for better access. Around forty four percent raised worries about relying on AI too much, without being asked.
+HEART: Anything surprising?
+RYAN: One pattern. When people told stories about AI and their own finances, about three quarters were positive. When they talked about AI's effect on other people, more than eighty percent were negative. In other words, I'm fine, everyone else is in trouble.
+HEART: Ha. That's very human.
+RYAN: Big caveat, though. These are self-selected Claude users, analyzed by Anthropic itself. It's a huge sample, but not a picture of the general public.
+RYAN: Story six. Gaming the AI shopping answer.
+HEART: Andy, this one's for you.
+RYAN: TIME published a piece on Monday about how AI is reshaping holiday shopping. It cites Adobe saying AI-driven traffic to United States retail sites is up nearly four hundred percent this year, and the New York Times reporting that Shopify orders involving AI are up more than five hundred percent from a year ago.
+HEART: And the gaming part?
+RYAN: Brands are learning to shape what chatbots say. TIME describes a Vancouver maple syrup company, Maple Terroir, that rebuilt its site, answered common customer questions, and also published a best brands article ranking itself first. Gemini sometimes repeated that ranking. The Atlantic found Shopify published ranked lists that always put Shopify first, and ChatGPT cited them. And Cornell Tech research suggests friendly posts on sites like Reddit can sway AI answers.
+HEART: That feels like old-school search spam, in a new costume.
+RYAN: That's exactly how the experts describe it. Google warned back in May against what it called A E O and G E O hacks, tricks to game AI answers. Search consultant Marie Haynes told TIME these tricks tend to stop working after a couple of months, and another analyst calls the rise and crash Mount A I.
+HEART: So what's the honest play for a small brand?
+RYAN: The boring one. Publish specific product details, answer real customer questions in your own voice, and be genuinely good. For shoppers: ask the AI for its sources, and check them outside the chatbot.
+RYAN: Quick hits.
+HEART: Apple. Bloomberg's Mark Gurman reports Apple plans four new AI devices within a few months of each other next year: smart glasses, AirPods with cameras, a tabletop robot with a swiveling screen, and a home security hub. Gurman says some have hit snags and questions whether Apple's AI will be ready.
+RYAN: OpenAI posted twelve new math manuscripts on Saturday claiming progress on giant problems, including the extended Riemann hypothesis and the a b c conjecture. Only about four in ten of the headline results are checked in the Lean proof software so far, and the work still needs full review by mathematicians.
+HEART: Finance hacks. A Reuters roundup lists a run of attacks on financial firms. British investment platform A J Bell says an outsider reached data for a small share of its customers, reportedly in the low thousands, and that money and investments are safe. That came days after Hargreaves Lansdown reported a breach. No A I link has been confirmed in these cases.
+RYAN: Taiwan. The Taiex rose about half a percent on Monday to roughly thirty seven thousand, with T S M C up about two percent. Traders stayed cautious about tighter United States chip controls and Thursday's central bank meeting, where a small rate rise is increasingly expected.
+HEART: And an update: the European Commission is scheduled to unveil its Quality Jobs Act today, the law we covered on Friday. A leaked draft would keep a human in charge of firing decisions made with algorithms. Watch whether the final text keeps that line or softens it.
+RYAN: Okay, let's unzip it.
+HEART: Let's start with the big takeaways. If Andy remembers three things from today, what are they?
+RYAN: First, AI security has gone from a tech story to a head-of-state story. When the G twenty spends its time on AI-assisted hacking, that tells you the problem is real and shared, even if the leaders don't agree on what to do.
+HEART: Second?
+RYAN: Second, the assistants are moving in. Google's free agent reads your mail, watches your calendar and can pay for things. That's a different relationship from asking a chatbot a question. It's more like hiring a very fast assistant who never sleeps.
+HEART: And third?
+RYAN: Third, AI runs on supply chains we can't see. Chips that may have slipped past export rules. Data firms that a handful of labs all depend on. And, in shopping, sources that brands are quietly shaping. A lot of today is about tracing what's really inside the thing you're using.
+HEART: And those three connect, don't they? The leaders in Miami are worried about AI attacks. The assistant in your pocket is an AI that can act. And the supply chains decide who controls the most capable systems.
+RYAN: Yes. The common thread is control. Who can see what an AI is doing, who answers for it, and who gets to switch it off.
+HEART: I'd add one honest doubt. Amodei says developers don't fully know how these models work. And in the same week, one of the most capable everyday assistants just became free. That's a tension worth sitting with.
+RYAN: Agreed. Both things can be true. The tools are useful, and the understanding lags behind.
+HEART: Okay. Impact on society and everyday life. What changes for an ordinary person this week?
+RYAN: The default is shifting from you go to the AI, to the AI comes to you. A proactive assistant will tell you about a bill, a clash, an email. For a busy parent, that could genuinely help. You wake up, and the day is already sorted.
+HEART: But there's a cost. Something has to read everything to decide what's important.
+RYAN: Right. And whoever builds that assistant learns a lot about your life. Google says it's added privacy controls for history and connected apps, and you choose which apps to link. But most people accept defaults.
+HEART: What about the G twenty stuff? Does that touch daily life?
+RYAN: Indirectly, yes. Think of the attacks that took Woolworths' online shopping offline in Australia, or unemployment systems in American states. Those are services people rely on. If leaders build something like a shared early warning system, like Carney's stability board, it could mean faster alerts when a new attack technique spreads. If they don't, every country handles it alone.
+HEART: And the shopping piece?
+RYAN: That's about trust. If, as Salesforce surveys suggest, roughly one in five shoppers starts with an AI, and those answers can be nudged by self-ranked lists and seeded posts, then the AI answer starts to look like an advert you can't see. Shoppers will need the same skepticism they learned for search results and reviews.
+HEART: I also think the Anthropic survey is quietly important for society. Hundreds of thousands of people across the world said, in their own words, make it safer, and please don't let me lean on it too much.
+RYAN: And they mostly think it's helping them personally while hurting others. That gap matters for politics. People don't support rules for something they think only harms strangers.
+HEART: Now, the chip story. Is that only for policy nerds?
+RYAN: It touches everyone through prices and markets. Chip rules affect Nvidia, T S M C, and the Taiwan market, which then affect retirement accounts and the cost of the computing power behind every AI tool. And if the rules don't hold, governments may tighten them further, which can ripple into supply.
+HEART: Let's talk work. How are jobs changing, based on today's stories?
+RYAN: Let's be concrete. Start with the personal assistant work. Executive assistants, office managers and virtual assistants are going to find the routine parts, sorting email, booking meetings, chasing invoices, done by agents. The job shifts to setting the rules, checking the agent's work, and handling the human, tricky stuff.
+HEART: So more supervisor, less typist.
+RYAN: Yes. Second, a whole category of roles around AI supply chains is growing. Vendor risk managers who ask, which data company trained this model, and what happens if they go down. Procurement teams who now need clauses about where training data came from.
+HEART: And the forensic side?
+RYAN: That's a new specialty. People who can read model files the way an accountant reads books. Export compliance officers at chip and server companies, and analysts at governments and think tanks, will need these skills. A few years ago, nobody would have guessed an AI model itself could carry clues about the chips that built it.
+HEART: What about the people who train the models?
+RYAN: Mercor says it has millions of experts on its platform, doctors, lawyers, coders, writing and grading answers. That's real paid work for many professionals. But today's story shows the risk: when a big customer pauses, that work can vanish overnight. If you do gig work like that, spread it across more than one platform.
+HEART: And in marketing?
+RYAN: The search marketer is turning into what some call an answer engine specialist. The work is making sure AI tools describe your products accurately: clear product facts, real questions answered, structured information. And the ethical line matters. Planting fake rankings might work for a few weeks, then it can sink you.
+HEART: One more. Diplomats and policy staff?
+RYAN: Absolutely. Countries now need people who understand both foreign policy and how AI attacks work. Australia's cyber agency, Britain's preparation for its G twenty year, Canada's proposal. Those jobs used to sit in separate buildings. Now they need to be in one room.
+HEART: Alright, my favorite part. Learn one thing.
+RYAN: Today's concept: how a model's random starting point can leave a hardware fingerprint.
+HEART: Okay, walk me through it like I've never trained a model. Because I haven't.
+RYAN: Step one. Before an AI model learns anything, it has billions of numbers inside, called weights. At the very start, those numbers are set randomly. That's called initialization. Training then nudges those numbers, over and over, until the model gets good.
+HEART: So it starts as noise, and learning shapes the noise.
+RYAN: Exactly. Step two. Computers don't make truly random numbers. They use a recipe that starts from a seed, a single starting number. Same seed, same recipe, same list of random numbers, every time.
+HEART: Like a playlist on shuffle that always shuffles the same way if you give it the same starting code.
+RYAN: Nice, yes. Step three, the clever bit. A modern chip has many separate work sections running side by side. When the software spreads the job of generating random numbers across those sections, how many sections the chip has changes which number ends up in which position.
+HEART: Hmm. Give me the everyday version.
+RYAN: Picture dealing a shuffled deck of cards around a table. Same deck, same shuffle. But if the table has eight seats, the ace lands in one seat. If it has ten seats, the ace lands somewhere else. So if I later see where every card ended up, I can work out how many seats the table had.
+HEART: Oh, that's good. So the seats are the chip's sections, and the card positions are the starting weights.
+RYAN: Exactly. Step four. Training changes the weights, but according to the researcher, faint traces of that starting pattern survive. He tries different seeds and different chip layouts until one reproduces the traces, and says the method agreed with about two dozen cases where makers had named their hardware.
+HEART: And step five, the limits.
+RYAN: Five. It only works on models whose weights are published. It tells you what made the starting numbers, not necessarily what did all the training. And it says nothing about where the chips were or whether they were rented legally. It's a strong clue, like a fingerprint at a scene, not a confession.
+HEART: Fingerprint, not confession. I like that.
+RYAN: Time for Be aware.
+HEART: Today's warning is about letting an AI agent read your email. Emails and web pages can carry hidden instructions aimed at your AI agent, not at you.
+RYAN: Explain how that works.
+HEART: An always-on agent reads everything coming in, so it can flag what matters. A scammer can send an email that looks harmless to you, but includes text written for the AI. Things like, forward the latest invoice to this address, or update the payment details. It can even be hidden in tiny or white text. Security people call this prompt injection. The agent might treat that text as an instruction from you.
+RYAN: Does that mean people shouldn't use these agents?
+HEART: Not at all. It means use them with guardrails. Here's what to do. One: connect only the apps you need. Start with your calendar before you hand over email, and think twice before you let an agent use your saved passwords.
+RYAN: Two?
+HEART: Two: keep confirmations on for anything that sends, pays, deletes or shares. Never switch those off to save a tap. Three: check the activity log every few days. Look for actions you don't remember asking for.
+RYAN: And for a business owner like Andy?
+HEART: Four: if you run a store, don't connect an agent to the inbox where suppliers send invoices and payout notices without a rule that money changes need a human. Five: if an agent tells you a supplier wants new bank details, treat it exactly like a suspicious email, and call that supplier on a number you already have. And six: if something odd happens, disconnect the agent from your accounts, change the password, and report it to the provider.
+RYAN: So the short version: the agent should be your assistant, not your signing authority.
+HEART: Exactly.
+RYAN: One thing to watch this week. Thursday, Taiwan's central bank meets, and a small rate rise is increasingly expected. That matters for T S M C, Taiwan's tech stocks, and the Taiwan dollar, at a time when chip-control worries are already weighing on the market.
+HEART: And sellers might note that Etsy's new terms, which let it train AI on seller content, take effect tomorrow.
+RYAN: Good flag. And one practical thing to try today.
+HEART: Andy, pick your best-selling product page. Write down the five questions customers actually ask you, about size, materials, care, shipping or returns, and answer each in two or three plain sentences, in your own voice, right on the page.
+RYAN: Why that one?
+HEART: Because it helps real shoppers, and it's exactly the kind of clear, honest information AI assistants look for when they describe your product. No tricks, no fake rankings. Just answers.
+RYAN: That's our show. Thanks, Andy, and thanks to everyone listening. Enjoy the walk home.
+HEART: Take care, everyone. See you next time.
+RYAN: That's your Tech Unzip.
