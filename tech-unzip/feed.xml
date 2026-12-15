@@ -15,6 +15,18 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Wed 16 Dec · AI-found flaw hacks, Nvidia China halt, ChatGPT Skydive</title>
+      <description>A Microsoft flaw found with AI help becomes an AI-assisted hacking wave hitting NASA, the Energy Department and the Patent Office, Nvidia halts some export-legal chip shipments to China as Taiwan stocks slide, and OpenAI&#x27;s Skydive lets ChatGPT drive your Mac. Plus Oracle&#x27;s shrinking backlog, South Korea&#x27;s free AI agents for everyone, and what backlog really means.</description>
+      <itunes:summary>A Microsoft flaw found with AI help becomes an AI-assisted hacking wave hitting NASA, the Energy Department and the Patent Office, Nvidia halts some export-legal chip shipments to China as Taiwan stocks slide, and OpenAI&#x27;s Skydive lets ChatGPT drive your Mac. Plus Oracle&#x27;s shrinking backlog, South Korea&#x27;s free AI agents for everyone, and what backlog really means.</itunes:summary>
+      <link>https://claude.ai/artifact/6Y5pZj2EQgH56b1mWyMiTU#9e57391c-a7ad</link>
+      <guid isPermaLink="false">tech-unzip-2026-12-16</guid>
+      <pubDate>Wed, 16 Dec 2026 07:00:00 +0800</pubDate>
+      <enclosure url="https://andyliao0012.github.io/morning-updates/tech-unzip/episodes/2026-12-16.mp3" length="12876908" type="audio/mpeg"/>
+      <itunes:duration>00:26:49</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Tue 15 Dec · G20 AI alarm, free Gemini agent, Blackwell fingerprints</title>
       <description>World leaders put AI and cyberattacks at the top of the G20 in Miami, Google makes its proactive Gemini agent free, and a forensic report finds export-restricted Nvidia chip fingerprints in Tencent and Alibaba models. Plus: how a model&#x27;s random start can reveal its hardware, and why inbox-reading AI agents can be tricked by hidden instructions.</description>
       <itunes:summary>World leaders put AI and cyberattacks at the top of the G20 in Miami, Google makes its proactive Gemini agent free, and a forensic report finds export-restricted Nvidia chip fingerprints in Tencent and Alibaba models. Plus: how a model&#x27;s random start can reveal its hardware, and why inbox-reading AI agents can be tricked by hidden instructions.</itunes:summary>
