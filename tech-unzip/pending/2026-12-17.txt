@@ -1,0 +1,160 @@
+RYAN: Good morning Andy, and everyone listening. This is Tech Unzip for Thursday, December seventeenth. I'm Ryan.
+HEART: And I'm Heart. Today's a big one for anybody who's ever wondered what AI is actually being used for out in the world, for better and for worse.
+RYAN: Here are the top three. Anthropic, OpenAI and Meta expose a Russian operation that used their AI tools to lure job seekers from Africa and beyond into Russia's war.
+HEART: Allstate, one of America's biggest insurers, finally says its weeks-long outage was caused by what it believes were AI-driven cyberattacks.
+RYAN: And a new study from Anthropic finds productivity rising faster in the industries that use AI the most, but no sign yet of a gap in pay or unemployment.
+HEART: Plus a fight over who gets to let shopping agents through the door, a new trick that makes hard bugs easier to exploit, and Apple's AI finally arriving in China.
+RYAN: Let's get into it.
+RYAN: Story one. The AI back office of a war recruitment scheme.
+HEART: This one is dark, so let's take it slowly. What happened?
+RYAN: On Tuesday, three AI companies published findings on the same operation. Anthropic, OpenAI and Meta all say a Moscow software company called Skala Technologies was running a deceptive recruitment campaign aimed at men in poorer countries.
+HEART: Deceptive how?
+RYAN: The ads promised ordinary non-combat jobs in Russia. Drivers, plumbers, technicians. A signing bonus of around fifteen thousand dollars and a salary of about twenty-five hundred dollars a month. But according to Anthropic, the operation's own records show the plan was to enlist these men as frontline soldiers in the war in Ukraine. And the records suggest the big bonus was never meant to be paid in full.
+HEART: Who were they targeting?
+RYAN: Economically vulnerable job seekers. Anthropic names Zimbabwe, the Democratic Republic of Congo, Ecuador, Eswatini and Botswana, plus at least ten other countries. Meta says the main focus was southern Africa.
+HEART: And where does AI come in?
+RYAN: Anthropic describes Claude as the operation's back office. The team, which Anthropic says was at least fifty-two people, used at least twelve Claude accounts. They used it to build a customer database that scored recruits by how ready they were to travel. To write recruiting scripts in English, French and Spanish. To build and maintain a visa app that Anthropic says doubled as a surveillance tool, with location tracking and access to call logs and text messages. And even to plan travel routes less likely to be stopped, and rehearse cover stories for border guards.
+HEART: That's chilling. Did Claude refuse anything?
+RYAN: It did. Anthropic says Claude refused to fake a bank statement, copy a travel voucher, create fake guarantee letters, or add military content to the ads. But here's the uncomfortable part. Anthropic says most of the requests looked routine one at a time. Build a database. Write a script. Fix an app. The purpose only became clear when its investigators looked at all the activity together.
+HEART: How big did it get?
+RYAN: Take September, the month Anthropic caught it. About a hundred and ninety people entered the pipeline that month. At least sixty-one were processed for visas, at least fifteen were recorded arriving in Russia, and one was recorded as enlisted. One sample day in August shows how efficient it was. About three hundred and ninety dollars of ads produced more than eleven hundred leads and sixteen collected passports.
+HEART: And OpenAI?
+RYAN: OpenAI called it the most technically complex cross-platform setup it has seen from a deceptive operation, spread across more than sixty platforms, including fake news sites. It said the operation claimed about seventy recruits since twenty twenty-five, which it called limited success. OpenAI investigator Ben Nimmo put it bluntly: this operation was trying to scam people into risking their lives.
+HEART: What does Skala say?
+RYAN: Skala told reporters it is a commercial software developer that follows Russian law, does not do recruitment, and can't control how others use general software. The Russian embassy in Washington didn't comment. Anthropic and OpenAI banned the accounts, Meta removed the activity from its apps, and the companies shared what they found with other platforms and researchers.
+HEART: How did they hide for so long?
+RYAN: Lots of small tricks. Anthropic says the team bought Facebook ad accounts from resellers with cryptocurrency, rented virtual phone numbers for WhatsApp, used dozens of proxy servers to look like they were in different places, and rebranded its app partway through. Meta says most of the Facebook pages posted on only one or two days before being replaced. Burn it and replace it.
+HEART: So each piece looks small and forgettable on its own.
+RYAN: That's the design. And Anthropic says it has now built a dedicated policy and review process just for deceptive recruitment, so it can catch the next one earlier.
+HEART: So what's still unknown?
+RYAN: How many people were actually harmed across the whole campaign, whether any money promised was paid, and whether the people targeted have been warned. Anthropic says it hasn't contacted them directly, but shared details with investigators and human rights groups.
+RYAN: Story two. Allstate says AI broke in.
+HEART: I remember the Allstate outage right before Thanksgiving. People couldn't reach their accounts.
+RYAN: Right. And for weeks the company didn't really say why. Earlier this month, chief executive Tom Wilson reportedly told agents in a video that the outage was intentional and necessary, without explaining. Then on Tuesday, Allstate filed a report with the Securities and Exchange Commission, the S E C, saying it had spotted periods of suspicious activity starting November eighteenth, and that it believes it was hit by AI-driven cyberattacks.
+HEART: So the shutdown was the company pulling the plug on itself to contain an attack.
+RYAN: That's how the filing reads. Allstate took applications offline and suspended access to some systems, which disrupted customer service, agent support and new sales. Trade press reports agents couldn't quote, sell or take payments for roughly three weeks.
+HEART: What about customers?
+RYAN: Allstate says customers won't lose coverage or pay late fees because of the disruption, and that if anyone was further harmed, it will make good on those losses. Anonymous sources told the trade publication Insurance Journal that it set aside about ten million dollars for its agencies, roughly two thousand dollars each on average. Allstate hasn't confirmed that figure.
+HEART: Was customer data stolen?
+RYAN: That's the big unknown. The filing doesn't say. It also doesn't say who the attackers were, or what exactly made the attack AI-driven. The investigation is ongoing, law enforcement is involved, and Allstate says it doesn't expect a material hit to its finances.
+HEART: Is this a one-off?
+RYAN: It doesn't look like it. MetLife disclosed this week that it found a problem with its group benefits portals, also on November eighteenth. Principal Financial says customers were locked out of retirement accounts for about twelve days after an attack earlier this month. Neither has blamed AI. But the pattern is clear. Financial companies holding millions of people's records are under heavy pressure right now.
+RYAN: Story three. Faster work, same paychecks, for now.
+HEART: This is the one I want to understand, because everyone asks, is AI actually making people more productive, or is it all talk?
+RYAN: Anthropic published the latest edition of its Economic Index on Tuesday, and it's the most direct attempt yet to answer that. The researchers sorted sixty-three US industries by how much their typical tasks show up in Claude usage. Then they compared government productivity data for the most exposed quarter of industries against the rest.
+HEART: And?
+RYAN: Since twenty twenty-five, productivity in the most AI-exposed industries has pulled ahead of the others by about six percentage points. Those are areas like information technology and finance.
+HEART: That sounds big. Is AI the cause?
+RYAN: The authors are careful. They say AI is probably not the only reason. Tech and finance were already growing faster before ChatGPT, and the authors note that some factories got more productive without much AI use at all, possibly from the boom in demand for chips. When they try to estimate AI's own share, their most cautious estimate is that AI added somewhere between about a third of a point and one point of productivity growth a year. A simpler comparison gives about one and a half points, but they suspect that overstates it.
+HEART: What about jobs and pay?
+RYAN: Here's the surprise. So far, they see no widening gap in unemployment or wages between highly exposed jobs and less exposed ones. But two warning lights. Junior employment has fallen more in exposed occupations. And enrollment in computing majors at four-year US colleges is down almost twenty percent from its twenty twenty-four peak.
+HEART: So young people are already voting with their feet.
+RYAN: Some are. And the workers themselves feel the shift. Among Claude users in highly exposed jobs, the share saying AI boosts their productivity a lot or enormously rose from seventy-three percent in April to eighty-four percent in October. And on average they now think AI could do forty-four percent of their tasks on its own, up from thirty-six.
+HEART: With the obvious caveat that this is AI company research, using its own users.
+RYAN: Exactly, and the authors say that themselves. Anthropic also says it will publish this data more often, which means other economists can check it.
+RYAN: Story four. Who holds the door for shopping agents.
+HEART: Okay Andy, this one's for your store.
+RYAN: Three things happened in a few days, and they tell one story. First, a search marketing company called BrightEdge, which sells AI visibility services, so keep that in mind, released data on ChatGPT's shopping answers. In the week of Cyber Monday last year, Amazon got about sixty-two percent of the retailer citations. This year, about two point six percent.
+HEART: From sixty-two to under three? What happened?
+RYAN: Amazon has been blocking many outside AI agents from its site. Walmart went the other way. In October it opened what it calls an Agent Gateway that gives approved shopping agents direct access to product details, prices and stock. Walmart's share held steady around a quarter, so in that Cyber Monday week ChatGPT cited Walmart almost ten times as often as Amazon.
+HEART: So if the robot shopper can't get in, it recommends somebody else.
+RYAN: That's BrightEdge's argument. Second, on Monday, Meta cut off a popular independent assistant called Instinct from WhatsApp in the US, India and most other countries. Meta's line is that general purpose AI assistants aren't allowed on the WhatsApp Business system. Instinct stays only in places where regulators forced Meta to keep the door open, like Europe, Brazil and Turkey, and it moved users to R C S messaging in the US, Signal, Telegram and its own app.
+HEART: While Meta's own agent, Muse, lives right inside WhatsApp.
+RYAN: Which is exactly what regulators are poking at. And third, also on Monday, Florida's attorney general, James Uthmeier, sent Meta a subpoena over Muse, citing reports of unauthorized access to private messages and disclosure of personal information. Florida is the second named state investigating, after a Montana-led group. Meta says it strengthened Muse through testing and a bug bounty, and looks forward to sharing more. No finding has been made.
+HEART: So the big platforms are choosing who gets in, and the states are asking what happens to our data once an agent is inside.
+RYAN: That's the shape of it.
+HEART: Andy runs a small brand that sells through his own site. What does this mean for someone like him?
+RYAN: Two things. If your products only live inside a marketplace that blocks agents, you may become invisible to people who shop by asking a chatbot. And on your own site, you get to choose. You can let reputable agents read your catalog, or block them. BrightEdge's advice, which also happens to be what it sells, is don't block AI discovery by accident. Whatever you think of the messenger, that part is worth checking, and we'll come back to it at the end.
+HEART: Got it. And remember, these citation numbers come from one company's dataset, and it doesn't say how many questions it tested.
+RYAN: Right. Treat it as a strong signal, not a census.
+RYAN: Story five. When hard bugs stop being hard.
+HEART: This sounds technical. Make it simple for me.
+RYAN: On Tuesday, OpenAI published research on its security model, GPT-6 Cyber, against a real bug in N G I N X, the web server software that runs a huge share of the internet. The bug has already been fixed. The interesting part is how the attack worked.
+HEART: Go on.
+RYAN: Many software bugs are rated as hard to exploit, because the attack needs memory to be arranged in just the right way, and on a busy server things shift around. A pre-written attack script is like following directions written yesterday. If the road changed overnight, you get lost. In OpenAI's test, under heavy load, the fixed script failed every time they watched. But the AI, which watched the server's memory and adjusted its attack as it ran, got control of the machine in every run.
+HEART: How many runs?
+RYAN: OpenAI doesn't say, and it was one bug on one test server, with the model given the source code and a tool to read memory. So it's a demonstration, not proof that every hard bug is now easy.
+HEART: What does OpenAI want people to do?
+RYAN: It tells defenders to test bugs with AI before deciding they're low risk, to raise severity scores when AI shows a bug is easier to exploit than thought, and where possible to rewrite risky old code in safer languages. It also says it wants defenders to have time to patch before tools like this spread.
+HEART: So the patch-it-later pile just got more dangerous.
+RYAN: That's the message.
+RYAN: Story six. Apple's AI lands in China.
+HEART: Finally. How long has this taken?
+RYAN: About two years of delays. On Tuesday, Apple Intelligence went live in mainland China with the iOS twenty-seven point three update. It includes live translation in messages and calls, photo clean up, Genmoji, summaries of emails and notifications, and natural language photo search.
+HEART: And whose AI model is behind it?
+RYAN: Apple's own models handle a lot, but Alibaba's Qwen model is built into Siri, Writing Tools and Visual Intelligence for things like questions about photos and documents. You can use it with a Qwen account or Sign in with Apple. China's internet regulator approved the setup over the summer.
+HEART: What's missing?
+RYAN: The big new Siri that Apple showed at its developer conference this year is held back, as are other next generation features. And you need an iPhone fifteen Pro or newer.
+HEART: Why does this matter beyond iPhone owners in China?
+RYAN: China is one of Apple's biggest markets, and its phones have been missing the feature Apple markets hardest everywhere else. It's also a model for how US tech works in China now: a local partner, a local AI model, and local approval.
+RYAN: Quick hits.
+RYAN: Update on Oracle. Its quarterly filing on Tuesday shows about thirteen billion dollars of customer prepayments it now expects to refund, after November's US rules on overseas chip access led it to drop some deals. The Financial Times added up the total.
+HEART: Google made computer use in Gemini for Mac free on Tuesday for adults with personal accounts in the US, India, Japan and Korea. It works in a separate virtual screen, so your own cursor stays free, and it still asks before payments or deletions.
+RYAN: Two things to note today. Commerce Secretary Howard Lutnick testifies publicly before the Senate Banking Committee about Nvidia chip exports to China. And Taiwan's central bank holds its quarterly meeting today. Rates have been on hold for ten straight quarters, and some economists expect a small hike of one eighth of a point.
+RYAN: Okay, let's unzip it.
+HEART: Let me start with the takeaways, because six stories is a lot. What are the two or three things Andy should hold onto?
+RYAN: First. AI is now the back office for crime, not just the tool for a clever trick. In the Russian scheme, the AI hacked nothing. It ran a database, wrote scripts, built an app and kept the paperwork moving. That's harder to spot, because every single request looks normal.
+HEART: Second?
+RYAN: Second. The fight over AI shopping is a fight over doors. Amazon closes its door to outside agents. Walmart builds a gate. Meta keeps rivals out of WhatsApp while its own agent sits inside. Whoever controls the door controls which products the agent even sees.
+HEART: And third, I'd say, is the honest measurement story. We finally have numbers suggesting AI is lifting productivity in some industries, but they're early, partly self-reported, and not yet showing up in pay. Both the hype and the doom crowd should hold their horses.
+RYAN: Agreed.
+HEART: And maybe a quiet fourth one. The good guys are using AI too. The recruitment scheme was caught because investigators could look at patterns across lots of accounts, and OpenAI's research is meant to help defenders patch first.
+RYAN: That's fair. It's an arms race, and both sides now have the same kind of tools. The difference is who looks at the big picture first.
+HEART: Let's talk about impact on everyday life. The Allstate story is the one that would actually touch most people.
+RYAN: It shows a new kind of disruption. It isn't only, did they steal my data. It's, can I get help when I need it. For about two weeks, customers struggled to reach their insurer, and for close to three weeks agents couldn't sell or service policies. When a company has to shut itself down to stop an attack, ordinary people feel it as a service outage.
+HEART: And the insurer is supposed to be the safety net.
+RYAN: Right. And the second thing is transparency. Customers spent weeks without being told whether they were under attack. Expect more pressure on companies to say what's happening sooner.
+HEART: The recruitment scheme touches everyday life in a darker way. It preyed on people looking for work. That's millions of people around the world scrolling job posts on Facebook and WhatsApp.
+RYAN: And the cost of running a scam just dropped. Under four hundred dollars of ads brought in more than a thousand leads in a day, with AI handling the follow-up in three languages. That math works for every kind of scammer.
+HEART: On the shopping side, for most of us, the change is subtle. You ask a chatbot for the best air fryer, and you might never see the store you'd normally pick, simply because that store blocks the robot.
+RYAN: And the privacy question follows you. If an agent reads your messages to help you shop, who else learns from that? That's what Florida and Montana want Meta to explain.
+HEART: And for people in Taiwan and across Asia, the Apple story matters too. The same iPhone now behaves differently depending on where you buy it and which country approved its AI.
+RYAN: That's a real shift. For years a phone was a phone everywhere. Now your assistant's brain may be American, Chinese or something else, depending on local rules. Travelers and businesses that work across borders will notice those differences more and more.
+HEART: Let's do work and jobs. Where do you want to start?
+RYAN: With the insurance agent. Allstate's agents are mostly small business owners. For three weeks they couldn't quote or take payments. That's a reminder that when a big company's systems go down, small partners carry the cost. Independent agents and small brokers will want contracts that say what happens in an outage.
+HEART: Then security people.
+RYAN: Yes. Incident responders are flat out, and OpenAI's research adds a new job to the pile: vulnerability triage analysts, the people who decide which bugs to fix first, now need to test whether AI can make a hard bug easy before they file it under later. And cyber insurance underwriters, who price this risk, will be asking companies tougher questions.
+HEART: What about the people who caught the Russian scheme?
+RYAN: Threat intelligence and trust and safety investigators. This is a growing role inside AI companies. It's part detective, part data analyst. The key skill is seeing the pattern across many ordinary requests, which is what cracked this case.
+HEART: And the economic report points at young workers.
+RYAN: Right. Junior employment is falling faster in exposed occupations. Think entry-level coders, customer support reps, junior analysts. The work isn't vanishing, but the first rung of the ladder is getting narrower. And students are noticing, with computing majors down almost a fifth.
+HEART: What's the advice there?
+RYAN: The workers in the survey are a clue. Eighty-four percent say AI boosts their productivity a lot. The juniors who get hired will be the ones who can show they use AI well and check its work, not the ones who compete with it.
+HEART: And in e-commerce?
+RYAN: A new job is forming around agent visibility. Marketplace managers and e-commerce marketers used to optimize for Google and Amazon search. Now they also have to ask, can shopping agents read my catalog, and which agents am I letting in. That's a skill small brands can learn too.
+HEART: Okay, my favorite part. Learn one thing.
+RYAN: Take it away.
+HEART: Today's concept comes straight from the productivity study. It's called a difference in differences comparison. Big name, simple idea.
+RYAN: I'm ready.
+HEART: Step one. Imagine two neighbors with vegetable gardens on the same street. Same soil, same weather. This spring, one starts using a new fertilizer. The other doesn't.
+RYAN: Okay.
+HEART: Step two. At harvest, the fertilizer garden grew more tomatoes. But you can't just compare harvests, because maybe that garden was always bigger or sunnier.
+RYAN: Fair.
+HEART: Step three. So you look at the change, not the level. How much did each garden improve compared with its own past? If both gardens usually grow about the same amount more each year, and this year the fertilizer garden jumped way ahead of its usual pace, that extra jump is your clue.
+RYAN: The difference between the two differences.
+HEART: Exactly. That's the name. Step four is the part people forget. The method only works if the gardens were really on the same track before. If the fertilizer neighbor also started watering more that same spring, you can't tell which helped.
+RYAN: And that's the caveat in the Anthropic study. Tech and finance were already growing faster before ChatGPT. That's like the sunnier garden.
+HEART: Right. And the chip boom is like a heat wave that helped some gardens no matter what fertilizer they used. So when you hear AI raised productivity by some number, ask three things. Compared to whom? Were they on the same path before? And what else changed at the same time?
+RYAN: That's a great tool for any headline, not just AI.
+HEART: It works for your store too, Andy. If you change your product page and sales go up, check whether sales also went up for products you didn't change. That's your neighbor's garden.
+RYAN: Now be aware. And this ties directly to story one.
+HEART: Fake job offers that are too good to be true.
+RYAN: Right. AI makes recruitment scams cheap, fast and fluent in any language. And it's not only overseas war recruitment. The same tools power fake remote job offers, fake freelance gigs, and fake recruiters on messaging apps.
+HEART: What are the warning signs?
+RYAN: A big bonus or salary for simple work. Pressure to move fast. A recruiter who only talks on WhatsApp or Telegram. Requests for your passport, your ID or bank details before you've had a real interview. And this one from today's story: being asked to install a special app to handle your visa or onboarding.
+HEART: Because that app can be watching you.
+RYAN: Exactly. The one in Anthropic's report could track location and read call logs and messages. So here's what to do. Look the company up yourself, outside the message, and check it has a real address and website. Never send ID documents or pay a fee to get a job. Never install an app a recruiter sends you as a link; only use official app stores, and check what permissions it asks for. And talk to someone you trust before you travel for any job.
+HEART: And Andy, flip it around. If you hire virtual assistants or freelancers, scammers pretend to be employers too. Use the hiring platform's official messages, and tell candidates clearly that you'll never ask them to pay or install anything.
+RYAN: And if someone you know is being offered a job abroad that sounds amazing, share this episode with them.
+HEART: One thing to watch this week.
+RYAN: Watch whether the door fights spread. The UK regulator has already told Meta to keep rival agents on WhatsApp there, Florida and Montana are digging into Muse, and Amazon is holding its line against outside agents right in the middle of the holiday shopping season. If another big platform opens a gate like Walmart, or another state joins the Muse probe, that tells you where agent shopping is heading in twenty twenty-seven.
+HEART: And something practical to try today.
+RYAN: Andy, check which AI agents your own store lets in. Most store sites have a simple public file called robots dot text that tells crawlers and bots what they may visit. Type your store's web address followed by slash robots dot text into a browser and see whether AI shopping and search bots are blocked. Then decide on purpose. You might want to welcome the agents that send buyers, and keep out the ones that just scrape.
+HEART: And if you use a store platform, look in its settings for AI or crawler controls before editing anything by hand.
+RYAN: Good tip.
+HEART: Before we go, let's zoom out for a second. Six stories, and somehow they connect.
+RYAN: They do. In every one, the question is who's in control. Who controls an AI account being used for harm. Who controls a company's systems during an attack. Who controls the door shoppers walk through. And who gets to measure whether any of this is helping.
+HEART: And the honest answer today is, a lot of that control is still being worked out.
+RYAN: Which is why it's worth paying attention. Andy, thanks for walking with us, and thanks to everyone listening.
+HEART: Take care, everyone. See you next time.
+RYAN: That's your Tech Unzip.
