@@ -1,0 +1,163 @@
+RYAN: Good morning Andy, and everyone listening. This is Tech Unzip for Friday, December 18th. I'm Ryan.
+HEART: And I'm Heart. Happy Friday. It's the last full week before the holidays, and the news did not slow down for it.
+RYAN: Not even a little. Here are the top three. Four states have sued nine of the biggest AI companies, asking a federal judge to pause the riskiest models until outsiders say they're safe.
+HEART: Number two. Google agreed to pay a record one billion dollars to settle charges that it switched its Gemini AI on for young kids without asking parents.
+RYAN: And three. The Commerce Secretary went before the Senate about Nvidia chips reaching China, and said he expects new indictments very soon.
+HEART: Plus a cyber-defense AI from Google, a memory chip gold rush, and some good news for shopping agents. Busy morning.
+RYAN: Let's get into it.
+RYAN: Story one. States take the AI labs to court.
+RYAN: On Wednesday, the attorneys general of four states filed a lawsuit in federal court in Rhode Island. The states are Rhode Island, Kentucky, New Mexico and New Hampshire, and it's a bipartisan group, with Republicans and Democrats on the same side.
+HEART: And who exactly are they suing?
+RYAN: Nine companies. On the American side, OpenAI, Anthropic, Google and its parent Alphabet, Meta, and SpaceX, which now owns Elon Musk's AI business. On the Chinese side, Alibaba, DeepSeek, Moonshot AI and Z dot A I.
+HEART: That's basically everyone building the most powerful models.
+RYAN: Pretty much. The core argument is that these companies are building what the states call inherently dangerous technology without enough guardrails. They point to AI-powered hacking, which states are already dealing with, and to the risk of humans losing control of very advanced systems.
+HEART: What do they actually want the judge to do?
+RYAN: A lot. Stop training and releasing high-risk models until independent experts verify they're safe. Company-paid safety monitors, approved by the court. Public reporting of safety incidents and near misses. Whistleblower protections. And according to TechCrunch, a demand that at least ten percent of computing power goes to safety research.
+HEART: That's a big ask. Which laws are they even using? I thought the whole debate was that there aren't AI safety laws yet.
+RYAN: That's the clever part. They're not asking for new laws. New Mexico's attorney general, Raúl Torrez, said as much. They're using old legal ideas: public nuisance, negligence, and something called abnormally dangerous activity, which we'll unpack later. They've also added a claim under the federal children's online privacy law.
+HEART: How did the companies respond?
+RYAN: Anthropic said it agrees independent evaluation of the most advanced models should be required by law, but it disputes the lawsuit's claims. OpenAI pointed to its own safety testing and outside experts. The others didn't comment right away.
+HEART: So what's still unknown?
+RYAN: Almost everything about how it ends. A judge has to decide whether states can even bring a case like this, and whether these old doctrines fit software. Some of the requests would also lapse if Washington passed similar national rules, which is a nudge to Congress. This will take a long time.
+HEART: Story two, I'm guessing, is also about rules.
+RYAN: It is. Story two. Google pays a billion over kids and Gemini.
+HEART: Okay, walk me through this one.
+RYAN: The Federal Trade Commission says Google turned on its Gemini AI by default for children under thirteen, starting in May of last year, without telling parents or getting their consent. That's what the children's online privacy law, known as COPPA, requires.
+HEART: And the penalty is one billion dollars?
+RYAN: One billion. Fortune calls it the biggest COPPA settlement ever. The FTC also says Google ignored internal warnings from its own staff and dropped plans for a version built for young kids. According to the agency, Google's own testing showed the under-thirteen version could give kids information about things like vaping.
+HEART: That's not great. What changes for families?
+RYAN: Several things. Google has to offer a Gemini made for under-thirteens, let parents turn the AI on or off for their kids, offer a version of Search without AI, and delete data it collected from kids through Gemini unless parents agreed to keep it.
+HEART: And schools get something too, right? We talked a few weeks ago about schools that couldn't switch off AI in Search.
+RYAN: Right, and that's now reversed. Over the coming months, school administrators can choose a version of Google Search without AI Overviews, AI Mode or Lens. It keeps the normal tabs like web, images, news and books. Parents can set the same thing through Family Link, Google's parental controls app.
+HEART: Is it final?
+RYAN: Not yet. It's a proposed settlement and needs a court's approval. And Google hasn't said publicly whether it admits the allegations. The bigger message is this: regulators are treating AI turned on by default for kids as a privacy problem, not just a product choice.
+HEART: Story three takes us back to chips.
+RYAN: Story three. Lutnick on the hot seat.
+RYAN: On Thursday, Commerce Secretary Howard Lutnick testified before the Senate Banking Committee about how advanced Nvidia chips ended up in China through a company called Megaspeed. We've covered the charges and the dummy servers earlier this month, so this is about what was new at the hearing.
+HEART: And what was new?
+RYAN: A few things. First, Lutnick said he expects two people, Alice Huang and an associate named Kang Wei, to be indicted, quote, very soon, over chip smuggling. He said he'd cleared that wording with the Justice Department. But Attorney General Todd Blanche then told reporters he didn't know what Lutnick was basing that on.
+HEART: Awkward.
+RYAN: Very. Second, on Nvidia's chief executive, Jensen Huang, Lutnick said he doesn't think Huang should be indicted or put national security at risk, but that the government should investigate if there's reason to.
+HEART: What did senators press him on?
+RYAN: Timing. According to NPR, senators focused on an eighteen-month gap. Lutnick said Nvidia put Megaspeed on its own internal do-not-sell list back in June of last year. But Commerce only added Megaspeed to its official blacklist, called the entity list, last month. Lutnick called those two steps effectively the same. Senator Mark Warner, a Democrat, accused him of dissembling, and the Republican chairman, Tim Scott, pointed out that a voluntary company policy isn't the same as a government ban.
+HEART: Did anything concrete come out of it?
+RYAN: One thing to watch. Lutnick said Commerce is working on a rule that would require chipmakers to use software that disables chips taken to China, and he predicted it within about a month. He also blamed other officials, like the Treasury Secretary and the trade representative, for pausing crackdowns, saying they traded away an export rule in a rare-earths deal with China. Senators from both parties pushed back hard, and the White House says the president still has full confidence in him.
+HEART: And Megaspeed?
+RYAN: Megaspeed has denied wrongdoing. Nobody new has been charged yet, so treat the indictment talk as a prediction, not a result.
+HEART: Story four. This one's about AI playing defense.
+RYAN: Story four. Google's Gemini Titanium.
+RYAN: On Wednesday, Google DeepMind introduced Gemini Titanium, a model built specifically for cyber defense. Think finding weaknesses in software, writing patches, testing networks the way an attacker would, and digging through malware.
+HEART: Can anyone use it?
+RYAN: No, and that's on purpose. It's only for approved partners through a new, tightly vetted tier of Google's program, called Fairwind Beacon. That means critical infrastructure operators, allied governments, and authorized security researchers. Google says protections against the worst misuse stay switched on.
+HEART: What does Google say it can do?
+RYAN: These are Google's own claims, so keep that in mind. Working with the Chrome security team, it says Titanium found 140 previously unknown vulnerabilities in Chromium, the open-source code behind Chrome. And in a test by the security firm Wiz, it found a full bypass that got it into a cloud system without logging in, in fifteen minutes, after earlier AI agents had run for a combined 370-plus agent-hours without finding anything critical.
+HEART: Fifteen minutes versus 370-plus agent-hours. That's the number that sticks.
+RYAN: It is. And here's why it matters. We've spent weeks talking about attackers using AI to move faster. This is the same speed pointed the other way. A long list of security firms tested it, including CrowdStrike, Palo Alto Networks and Zscaler.
+HEART: What's unknown?
+RYAN: How it performs outside Google's chosen tests, and how well access stays locked down. Google says it plans broader access for business customers later, but no date. And the pricing, six dollars per million tokens going in and thirty coming out, tokens being the small chunks of text an AI reads, tells you it's built for security teams, not for you and me.
+HEART: Story five. Memory chips, and I hear the numbers are wild.
+RYAN: Story five. The memory gold rush.
+RYAN: On Thursday, Micron, the big American memory chip maker, reported its quarter. Revenue was about 64 billion dollars. A year earlier it was under 14 billion. That's more than four and a half times as much.
+HEART: Wait. In one year?
+RYAN: In one year. And its gross margin, the share of each sales dollar left after the cost of making the product, was about 87 percent. Micron expects about 68 billion next quarter. It says it has already locked in contracts for most of its 2027 high-bandwidth memory, the special stacked memory that sits next to AI chips.
+HEART: So AI data centers are vacuuming up memory.
+RYAN: Exactly. And that's why the same week, Apple and Micron expanded a deal to about 8.5 billion dollars to make memory in the United States, including the first American production of the type of memory used in recent iPhones. Production is expected to start in 2028, with Micron putting over a billion dollars into its plant in Manassas, Virginia.
+HEART: Didn't Apple and Micron argue about this earlier this year?
+RYAN: They did, publicly. Apple said Micron's huge margins looked like price gouging, and Micron said customers had squeezed suppliers in past downturns. Now they're partners again. Apple even said memory for consumer products is still constrained.
+HEART: And Samsung?
+RYAN: Samsung announced it would raise its planned investment in Texas to as much as 133 billion dollars, adding three more chip factories in Taylor. Those will make advanced logic chips at two nanometers and below, plus parts for AI memory, with packaging support.
+HEART: What does it mean for me as a regular buyer?
+RYAN: Memory is a key part of phones, laptops and game consoles. When AI buyers pay top dollar, consumer devices can get pricier or ship with less memory. The unknown is how long the shortage lasts. Micron's shares actually slipped a bit after hours, even with record numbers, which tells you investors worry the peak is close.
+HEART: Story six is for the shop owners.
+RYAN: Story six. Websites open the door to shopping agents.
+RYAN: According to Bloomberg, as reported by The Next Web, OpenAI says that among the top thousand websites, blocking of its ChatGPT agents fell by more than half over a couple of weeks in November. The person saying that is Glen Coates, OpenAI's head of app platform, who used to work at Shopify.
+HEART: More than half from what, though?
+RYAN: Good question, and OpenAI didn't say. No starting or ending rates. So it's a company claim without the underlying numbers.
+HEART: Who's still saying no?
+RYAN: Amazon, eBay and United Airlines still have blanket bans on outside agents, per Bloomberg. Sites give reasons like stopping scraping and protecting customer data.
+HEART: So how is OpenAI trying to change minds?
+RYAN: Two ways. It's working on ways to prove an agent is acting for a real ChatGPT user, rather than being some anonymous bot. And it's negotiating with Shopify on checkout approvals, which Coates said would confirm the shopper explicitly agreed to the purchase.
+HEART: For a small store on Shopify, that's directly relevant.
+RYAN: Very. The big question is whether stores get paid customers or just get scraped. Proof that a real person said yes to the purchase is the piece that could make merchants comfortable.
+HEART: Okay. Quick hits.
+RYAN: Quick hits. Taiwan's central bank raised its key interest rate a small step, to just over two percent, the first hike since March 2024. The governor called it preventative against inflation and raised the growth forecast for this year to about thirteen and a half percent.
+HEART: Taiwan stocks also bounced. The main index jumped almost four percent on Thursday after a rough run, and a government committee recommended doubling the national stock stabilization fund to about 30 billion US dollars.
+RYAN: Anthropic added voice features to Claude. A beta called Quick Write lets you dictate into almost any app on your computer and have Claude tidy it up, and voice mode can now build documents and slides while you talk. Dictation now covers 60 languages.
+HEART: And an update on the Microsoft server hacking wave we covered Wednesday. A Justice Department system that sends emergency alerts to staff was breached in that same wave, according to Forbes and The Hacker News, and the attackers reportedly used AI to scout targets. The department says it was an old system being retired and is now offline.
+RYAN: Okay, let's unzip it.
+HEART: Let's start with the takeaways. If Andy remembers just two or three things from today, what are they?
+RYAN: One. The people who want to rein in AI aren't waiting for Congress anymore. States are going to court with old laws, and the FTC is using a children's privacy law from the nineties. Rules are arriving through the side door.
+HEART: Two. Defaults are the battleground. Google got in trouble mainly because Gemini was on by default for kids. And the shopping agent story is also about defaults: are bots blocked unless approved, or allowed unless blocked?
+RYAN: That's a great way to put it. And three. The money in AI is flowing to the physical stuff. Memory, factories, power. Micron's results and Samsung's Texas plans show that the shortage of real hardware is what's driving prices, investments and politics, including the chip smuggling fight in the Senate.
+HEART: Can I add a fourth? Every big claim today came with a missing number.
+RYAN: Go on.
+HEART: OpenAI says blocking fell by more than half, but won't say from what. Google says its model found 140 flaws, but in tests it chose. Lutnick says indictments are coming, but the Justice Department didn't back him up. It's a good habit to ask, compared to what, and who's saying it.
+RYAN: That's a healthy habit for every headline, not just tech.
+HEART: Let's do impact on society. What does today mean for regular people?
+RYAN: Start with families. If you have kids using a Google account through school or Family Link, you're getting more control. You'll be able to choose search without AI summaries. That's a real choice that didn't exist a few weeks ago.
+HEART: I think that matters beyond kids, too. A lot of adults don't want AI answers on top of everything either.
+RYAN: Agreed. For a couple of years the industry assumed everyone wanted AI everywhere. Now a regulator has effectively said that, for kids at least, there has to be a clear way out. Off switches are turning into a feature people expect, not a sign that a product failed.
+HEART: It's a product design lesson. If people feel trapped by a feature, they stop trusting the whole product.
+RYAN: Right. Good design gives people a real choice, explains it plainly, and remembers the choice. That's true for an AI summary at the top of a search page, and honestly, it's true for a pop-up on a store website too.
+HEART: Then there's the lawsuit. How does it touch everyday life?
+RYAN: Mostly indirectly for now. But it reflects something real. States say AI-powered hacking is already hitting their systems. We've talked about unemployment portals, emergency alert systems and government agencies. When public services go down, regular people feel it. The lawsuit is states saying, we're paying the cost, so we want a say.
+HEART: I noticed they included Chinese companies too. Can a court in Rhode Island really tell DeepSeek what to do?
+RYAN: That's one of the open questions. Enforcing an order against a company based in China is much harder than against one in California. Including them may be partly about fairness, so the American labs can't say the rules only slow them down while foreign rivals race ahead. But whether a judge can actually reach those companies is unclear.
+HEART: And there's a tension here. Some of these companies, Anthropic for example, have publicly asked for outside testing to be required by law.
+RYAN: Right, and that's what makes this interesting. New Hampshire's attorney general, John Formella, said the suit seeks to give the companies exactly what they've asked for. The companies' answer is, yes to rules, but rules written by lawmakers, not designed case by case in one courtroom. That debate, who writes the rules, is going to run all through next year.
+HEART: And the memory shortage hits wallets.
+RYAN: It does. If you're planning to buy a laptop or phone early next year, expect prices to stay firm, and watch whether new models quietly ship with less memory. Same goes for businesses buying computers.
+HEART: And the shopping agents story, how does that land for regular shoppers?
+RYAN: It means the AI assistant you ask to find a gift may soon be able to go further, all the way to checkout on more sites. That's convenient. But it raises the same question we keep coming back to: who approved this purchase? The answer the industry is building is a kind of signed permission slip, proof that you, a real person, said yes. That's good for shoppers if it works, because it makes it harder for a rogue bot to buy things in your name.
+HEART: Here's a doubt I want to raise. With a cyber-defense model this powerful, are we sure it helps more than it hurts?
+RYAN: It's a fair worry. Google's answer is to restrict access to vetted defenders. The optimistic view is that defenders get there first and patch before attackers find the same holes. The cautious view is that any tool that can find 140 flaws can, in the wrong hands, find them for attackers. The truth is we're in a race, and the defenders just got a faster car.
+HEART: Okay. Work and jobs. Who's affected by today's news?
+RYAN: Let's start with security. Vulnerability researchers and penetration testers, the people paid to break into systems so they can be fixed. With models like Titanium, the grunt work of hunting for bugs gets automated. Their job shifts toward judging which findings matter, checking fixes, and explaining risk to the business.
+HEART: So less searching, more deciding.
+RYAN: Exactly. Same with security operations center analysts, the people who watch alerts all day. Google says its model handles real customer alerts with high accuracy. That doesn't remove the analyst. It changes the job to supervising the AI and handling the hard cases.
+HEART: What about the legal side?
+RYAN: Huge growth area. Lawyers who understand both technology and old legal ideas like nuisance and negligence are suddenly in demand. Same for compliance officers at AI companies, and a new kind of role the states are asking for: independent safety auditors and monitors. If a court orders company-paid monitors, someone has to do that job.
+HEART: And kids' privacy?
+RYAN: Privacy engineers and product managers in education tech. The Google case says you have to design for consent from the start. That's work for designers who build parent dashboards, age checks and clear on-off switches.
+HEART: Let's talk e-commerce, since that's Andy's world.
+RYAN: There's a new job emerging that you might call agent readiness. Someone on an online store's team whose job is to make sure AI shopping agents can find products, read accurate details, and complete checkout with the shopper's approval. In a small business, that's probably the owner or a virtual assistant. In a bigger one, it's the marketplace or e-commerce manager.
+HEART: And chips?
+RYAN: Factory jobs, real ones. Samsung's Texas expansion and Micron's Virginia plant mean demand for technicians, electricians, construction workers and process engineers. Apple says the Virginia investment supports more than 3,100 local jobs. And on the policy side, export control specialists. If Commerce really requires chips to be disabled if taken to China, chipmakers will need people who build and check those systems.
+HEART: What about people in Taiwan, given the rate hike and the stock swings?
+RYAN: Taiwan's economy is running hot on AI server and chip exports, which is why the central bank raised its growth forecast so sharply. For workers there, that means strong demand for engineers and factory staff, but also rising prices, which is exactly what the rate hike is trying to cool. And for investors, the wild daily swings this month are a reminder that a market built so heavily on one industry moves with every headline about it.
+HEART: Okay. Time for my favorite part. Learn one thing.
+RYAN: Learn one thing. Today's concept comes from the lawsuit. It's the difference between negligence and what lawyers call strict liability for abnormally dangerous activities.
+HEART: That sounds dry. Make it fun.
+RYAN: I'll try. Let's go step by step. Step one, negligence. Normally, if something you do hurts someone, they have to show you were careless. You didn't take reasonable care, and that carelessness caused the harm.
+HEART: Like leaving a rake on the sidewalk and someone trips.
+RYAN: Exactly. Did you act like a reasonable person? If you did, you're usually off the hook. Step two. For a small group of activities, the law flips the question. If an activity is so dangerous that even with great care, accidents can still be catastrophic, courts can hold you responsible for harm, period, even if you were careful.
+HEART: What counts as that dangerous?
+RYAN: Classic examples are blasting with dynamite, storing large amounts of explosives, or keeping a wild tiger. Here's the everyday analogy. Picture two neighbors. One keeps a dog. If the dog bites someone, the question is usually, did the owner know the dog was dangerous, or act carelessly? Some places do have special dog-bite rules. The other neighbor keeps a tiger in the backyard. If the tiger gets out, nobody asks whether the fence was decent. Keeping a tiger next to houses is the risky choice, so you pay for what happens.
+HEART: So the states are saying frontier AI is the tiger.
+RYAN: That's exactly their argument. Step three. Courts usually weigh a few things. How likely is serious harm? Can care really remove the risk? Is the activity common or unusual? Does it make sense in this location? And do the benefits outweigh the danger?
+HEART: And the companies will say AI is more like the dog. Useful, common, and safe with a good owner.
+RYAN: Right. That's the fight. And notice the states also claim plain negligence, the rake argument, as a backup. They say the companies rushed safety tests, didn't hire enough safety staff, and let AI do too much of its own research without enough human checking. Lawyers often argue both. If the judge doesn't buy the tiger, maybe the judge buys the rake.
+HEART: Belt and suspenders.
+RYAN: Exactly. Step four, why it matters. If a judge accepts the tiger argument, companies could be responsible for harms even if they followed good safety practice. That would push them toward much more caution, insurance, and outside checking.
+HEART: So when you hear abnormally dangerous, think tiger, not rake.
+RYAN: Perfect summary. Tiger, not rake.
+HEART: Be aware. Today's warning is very holiday season: gift cards that get drained before you use them.
+RYAN: Tell us what's happening.
+HEART: In Europe, several companies that run gift card systems behind the scenes have been hit by cyberattacks over the past several weeks. In the Netherlands, a company called Intersolve took its platform offline, and cards for stores like HEMA and Albert Heijn stopped working. Even Red Cross grocery cards were down for days. In Britain, a provider called Runa had what it called a critical fraud incident, and some shoppers say hundreds of pounds disappeared from cards they bought through work benefit schemes. Runa's boss said attackers used AI to probe its systems.
+RYAN: And it's not only big hacks, right?
+HEART: Right. Even without a breach, gift card draining is a common scam. Criminals tamper with cards on store racks, record the numbers, and wait for someone to load money. Then they spend it first.
+RYAN: So what should people do?
+HEART: Five things. One, buy gift cards from behind the counter or straight from the store's own website, not from an open rack, and check the packaging isn't torn or resealed. Two, keep the receipt and take a photo of the card's back, so you have proof. Three, if you give a card, tell the person to use it or register it soon, and check the balance only on the store's official site or app. Four, ignore any email or text offering to reactivate your card or refund a balance. Don't click, and never share the card number or PIN. Five, if the balance drops unexpectedly, contact the store right away and ask for a written response.
+RYAN: And for a small shop that sells its own gift cards?
+HEART: Watch for lots of balance checks from the same source, which can mean someone is guessing card numbers. Use long, random codes, limit balance checks, and if your platform offers it, require a PIN.
+RYAN: Good advice. One thing to watch this week.
+HEART: Over to you.
+RYAN: Watch the Commerce Department. Lutnick said a rule requiring chips to be disabled if taken to China could come within about a month, and he predicted indictments very soon. If either happens, it changes how Nvidia and companies across Taiwan's chip supply chain can sell. Also today, South Korea's president is expected to meet President Trump in Florida, with chip tariffs likely on the table.
+HEART: And one thing to try today.
+RYAN: Here's one for anyone with an online store, Andy included. Open ChatGPT or another AI assistant with shopping features, and ask it to find and buy one of your own best-selling products. Stop before the actual payment. Watch where it gets stuck. Can it find the product? Does it read the right price, size and shipping time? Does it reach checkout?
+HEART: And if it gets stuck?
+RYAN: Write down where. That's your to-do list for next year. Missing details, confusing variants, or a blocked checkout are all fixable.
+HEART: And if you don't have a store, try the same thing with a gift you're shopping for. See how often the AI gets the details right.
+RYAN: That's a wrap for this week. Andy, thank you for listening, and thanks to everyone walking, driving, or folding laundry with us. Enjoy the weekend.
+HEART: Take care, everyone. See you next time.
+RYAN: That's your Tech Unzip.
