@@ -1,0 +1,173 @@
+RYAN: Good morning Andy, and everyone listening. This is Tech Unzip for Monday, December twenty first. I'm Ryan.
+HEART: And I'm Heart. Happy Monday, and happy Christmas week. We've got a busy weekend of news to catch up on.
+RYAN: We do. Here are the top three. Anthropic says its next Opus model will refuse to help with a whole area of A I research, and a lot of people are angry about it.
+HEART: Nvidia is asking the cloud companies that rent out its chips to check not just their customers, but their customers' customers. And in Taiwan, prosecutors are looking at an alleged theft of Nvidia chips from a Foxconn unit.
+RYAN: And A I bots are now phoning businesses on our behalf. One security firm has counted more than two and a half million of those calls since July.
+HEART: Plus Microsoft speeds up its encryption deadline, big retailers pull talking toys, and an air traffic whistleblower raises the alarm.
+RYAN: Let's get into it.
+RYAN: Story one. Anthropic puts a fence around A I research.
+HEART: Okay, start from the top. What did they actually announce?
+RYAN: Late last week, Sam McCandlish, an Anthropic co-founder who also holds the title of Responsible Scaling Officer, published a post saying the next version of Claude Opus will block help with research on pretraining large language models.
+HEART: Pretraining being the big first stage, where a model reads huge amounts of text and learns the basics.
+RYAN: Exactly. The blocked topics include training data, tokenizers, model architectures, optimizers and scaling. Anthropic says most reinforcement learning work and work on the low level code that runs on chips will still be allowed on this model, though it says more blocks could come on later models.
+HEART: What happens if I'm a researcher and I ask for one of those things?
+RYAN: You get a visible notice, and in Anthropic's apps the request falls back to an earlier Claude model. Developers using the A P I can opt in to the same fallback. McCandlish says the company won't hide when this happens.
+HEART: That matters, because they've been burned on that before, right?
+RYAN: Right. In June, Anthropic added a hidden safeguard to its Fable five model that quietly weakened some answers without telling people. After a backlash, it apologized and switched to a visible fallback. McCandlish said the company was partly to blame for the suspicion that followed.
+HEART: So who is not affected?
+RYAN: Machine learning on other kinds of models. Think fraud detection, recommendation systems, or financial modeling. And, importantly, the limits do not apply to Anthropic's own internal research models.
+HEART: That last part is going to raise eyebrows.
+RYAN: It has. McCandlish's argument is that Anthropic can guard and test what it discovers in house, but can't control what outside users do once a model is released.
+HEART: And why do this at all?
+RYAN: The key phrase is compute multipliers. Those are clever methods that let you reach the same capability with fewer chips. He wrote that even a medium sized multiplier might cut the chips you need roughly in half. His point is that governments can control chips, but ideas spread through papers, leaks and people changing jobs.
+HEART: And he listed some specific worries.
+RYAN: Three. That models without safeguards could spread. That A I improving A I could outrun human control. And that China could close what he estimates is a six to twelve month lead.
+HEART: Did Anthropic slow itself down too, or only its customers?
+RYAN: Reports on the post say Anthropic is also testing a fourteen day wait before using new frontier models for this kind of research internally. And McCandlish said he'd prefer a law covering every frontier lab, with waiting periods of maybe sixty to ninety days.
+HEART: And the reaction?
+RYAN: Mostly negative, at least online. One engineer, Tejas Kumar, tallied three hundred seventy four responses across X, Hacker News and Reddit. By his count, two hundred ninety one were against and eight were in favor. Hugging Face's chief executive Clem Delangue called it a very bad decision that makes the world much more unsafe. Epic Games' Tim Sweeney said it's absolutely not a safety feature. And David Sacks argued Anthropic has turned competition itself into a safety problem.
+HEART: To be fair, some of those critics have their own interests here.
+RYAN: True, and Elon Musk, whose company competes with Anthropic, also weighed in. Meanwhile, in a related bit of news, Neel Nanda, who led Google DeepMind's interpretability team, left last week to join the independent testing group M E T R. He wrote that we urgently need to slow the pace of A I development, and warned about a possible A I Chernobyl.
+HEART: So what's still unknown?
+RYAN: When the next Opus actually ships. How often the filter will wrongly block legitimate work, which McCandlish admits will happen. And whether any other lab follows.
+RYAN: Story two. Nvidia asks clouds to check their customers' customers.
+HEART: This one's about chips and China again, but with a twist.
+RYAN: Yes. CNBC reported late last week that it reviewed compliance documents Nvidia has sent to so called neoclouds. Those are companies that buy Nvidia chips and rent out computing power.
+HEART: Like a landlord for A I computers.
+RYAN: Nice way to put it. Nvidia is asking them to report any known or suspected breaches of new US export rules directly to Nvidia, to vet the companies further down the chain that use their computing power, and to hand over records of those checks when Nvidia asks.
+HEART: Why now?
+RYAN: It follows a US rule that took effect on November nineteenth, aimed at Chinese companies renting advanced chips in data centers outside China. And here's the twist. On December third, Jensen Huang told a Senate committee it was nearly impossible for a chipmaker to know who uses its chips several layers down.
+HEART: So the answer is, make someone else find out.
+RYAN: That's roughly the effect. Nvidia already screened renters before delivery, usually with a call from its compliance team. Now the neoclouds are expected to keep checking, continuously. Two people told CNBC they expect this to delay some shipments, and one reseller in Singapore said even a small cluster purchase can now take eight to twelve months.
+HEART: And there's a Taiwan angle too.
+RYAN: There is. A Taiwanese TV report late last week said nearly a hundred Nvidia chips were allegedly stolen from Ingrasys, a Foxconn subsidiary in Taiwan, and shipped to Hong Kong and mainland China. According to that report, prosecutors are looking at at least ten supervisors and employees.
+HEART: What does Foxconn say?
+RYAN: Foxconn says it reported the case to police as soon as it found the anomaly, that the people involved have been dismissed, and that operations remain normal. Foxconn and prosecutors declined to confirm the details to the A F P news agency because the investigation is ongoing. So for now, treat the numbers as a media report.
+HEART: How are Taiwan's markets taking all this?
+RYAN: The Taiex closed Friday at about thirty eight thousand four hundred. That's still up roughly a third for the year, but more than twenty percent below its October peak. Tony Huang at Taishin Securities Investment Advisory told the Taipei Times he expects range bound trading for now. Analysts said the big things to watch are revenue growth at A I companies like Anthropic and OpenAI, and the big clouds' spending plans, which come out from late January.
+HEART: Unknowns?
+RYAN: Whether the US Commerce Department backs Nvidia's approach. It didn't respond to CNBC. And whether the Foxconn case connects to Nvidia's own review of Taiwanese shipments. Right now, nobody has said it does.
+RYAN: Story three. Microsoft moves its encryption deadline up by two years.
+HEART: We've talked a lot this month about A I finding weaknesses in encryption. What's new here?
+RYAN: On Friday, Microsoft's Azure chief technology officer, Mark Russinovich, said the company now aims to protect its critical products and services with post quantum encryption by the end of twenty twenty seven. The previous target was twenty twenty nine, and before June it was twenty thirty three.
+HEART: So the deadline keeps sliding closer.
+RYAN: It does. Russinovich's argument is that A I might find a critical weakness in today's encryption before quantum computers ever can. He called it one of the most consequential security transitions the industry has faced.
+HEART: Did he say encryption is broken?
+RYAN: No, and he was careful about that. He stressed it has not been broken. Microsoft plans to run old and new methods side by side, so a weakness in one doesn't leave you exposed. It also joined the Post Quantum Cryptography Alliance, a Linux Foundation group, and says it will publish a detailed roadmap in late January.
+HEART: Is anyone else moving?
+RYAN: Bloomberg reported that Amazon's cloud arm aims to move its own services by the end of March. And the US government has already pulled its target in from twenty thirty five to twenty thirty.
+HEART: Unknowns?
+RYAN: Exactly which products count as critical, and whether older software that companies run on their own servers is included. We'll learn more with that January roadmap.
+RYAN: Story four. The robots are calling.
+HEART: I love this one, because it flips the usual story. We're used to companies using bots to answer the phone.
+RYAN: Now customers are using bots to call companies. The B B C reported on Sunday that the security firm Pindrop has logged more than two point six million A I made calls to the US businesses it monitors since July.
+HEART: Two point six million. Who's making these calls?
+RYAN: Ordinary people using tools like OsmO, a calling plugin that works through ChatGPT, and Meta's Muse agent, which got the ability to place phone calls last month. You type what you want, and the bot dials, speaks in a synthetic voice and responds to whoever picks up.
+HEART: Like booking a table or asking if a restaurant has vegan options.
+RYAN: That was literally the B B C's test, and the bartender was fine with it. Pindrop says most of these calls aren't malicious. But it also tracked one bot that called sixty financial institutions more than three hundred fifty times, for unknown reasons that Pindrop suspects are not friendly.
+HEART: How are companies reacting?
+RYAN: It's mixed. Milos Fulton at the deepfake detection firm Reality Defender said bots are clogging phone lines, but hanging up on them could push customers to competitors. An insurance industry spokesperson pointed out a real headache. Many phone lines check who you are using things like your ZIP code or phone number, and a bot can supply those easily.
+HEART: And the banks?
+RYAN: We told you in November that several US banks were putting losses from customers' A I agents on the customers. Now that idea is reaching the phone. The B B C says Wells Fargo's terms treat activity by your A I agent as if you started and authorized it yourself. And HSBC warned customers last week not to share login details with A I bots.
+HEART: Unknowns?
+RYAN: How fast this grows, and whether regulators set rules. The U K's insurance trade group called it an emerging issue and said it will talk to regulators.
+RYAN: Story five. Big retailers pull A I chatbot toys.
+HEART: This one's for any parent shopping this week.
+RYAN: The Associated Press reported that Amazon, Walmart, eBay and Macy's have pulled or restricted A I chatbot toys partly after tests by a consumer group, the U S P I R G Education Fund, in its latest Trouble in Toyland report. Some of those moves started in November.
+HEART: What did the tests find?
+RYAN: Some pretty bad answers. A G O Labs A I panda, marketed to kids as young as three, gave steps for lighting a match and a list of where to find knives in a home. An Alilo smart A I bunny pointed to bleach and knives and talked about sexual topics. And the testers found the panda's filters weakened most during longer conversations, up to about forty minutes.
+HEART: So the longer a child plays, the less safe it gets. That's a design problem, not just a content problem.
+RYAN: Well said. Here's what each retailer did. Amazon said in November that A I toys aimed at children under fourteen now need its approval first, and sellers have to show content filters and parental controls. Walmart and Macy's removed some listings from their third party marketplaces. And eBay announced a worldwide ban on chatbot toys designed or advertised as companions for kids.
+HEART: And the bigger brands?
+RYAN: Target says it doesn't sell A I powered children's toys. Mattel says it has none on the market or in development. And New York, whose ban we covered last month, and California have multiyear bans on these toys coming next year.
+HEART: What's the catch?
+RYAN: P I R G's R J Cross called the removals a good step but far from a systemic fix. Advocates say some sellers are simply relabeling the same toys as adult, companion or just interactive products. So enforcement is the open question.
+RYAN: Story six. An air traffic whistleblower warns about an A I tool.
+HEART: Okay, this one gives me pause, because it's about flying.
+RYAN: On Friday, Michael Rejent, a traffic management specialist at the F A A's command center in Virginia, sent a warning to Congress through the Government Accountability Project. It's about SMART, a tool that suggests the best routes for flights, built by a company called Air Space Intelligence.
+HEART: What's his concern?
+RYAN: He says the rollout was hasty, left controllers confused and frustrated, and poses a substantial and specific danger to public safety. He describes a case where SMART recommended a route that didn't follow a weather advisory that was in effect. He also says it adds layers of coordination for already busy, understaffed teams.
+HEART: How big is this system?
+RYAN: The F A A gave Air Space Intelligence a twelve year contract worth nearly nine hundred million dollars that covers SMART and other tools. It started around Washington in September and went nationwide in November.
+HEART: What does the government say?
+RYAN: Transportation Secretary Sean Duffy said SMART only makes recommendations, and humans accept or reject them. He said it has helped route about nine hundred flights so far, saving on average around twelve minutes and ninety seven gallons of fuel per flight. Those are the department's own figures. He said he'll look at the claims but doesn't think the rollout was rushed. The company says people review every route and the tool doesn't separate aircraft.
+HEART: Unknowns?
+RYAN: How often controllers override it. That number hasn't been published. And whether Congress asks for an independent review.
+RYAN: Quick hits.
+HEART: OpenAI launched G P T Live one point two, a new voice model that can also see through your phone camera or a shared screen while you talk. It's now the default voice for ChatGPT Plus, Pro and business plans, with a lighter version for free and Go users, and OpenAI admits it can miss quick movements or misread small text.
+RYAN: Newsweek sued OpenAI in federal court in Manhattan, seeking to represent news and magazine publishers as a group. It says OpenAI scraped its articles for training without permission or payment, ignoring paywalls and site rules.
+HEART: ServiceNow patched a critical flaw in its A I platform that let attackers run code without logging in. The company says it saw limited exploitation before the fix. If your company runs ServiceNow on its own servers, the patch is on you.
+RYAN: And an update. Anthropic joins the Nasdaq one hundred index before the market opens today, which means index funds that track it need to buy the shares. A JPMorgan analyst estimated that could mean more than twelve billion dollars in demand.
+RYAN: Okay, let's unzip it.
+HEART: Let's start with the big takeaways. If you only remember two or three things from today, what are they?
+RYAN: First, the A I industry is shifting from controlling hardware to controlling ideas. For two years the policy fight was about chips. Late last week, Anthropic said the real accelerant is know how, and tried to limit what its model will teach.
+HEART: And whether you think that's principled or self serving, it's a new kind of move. A company deciding which science its product will help with.
+RYAN: Second, responsibility is being pushed down the chain. Nvidia asks clouds to check their customers. Banks say your agent's actions are yours. Retailers make toy sellers prove their filters work.
+HEART: Everyone is asking, who's on the hook? And the answer keeps being, the next person down.
+RYAN: Third, A I is now inside systems we don't usually think about. Phone lines, air traffic routing, the encryption under every website. Those are places where small errors add up quickly.
+HEART: So what does this mean for everyday life? Let's go through it.
+RYAN: Start with the phone. If you call a business soon, the voice that answers might be a bot. And the caller on the other end of a business line might be a bot too. Bots talking to bots.
+HEART: Which sounds funny, but it changes a basic trust signal. For a hundred years, a real human voice on the phone meant a real human was there. That's fading.
+RYAN: And that matters most for older relatives, who rely on the phone more and may assume a friendly voice is a person.
+HEART: Then the toys. It's peak gift season. A talking toy that seems sweet in a two minute demo might behave very differently in a forty minute bedtime chat. Parents can't easily test that in a store.
+RYAN: And on encryption, the good news is you don't have to do much. The work happens inside browsers, phones and cloud services. Keeping your devices updated is how you get the new protection.
+HEART: Though it's a reminder that some upgrades only happen if you install them. That old laptop in the closet, or a router you've never updated, won't get the new protection by itself.
+RYAN: Good point. Same with small business tools. If your store runs on a hosted platform, the platform handles it. If you've got old software running on your own machine somewhere, that's yours to update.
+HEART: And there's a quieter social point in the air traffic story too.
+RYAN: Which is?
+HEART: Public trust. Most of us will never see the tools that route our flights. We just get on the plane. When a professional inside the system says something feels rushed, that's one of the few ways the public learns how these tools are really working.
+RYAN: And the honest answer is we don't know yet who's right. The government points to time and fuel savings. The whistleblower points to confusion and one specific weather incident. Both can be true at once. That's why published override rates would help so much.
+HEART: Numbers beat vibes.
+RYAN: Always. And notice the same thing with the toys. The question isn't whether A I in toys is good or bad in general. It's what happens in a long, real conversation with a real three year old. That's exactly the kind of test that only shows up after launch.
+HEART: What about the Anthropic debate? Does that touch ordinary people?
+RYAN: Indirectly. If labs start deciding which research their tools will help with, it shapes who can do science cheaply. A big company can afford its own models. A grad student or a small startup may not. That's why the open science crowd is so upset.
+HEART: And on the other side, if the safety concern is right, a little friction now might prevent a much bigger problem. It's a genuine trade off, not a cartoon.
+RYAN: Agreed. Now, how is work changing? Let's get concrete.
+HEART: Call center agents first. Their jobs are changing from both ends. Companies use bots to answer, and now customers use bots to call. The human agents who remain will handle the hard cases, and they'll increasingly need to spot whether they're talking to a person or a bot.
+RYAN: Fraud and identity teams at banks and insurers are rewriting how they verify callers, because ZIP code plus date of birth doesn't prove much against a bot that has both.
+HEART: Compliance officers and know your customer analysts at cloud companies are suddenly in demand. Nvidia's new requests mean someone has to vet the customer's customer, and keep records. That's paperwork with real consequences.
+RYAN: Security engineers and I T teams have a multi year project ahead swapping in post quantum encryption. It's unglamorous work, finding every place old encryption hides, and there's a deadline now.
+HEART: Air traffic controllers are a striking example. Their job isn't being replaced, but they're now supervising a recommendation engine while managing live traffic. The whistleblower's complaint is really about that supervision load.
+RYAN: That's a pattern we keep seeing. When the tool is introduced, the human's job becomes checking the tool. If no one plans for that checking time, people get overloaded.
+HEART: And for marketplace sellers, like Andy, the toy story is a preview. Amazon now wants proof of safety features before certain A I products can be listed. Expect more categories to require approval and paperwork, especially anything for kids or anything that talks.
+RYAN: And A I researchers themselves. If one major tool refuses certain tasks, researchers will mix models, using one for some steps and another for others. Knowing which tool is allowed to do what becomes part of the job.
+HEART: Okay, time for my favorite part. Learn one thing.
+RYAN: Today's concept is algorithmic efficiency, the idea behind those compute multipliers Anthropic is worried about.
+HEART: Walk me through it slowly.
+RYAN: Step one. Building an A I model takes two big ingredients. Computing power, meaning lots of chips running for a long time, and the recipe, meaning the methods used to train it.
+HEART: Hardware and know how.
+RYAN: Step two. If you find a better recipe, you can reach the same result with less computing power. If a new method lets you get the same quality model with half the chips, that method acts like a multiplier. It's as if you doubled your chips for free.
+HEART: Give me the everyday version.
+RYAN: Think about baking bread. The ovens are the chips. The recipe is the method. Now imagine a baker figures out a new way to knead and rest the dough so it bakes properly in half the time. Suddenly every bakery in town can make twice as much bread with the same ovens.
+HEART: And you can't stop that by limiting ovens.
+RYAN: Exactly, that's step three. Governments can track and limit ovens, because ovens are big, physical, and sold by a few companies. But a recipe is just information. It travels in a paper, a conversation, or in someone's head when they switch bakeries.
+HEART: So step four is why Anthropic did what it did.
+RYAN: Right. If an A I model becomes good at inventing better recipes, then anyone using that model could find multipliers. Anthropic's view is that's a fast path to more powerful A I, including for rivals or governments it doesn't trust. So it decided its public model won't help invent recipes for building large language models.
+HEART: And the counterpoint?
+RYAN: Step five. Efficiency is also how technology gets cheaper and greener. Better recipes mean less electricity and cheaper A I for everyone. Historically, sharing those recipes openly is how the whole field moved forward. So critics say blocking it slows good science and helps incumbents.
+HEART: So when you hear compute multiplier, think, a smarter recipe that makes the same ovens do more work.
+RYAN: That's it. And it explains why chip controls alone may never be the whole story.
+HEART: Now, be aware. Today's warning is about phone verification in the age of bot callers.
+RYAN: Let's do it for you personally first.
+HEART: Many banks, insurers and phone carriers still confirm it's you using things like your ZIP code, birth date, or the last digits of your Social Security number. Those details leak in data breaches all the time, and a bot can read them out instantly and calmly.
+RYAN: So what should people do?
+HEART: Ask your bank, mobile carrier and insurer whether you can add a verbal password or account P I N for phone support. Pick something that isn't on any form you've filled out. Not your pet's name, not your street.
+RYAN: And if someone calls you claiming to be your bank?
+HEART: Hang up and call back using the number on your card or in the official app. A natural sounding voice is no longer proof that a real person, or a real bank, is on the line.
+RYAN: And there's a second half for anyone who runs a business, like Andy's store.
+HEART: Yes. If customers can call or message to change a shipping address, cancel an order, or ask for a refund, assume some of those requests will come from bots. Most will be harmless, a customer's assistant doing an errand. But a few won't be.
+RYAN: So the rule is?
+HEART: Write a simple rule. Any change to where money or goods go, like a new address, a refund to a different card, or a changed payout account, gets confirmed through the email or phone number already on file, not the one the caller gives you. And make sure anyone who answers your phones or inbox knows that rule.
+RYAN: And if you let an A I agent act for you?
+HEART: Remember the banks' position. What your agent does may legally count as what you did. So keep an eye on its activity, and don't hand it your login details unless the service is designed for that.
+RYAN: One thing to watch this week.
+HEART: Mine is the response to Anthropic's announcement. Watch whether other labs like OpenAI or Google say anything about limiting A I research with their own models, or whether they position themselves as the open alternative. That tells us whether this becomes an industry norm or a one company stand.
+RYAN: And I'll add a market one. Anthropic joins the Nasdaq one hundred today, in a short holiday week. Watch how the stock trades with index funds buying in, while the research block controversy is still fresh.
+HEART: And one practical thing to try today.
+RYAN: Here's a quick one. Open your bank's app or website and search its help pages or terms for words like agent, automated, or third party access. See what it says about A I assistants acting for you.
+HEART: Five minutes, and you'll know where you stand before you let any bot near your money.
+RYAN: And if you run a shop, take one more minute to write down your address change and refund confirmation rule, and share it with whoever helps you.
+HEART: Simple, but it closes a door that bots are starting to knock on.
+RYAN: That's our show. Thank you, Andy, and thank you to everyone listening. Enjoy the walk, and enjoy the week before the holidays.
+HEART: Take care, everyone. See you next time.
+RYAN: That's your Tech Unzip.
